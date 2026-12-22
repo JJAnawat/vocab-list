@@ -8,7 +8,8 @@ import re
 import sys
 
 CTX_NAMES = {"W1": "Task 1", "W2": "Task 2", "S3": "Speaking", "reading": "Reading",
-             "news": "News", "form": "Word form", "pair": "Partner words"}
+             "news": "News", "form": "Word form", "pair": "Partner words",
+             "S1": "Speaking 1", "S2": "Speaking 2", "chat": "Chat"}
 
 
 def main(paths):

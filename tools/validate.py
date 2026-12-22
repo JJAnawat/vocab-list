@@ -8,12 +8,14 @@ import json
 import re
 import sys
 
-POS = {"noun", "verb", "adjective", "adverb", "phrasal verb"}
+POS = {"noun", "verb", "adjective", "adverb", "phrasal verb", "expression"}
 LEVELS = {"C1", "C2"}
-REGISTERS = {"formal", "neutral"}
+REGISTERS = {"formal", "neutral", "spoken"}
 TOPICS = {"data", "general", "environment", "education", "technology", "health", "cities",
-          "work", "crime", "globalisation", "media", "government", "science", "culture"}
+          "work", "crime", "globalisation", "media", "government", "science", "culture", "speaking"}
 CTX = {"W1", "W2", "S3", "reading", "news", "form", "pair"}
+SPOKEN_CTX = {"S1", "S2", "S3", "chat"}   # Speaking expressions: Speaking parts 1-3 and everyday talk
+MAX_FILE = 400 * 1024   # bytes; the widget reads at most 512 KB per file
 
 MAX_MEANING = 32      # 1 line at 15 pt semibold in the medium widget
 MAX_PLAIN = 40        # paraphrase prompt, 2 lines on the card front
@@ -39,8 +41,11 @@ def check(paths):
     total = 0
 
     for path in paths:
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
+        with open(path, "rb") as f:
+            raw = f.read()
+        if len(raw) > MAX_FILE:
+            errors.append(f"{path}: {len(raw) // 1024} KB (max {MAX_FILE // 1024} KB)")
+        data = json.loads(raw)
         words = data.get("words")
         if not isinstance(words, list):
             errors.append(f"{path}: top level must be {{\"words\": [...]}}")
@@ -86,7 +91,12 @@ def check(paths):
             if w.get("topic") not in TOPICS:
                 err(f"topic '{w.get('topic')}' is not in the topic list")
             if w.get("register") not in REGISTERS:
-                err("register must be formal or neutral")
+                err("register must be formal, neutral or spoken")
+            spoken = w.get("register") == "spoken"
+            if spoken and w.get("topic") != "speaking":
+                err("a spoken expression has topic 'speaking'")
+            if not spoken and w.get("topic") == "speaking":
+                err("topic 'speaking' is only for spoken expressions")
             if len(w.get("meaning", "")) > MAX_MEANING:
                 err(f"meaning is {len(w['meaning'])} characters (max {MAX_MEANING})")
             if len(w.get("plain", "")) > MAX_PLAIN:
@@ -122,7 +132,11 @@ def check(paths):
                 err("examples must have exactly 6 sentences")
                 continue
             ctxs = [e.get("ctx") for e in ex]
-            if len(set(ctxs)) != 6 or not set(ctxs) <= CTX:
+            if spoken:
+                # only 4 spoken contexts exist, so they repeat; at least 3 different ones
+                if not set(ctxs) <= SPOKEN_CTX or len(set(ctxs)) < 3:
+                    err(f"spoken examples need 3+ contexts, all from {sorted(SPOKEN_CTX)}, got {ctxs}")
+            elif len(set(ctxs)) != 6 or not set(ctxs) <= CTX:
                 err(f"examples need 6 different contexts from {sorted(CTX)}, got {ctxs}")
             if w.get("topic") == "data" and "W1" not in ctxs:
                 warn("data word has no W1 (Task 1) sentence")
