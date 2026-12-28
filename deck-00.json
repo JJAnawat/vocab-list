@@ -8,18 +8,18 @@
       {"ctx": "W2", "text": "Public trust in the media has {plummeted} over the past decade."},
       {"ctx": "S3", "text": "When the factory closed, house prices in my town just {plummeted}."},
       {"ctx": "news", "text": "Shares {plummeted} by 30% after the company issued a profit warning."},
-      {"ctx": "form", "pos": "adjective", "text": "The {plummeting} birth rate is now a serious concern for Japan."},
+      {"ctx": "reading", "text": "Japan's birth rate has {plummeted} over the past fifty years."},
       {"ctx": "pair", "text": "Temperatures can {plummet} below zero overnight in the desert."}
      ]},
     {"id": 2, "word": "soar", "sound": "sawr", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to rise quickly to a high level", "plain": "rise very fast", "family": ["soaring"],
-     "pairs": ["prices soar", "soar to a record high", "soaring costs"],
+     "pairs": ["prices soar", "soar to a record high", "soar in value"],
      "examples": [
       {"ctx": "W1", "text": "Online sales {soared} from 5% to 40% of all retail by 2020."},
       {"ctx": "W2", "text": "As house prices {soar}, young people are priced out of city centres."},
       {"ctx": "S3", "text": "Concert ticket prices have really {soared} in the last few years."},
       {"ctx": "news", "text": "Energy bills {soared} this winter, hitting poorer families hardest."},
-      {"ctx": "form", "pos": "adjective", "text": "{Soaring} demand for electric cars has caused a battery shortage."},
+      {"ctx": "reading", "text": "Demand for electric cars has {soared}, causing a battery shortage."},
       {"ctx": "pair", "text": "Unemployment {soared} to a record high during the crisis."}
      ]},
     {"id": 3, "word": "mitigate", "sound": "MIT-i-gayt", "pos": "verb", "level": "C1", "topic": "environment", "register": "formal",
@@ -30,7 +30,7 @@
       {"ctx": "reading", "text": "Coastal wetlands {mitigate} flood damage by absorbing storm water."},
       {"ctx": "S3", "text": "I think better buses would {mitigate} the traffic in my city."},
       {"ctx": "news", "text": "Officials say new sea walls will {mitigate} the risk of flooding."},
-      {"ctx": "form", "pos": "noun", "text": "Climate {mitigation} needs cooperation between rich and poor nations."},
+      {"ctx": "W1", "text": "Tree planting {mitigated} flood damage by 30% between 2010 and 2020."},
       {"ctx": "pair", "text": "Governments must act now to {mitigate} climate change."}
      ]},
     {"id": 4, "word": "prevalent", "sound": "PREV-uh-luhnt", "pos": "adjective", "level": "C1", "topic": "health", "register": "formal",
@@ -41,7 +41,7 @@
       {"ctx": "reading", "text": "The disease is most {prevalent} in regions with poor sanitation."},
       {"ctx": "S3", "text": "Online shopping is very {prevalent} among people my age."},
       {"ctx": "news", "text": "Loneliness is now {prevalent} among older adults, a study finds."},
-      {"ctx": "form", "pos": "noun", "text": "The {prevalence} of phone addiction among teenagers is rising."},
+      {"ctx": "W1", "text": "Phone addiction was most {prevalent} among 16- to 24-year-olds."},
       {"ctx": "pair", "text": "Short-sightedness is especially {prevalent} among children in Asia."}
      ]},
     {"id": 5, "word": "viable", "sound": "VY-uh-buhl", "pos": "adjective", "level": "C1", "topic": "work", "register": "neutral",
@@ -52,7 +52,7 @@
       {"ctx": "reading", "text": "Solar power has become commercially {viable} in most sunny regions."},
       {"ctx": "S3", "text": "For many graduates, freelancing is a {viable} career option."},
       {"ctx": "news", "text": "Without a loan, the airline says it is no longer {viable}."},
-      {"ctx": "form", "pos": "noun", "text": "Experts question the long-term {viability} of the project."},
+      {"ctx": "W1", "text": "Only 3 of the 10 proposed sites were judged {viable} for housing."},
       {"ctx": "pair", "text": "Is nuclear power an economically {viable} option for small countries?"}
      ]},
     {"id": 6, "word": "fluctuate", "sound": "FLUHK-choo-ayt", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -63,18 +63,18 @@
       {"ctx": "W2", "text": "When food prices {fluctuate}, poorer families find it hard to budget."},
       {"ctx": "S3", "text": "My mood tends to {fluctuate} a lot depending on the weather."},
       {"ctx": "news", "text": "The currency {fluctuated} wildly after the surprise election result."},
-      {"ctx": "form", "pos": "noun", "text": "There were sharp {fluctuations} in visitor numbers over the summer."},
+      {"ctx": "reading", "text": "Visitor numbers {fluctuated} sharply over the summer months."},
       {"ctx": "pair", "text": "Monthly rainfall {fluctuated} between 20mm and 90mm."}
      ]},
     {"id": 7, "word": "plateau", "sound": "PLAT-oh", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to stop rising and stay level", "plain": "level off", "family": ["plateaued"],
-     "pairs": ["plateau at around", "reach a plateau", "begin to plateau"],
+     "pairs": ["plateau at around", "sales plateau", "begin to plateau"],
      "examples": [
       {"ctx": "W1", "text": "Car ownership rose steadily before it {plateaued} at around 60%."},
       {"ctx": "W2", "text": "Once wages {plateau}, skilled workers may look for jobs abroad."},
       {"ctx": "S3", "text": "I improved quickly at first, but then my progress {plateaued}."},
       {"ctx": "news", "text": "Global smartphone sales have {plateaued} as markets become saturated."},
-      {"ctx": "form", "pos": "noun", "text": "After years of growth, tourist numbers reached a {plateau}."},
+      {"ctx": "reading", "text": "After years of growth, tourist numbers began to {plateau}."},
       {"ctx": "pair", "text": "Visitor numbers began to {plateau} in the final three years."}
      ]},
     {"id": 8, "word": "undermine", "sound": "uhn-der-MYNE", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
@@ -85,7 +85,7 @@
       {"ctx": "reading", "text": "Constant criticism can {undermine} a child's confidence."},
       {"ctx": "S3", "text": "Cheating {undermines} the whole point of taking an exam."},
       {"ctx": "news", "text": "Critics say the cuts will {undermine} efforts to reduce poverty."},
-      {"ctx": "form", "pos": "noun", "text": "{Undermining} the police only makes communities less safe."},
+      {"ctx": "W1", "text": "Trust in the police was {undermined} in 4 of the 6 regions surveyed."},
       {"ctx": "pair", "text": "Corruption can seriously {undermine} trust in government."}
      ]},
     {"id": 9, "word": "exacerbate", "sound": "ig-ZAS-er-bayt", "pos": "verb", "level": "C1", "topic": "cities", "register": "formal",
@@ -96,7 +96,7 @@
       {"ctx": "reading", "text": "Poor diet can {exacerbate} the symptoms of many chronic diseases."},
       {"ctx": "S3", "text": "Building more roads would just {exacerbate} the traffic problem."},
       {"ctx": "news", "text": "The drought has {exacerbated} food shortages across the region."},
-      {"ctx": "form", "pos": "noun", "text": "Doctors warn of an {exacerbation} of asthma in wildfire season."},
+      {"ctx": "W1", "text": "Wildfire smoke {exacerbated} asthma, with cases up 40% in July."},
       {"ctx": "pair", "text": "Cutting school budgets will only further {exacerbate} the problem."}
      ]},
     {"id": 10, "word": "alleviate", "sound": "uh-LEE-vee-ayt", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
@@ -107,7 +107,7 @@
       {"ctx": "reading", "text": "Regular exercise can {alleviate} the symptoms of mild depression."},
       {"ctx": "S3", "text": "Listening to music {alleviates} my stress before exams."},
       {"ctx": "news", "text": "A new rail line aims to {alleviate} congestion on the city's roads."},
-      {"ctx": "form", "pos": "noun", "text": "Poverty {alleviation} remains the bank's main goal."},
+      {"ctx": "W1", "text": "The scheme {alleviated} poverty for about 2 million families by 2015."},
       {"ctx": "pair", "text": "More nurses are needed to {alleviate} pressure on hospitals."}
      ]},
     {"id": 11, "word": "surge", "sound": "surj", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -118,7 +118,7 @@
       {"ctx": "W2", "text": "The {surge} in online learning has changed how universities teach."},
       {"ctx": "S3", "text": "There's been a real {surge} in people cycling to work recently."},
       {"ctx": "news", "text": "A {surge} in demand for flights has pushed ticket prices up."},
-      {"ctx": "form", "pos": "adjective", "text": "{Surging} prices have forced many families to cut back."},
+      {"ctx": "reading", "text": "A {surge} in prices has forced many families to cut back."},
       {"ctx": "pair", "text": "Podcasts have seen a sudden {surge} in popularity."}
      ]},
     {"id": 12, "word": "stabilise", "sound": "STAY-buh-lyze", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -129,7 +129,7 @@
       {"ctx": "W2", "text": "Governments should act to {stabilise} food prices during crises."},
       {"ctx": "S3", "text": "My sleep only {stabilised} once I stopped using my phone at night."},
       {"ctx": "news", "text": "The patient's condition has {stabilised}, doctors said on Monday."},
-      {"ctx": "form", "pos": "noun", "text": "Price {stabilisation} is the central bank's top priority."},
+      {"ctx": "reading", "text": "The central bank's top priority is to {stabilise} prices."},
       {"ctx": "pair", "text": "Lower interest rates could help {stabilise} the economy."}
      ]},
     {"id": 13, "word": "detrimental", "sound": "det-ri-MEN-tl", "pos": "adjective", "level": "C1", "topic": "health", "register": "formal",
@@ -140,18 +140,18 @@
       {"ctx": "reading", "text": "Noise pollution has a {detrimental} effect on sleep quality."},
       {"ctx": "S3", "text": "Working night shifts was really {detrimental} to my health."},
       {"ctx": "news", "text": "The report warns the policy could be {detrimental} to small firms."},
-      {"ctx": "form", "pos": "noun", "text": "Some students work long hours to the {detriment} of their studies."},
+      {"ctx": "W1", "text": "Working over 20 hours a week was {detrimental} to students' grades."},
       {"ctx": "pair", "text": "Air pollution has a {detrimental} effect on lung health."}
      ]},
     {"id": 14, "word": "deteriorate", "sound": "di-TEER-ee-uh-rayt", "pos": "verb", "level": "C1", "topic": "environment", "register": "neutral",
      "meaning": "to become worse over time", "plain": "get worse", "family": ["deterioration"],
-     "pairs": ["rapidly deteriorate", "deteriorating health", "conditions deteriorate"],
+     "pairs": ["rapidly deteriorate", "health deteriorates", "conditions deteriorate"],
      "examples": [
       {"ctx": "W2", "text": "Without investment, public hospitals will continue to {deteriorate}."},
       {"ctx": "reading", "text": "Soil quality {deteriorates} when the same crop is grown every year."},
       {"ctx": "S3", "text": "The air in my city has {deteriorated} a lot since I was a child."},
       {"ctx": "news", "text": "Relations between the two countries have {deteriorated} sharply."},
-      {"ctx": "form", "pos": "noun", "text": "Scientists are alarmed by the rapid {deterioration} of coral reefs."},
+      {"ctx": "W1", "text": "Air quality {deteriorated} steadily as pollution doubled by 2020."},
       {"ctx": "pair", "text": "Conditions in the camp {deteriorated} rapidly over the winter."}
      ]},
     {"id": 15, "word": "feasible", "sound": "FEE-zuh-buhl", "pos": "adjective", "level": "C1", "topic": "science", "register": "neutral",
@@ -162,18 +162,18 @@
       {"ctx": "reading", "text": "Engineers believe a tunnel under the strait is technically {feasible}."},
       {"ctx": "S3", "text": "Working and studying full-time just isn't {feasible} for me."},
       {"ctx": "news", "text": "The council will study whether a tram network is {feasible}."},
-      {"ctx": "form", "pos": "noun", "text": "A {feasibility} study will be finished before building begins."},
+      {"ctx": "W1", "text": "Solar power became {feasible} in most countries after 2015."},
       {"ctx": "pair", "text": "Fusion power may not be economically {feasible} for decades."}
      ]},
     {"id": 16, "word": "rebound", "sound": "ri-BOUND", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to rise again after a fall", "plain": "go back up after a fall", "family": ["rebounding"],
-     "pairs": ["rebound strongly", "rebound to", "a strong rebound"],
+     "pairs": ["rebound strongly", "rebound to", "rebound sharply"],
      "examples": [
       {"ctx": "W1", "text": "Tourist numbers fell in 2020 but {rebounded} to 2 million by 2023."},
       {"ctx": "W2", "text": "Economies often {rebound} quickly once a crisis has passed."},
       {"ctx": "S3", "text": "My grades dropped at first, but they {rebounded} in my final year."},
       {"ctx": "news", "text": "Oil prices {rebounded} on Tuesday after three days of losses."},
-      {"ctx": "form", "pos": "noun", "text": "Analysts expect a strong {rebound} in consumer spending next year."},
+      {"ctx": "reading", "text": "Analysts expect consumer spending to {rebound} strongly next year."},
       {"ctx": "pair", "text": "Retail sales {rebounded} strongly in the second quarter."}
      ]},
     {"id": 17, "word": "account for", "sound": "uh-KOUNT-fawr", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -184,7 +184,7 @@
       {"ctx": "W2", "text": "Cars {account for} a large share of air pollution in cities."},
       {"ctx": "S3", "text": "Rent {accounts for} about half of what I earn each month."},
       {"ctx": "news", "text": "Women now {account for} the majority of university students."},
-      {"ctx": "form", "pos": "phrasal verb", "text": "By 2020, renewables were {accounting for} a third of the total."},
+      {"ctx": "reading", "text": "By 2020, renewables {accounted for} a third of the total."},
       {"ctx": "pair", "text": "Imports {account for} most of the fruit sold in the UK."}
      ]},
     {"id": 18, "word": "compelling", "sound": "kuhm-PEL-ing", "pos": "adjective", "level": "C1", "topic": "general", "register": "neutral",
@@ -195,7 +195,7 @@
       {"ctx": "reading", "text": "The author makes a {compelling} case for a four-day working week."},
       {"ctx": "S3", "text": "To be honest, I didn't find his argument very {compelling}."},
       {"ctx": "news", "text": "Prosecutors said they had {compelling} evidence against the suspect."},
-      {"ctx": "form", "pos": "verb", "text": "New laws {compel} companies to report their carbon emissions."},
+      {"ctx": "W1", "text": "The data gives {compelling} evidence that car use has fallen."},
       {"ctx": "pair", "text": "Cost is a {compelling} reason to switch to public transport."}
      ]},
     {"id": 19, "word": "unprecedented", "sound": "uhn-PRES-i-den-tid", "pos": "adjective", "level": "C1", "topic": "globalisation", "register": "formal",
@@ -206,7 +206,7 @@
       {"ctx": "reading", "text": "The city grew at an {unprecedented} rate during the 1990s."},
       {"ctx": "S3", "text": "The number of tourists in my city last year was {unprecedented}."},
       {"ctx": "news", "text": "The storm caused damage on an {unprecedented} scale."},
-      {"ctx": "form", "pos": "noun", "text": "There is no {precedent} for a crisis of this size."},
+      {"ctx": "W1", "text": "Visitor numbers reached an {unprecedented} 2 million in 2019."},
       {"ctx": "pair", "text": "The region has seen {unprecedented} growth in tech jobs."}
      ]},
     {"id": 20, "word": "incentive", "sound": "in-SEN-tiv", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
@@ -217,7 +217,7 @@
       {"ctx": "reading", "text": "Bonuses give staff a strong {incentive} to meet their targets."},
       {"ctx": "S3", "text": "Free coffee is a nice {incentive} to get to work early."},
       {"ctx": "news", "text": "The government is offering {incentives} to buy electric cars."},
-      {"ctx": "form", "pos": "verb", "text": "Cities should {incentivise} people to use public transport."},
+      {"ctx": "W1", "text": "After tax {incentives} began, solar panel sales doubled."},
       {"ctx": "pair", "text": "Low pay gives young people little {incentive} to stay in farming."}
      ]},
     {"id": 21, "word": "constitute", "sound": "KON-sti-tyoot", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -228,7 +228,7 @@
       {"ctx": "W2", "text": "Cybercrime now {constitutes} a serious threat to national security."},
       {"ctx": "reading", "text": "Water {constitutes} about 60% of the human body."},
       {"ctx": "news", "text": "Officials said the leak did not {constitute} a risk to the public."},
-      {"ctx": "form", "pos": "noun", "text": "Calcium is a key {constituent} of healthy bones."},
+      {"ctx": "S3", "text": "I think teenagers {constitute} most of the users of these apps."},
       {"ctx": "pair", "text": "International students {constitute} a third of the student body."}
      ]},
     {"id": 22, "word": "comprise", "sound": "kuhm-PRYZE", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -239,7 +239,7 @@
       {"ctx": "W2", "text": "A good education should {comprise} both academic and practical skills."},
       {"ctx": "reading", "text": "The committee {comprises} ten scientists and two lawyers."},
       {"ctx": "news", "text": "The new cabinet {comprises} an equal number of men and women."},
-      {"ctx": "form", "pos": "verb", "text": "A team {comprising} experts from six countries led the study."},
+      {"ctx": "S3", "text": "My class {comprised} students from about ten different countries."},
       {"ctx": "pair", "text": "The local diet {comprises} mainly rice, fish and vegetables."}
      ]},
     {"id": 23, "word": "curb", "sound": "kurb", "pos": "verb", "level": "C1", "topic": "government", "register": "neutral",
@@ -250,7 +250,7 @@
       {"ctx": "reading", "text": "Sugar taxes have helped {curb} rising obesity rates."},
       {"ctx": "S3", "text": "I'm trying to {curb} how much time I spend on social media."},
       {"ctx": "news", "text": "New rules aim to {curb} speculation in the housing market."},
-      {"ctx": "form", "pos": "noun", "text": "The new {curbs} on immigration have divided the country."},
+      {"ctx": "W1", "text": "Emissions were {curbed} by 15% after the new law came into force."},
       {"ctx": "pair", "text": "Rich countries have pledged to {curb} carbon emissions by 2030."}
      ]},
     {"id": 24, "word": "scrutiny", "sound": "SKROO-tn-ee", "pos": "noun", "level": "C1", "topic": "media", "register": "formal",
@@ -261,7 +261,7 @@
       {"ctx": "reading", "text": "The study's methods did not survive close {scrutiny}."},
       {"ctx": "S3", "text": "Celebrities face so much public {scrutiny} these days."},
       {"ctx": "news", "text": "The minister's spending is now under {scrutiny} from the press."},
-      {"ctx": "form", "pos": "verb", "text": "Journalists should {scrutinise} the claims made by politicians."},
+      {"ctx": "W1", "text": "Inspections rose by 50% as factories came under closer {scrutiny}."},
       {"ctx": "pair", "text": "Large companies should be subject to public {scrutiny}."}
      ]},
     {"id": 25, "word": "foster", "sound": "FOS-ter", "pos": "verb", "level": "C1", "topic": "education", "register": "formal",
@@ -272,7 +272,7 @@
       {"ctx": "reading", "text": "Reading at home early {fosters} a lifelong love of books."},
       {"ctx": "S3", "text": "My school really {fostered} my interest in science."},
       {"ctx": "news", "text": "The festival aims to {foster} understanding between cultures."},
-      {"ctx": "form", "pos": "noun", "text": "{Fostering} creativity should be a goal of every school."},
+      {"ctx": "W1", "text": "Group projects {fostered} cooperation in 70% of the classes studied."},
       {"ctx": "pair", "text": "Team sports {foster} a sense of belonging among students."}
      ]},
     {"id": 26, "word": "marginal", "sound": "MAR-ji-nuhl", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -283,7 +283,7 @@
       {"ctx": "W2", "text": "Banning plastic bags has only a {marginal} effect on ocean pollution."},
       {"ctx": "S3", "text": "The difference between the two phones is pretty {marginal}."},
       {"ctx": "news", "text": "The party lost several {marginal} seats in the election."},
-      {"ctx": "form", "pos": "adverb", "text": "Spending on books fell only {marginally} between 2015 and 2020."},
+      {"ctx": "reading", "text": "Spending on books saw only a {marginal} fall between 2015 and 2020."},
       {"ctx": "pair", "text": "Better sleep brings {marginal} gains in athletic performance."}
      ]},
     {"id": 27, "word": "negligible", "sound": "NEG-li-juh-buhl", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
@@ -294,7 +294,7 @@
       {"ctx": "W2", "text": "The cost of recycling is {negligible} compared with its benefits."},
       {"ctx": "S3", "text": "The difference in price is {negligible}, so I buy the better one."},
       {"ctx": "news", "text": "Officials said the radiation levels posed a {negligible} risk."},
-      {"ctx": "form", "pos": "adverb", "text": "Prices rose only {negligibly}, from $3.00 to $3.05."},
+      {"ctx": "reading", "text": "The price rise, from $3.00 to $3.05, was {negligible}."},
       {"ctx": "pair", "text": "The new law has had a {negligible} impact on crime rates."}
      ]},
     {"id": 28, "word": "hinder", "sound": "HIN-der", "pos": "verb", "level": "C1", "topic": "education", "register": "neutral",
@@ -305,7 +305,7 @@
       {"ctx": "reading", "text": "Language barriers often {hinder} the success of migrant students."},
       {"ctx": "S3", "text": "Noisy neighbours really {hinder} my ability to study at home."},
       {"ctx": "news", "text": "Heavy snow {hindered} rescue efforts on Tuesday."},
-      {"ctx": "form", "pos": "noun", "text": "Poor internet access is a major {hindrance} to online learning."},
+      {"ctx": "W1", "text": "Poor internet access {hindered} online learning for 30% of pupils."},
       {"ctx": "pair", "text": "Corruption continues to {hinder} economic development."}
      ]},
     {"id": 29, "word": "profound", "sound": "pruh-FOUND", "pos": "adjective", "level": "C1", "topic": "culture", "register": "formal",
@@ -316,18 +316,18 @@
       {"ctx": "reading", "text": "The discovery had a {profound} impact on modern medicine."},
       {"ctx": "S3", "text": "Travelling alone had a {profound} effect on my confidence."},
       {"ctx": "news", "text": "The war brought {profound} changes to the country's culture."},
-      {"ctx": "form", "pos": "adverb", "text": "Migration has {profoundly} changed the character of the city."},
+      {"ctx": "W1", "text": "Migration has had a {profound} effect on the city's population."},
       {"ctx": "pair", "text": "Smartphones have brought {profound} changes to family life."}
      ]},
     {"id": 30, "word": "disproportionate", "sound": "dis-pruh-PAWR-shuh-nit", "pos": "adjective", "level": "C2", "topic": "crime", "register": "formal",
      "meaning": "too large or small in comparison", "plain": "out of proportion; too big", "family": ["disproportionately"],
-     "pairs": ["a disproportionate number", "a disproportionate impact", "disproportionately affect"],
+     "pairs": ["a disproportionate number", "a disproportionate impact", "a disproportionate share of"],
      "examples": [
       {"ctx": "W2", "text": "Poor areas suffer a {disproportionate} share of violent crime."},
       {"ctx": "reading", "text": "Young men make up a {disproportionate} number of road deaths."},
       {"ctx": "S3", "text": "I think the punishment was {disproportionate} to what he did."},
       {"ctx": "news", "text": "The tax rise will have a {disproportionate} impact on the poor."},
-      {"ctx": "form", "pos": "adverb", "text": "Climate change {disproportionately} affects developing countries."},
+      {"ctx": "W1", "text": "Poor nations suffer a {disproportionate} share of climate damage."},
       {"ctx": "pair", "text": "Prisons hold a {disproportionate} number of people with mental illness."}
      ]},
     {"id": 31, "word": "respectively", "sound": "ri-SPEK-tiv-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -338,7 +338,7 @@
       {"ctx": "S3", "text": "My brother and sister live in Paris and Tokyo, {respectively}."},
       {"ctx": "reading", "text": "The two bridges were built in 1890 and 1932 {respectively}."},
       {"ctx": "news", "text": "Inflation and unemployment stand at 3% and 4% {respectively}."},
-      {"ctx": "form", "pos": "adjective", "text": "Both teams have improved in their {respective} leagues."},
+      {"ctx": "W2", "text": "Schools and parents should teach facts and values, {respectively}."},
       {"ctx": "pair", "text": "Prices rose by 20% and 35% {respectively} in the two cities."}
      ]},
     {"id": 32, "word": "overtake", "sound": "oh-ver-TAYK", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -349,18 +349,18 @@
       {"ctx": "W2", "text": "Online shopping may soon {overtake} high-street stores entirely."},
       {"ctx": "S3", "text": "In my family, streaming has totally {overtaken} normal TV."},
       {"ctx": "news", "text": "China is expected to {overtake} the US as the largest economy."},
-      {"ctx": "form", "pos": "verb", "text": "Print newspapers have been {overtaken} by digital news sites."},
+      {"ctx": "reading", "text": "Online news sites have {overtaken} print papers as a news source."},
       {"ctx": "pair", "text": "Tea {overtook} coffee in popularity among young adults in 2018."}
      ]},
     {"id": 33, "word": "deter", "sound": "di-TUR", "pos": "verb", "level": "C1", "topic": "crime", "register": "formal",
      "meaning": "to discourage people from acting", "plain": "discourage (by fear of results)", "family": ["deterrent"],
-     "pairs": ["deter crime", "deter people from", "act as a deterrent"],
+     "pairs": ["deter crime", "deter people from", "effectively deter"],
      "examples": [
       {"ctx": "W2", "text": "Harsh prison sentences do not necessarily {deter} crime."},
       {"ctx": "reading", "text": "Street lighting can {deter} burglars in residential areas."},
       {"ctx": "S3", "text": "High prices {deter} me from eating out very often."},
       {"ctx": "news", "text": "Cameras were installed to {deter} drivers from speeding."},
-      {"ctx": "form", "pos": "noun", "text": "Some argue the death penalty is not an effective {deterrent}."},
+      {"ctx": "W1", "text": "Speed cameras {deterred} speeding, cutting accidents by a quarter."},
       {"ctx": "pair", "text": "Fines alone may not {deter} people from littering."}
      ]},
     {"id": 34, "word": "reliance", "sound": "ri-LY-uhns", "pos": "noun", "level": "C1", "topic": "technology", "register": "neutral",
@@ -371,7 +371,7 @@
       {"ctx": "reading", "text": "The island's {reliance} on tourism makes its economy fragile."},
       {"ctx": "S3", "text": "My {reliance} on my phone for directions is a bit embarrassing."},
       {"ctx": "news", "text": "Europe aims to cut its {reliance} on imported gas."},
-      {"ctx": "form", "pos": "adjective", "text": "Many students are {reliant} on part-time jobs to pay rent."},
+      {"ctx": "W1", "text": "Students' {reliance} on part-time jobs rose from 40% to 60%."},
       {"ctx": "pair", "text": "Countries must reduce their {reliance} on fossil fuels."}
      ]},
     {"id": 35, "word": "consensus", "sound": "kuhn-SEN-suhs", "pos": "noun", "level": "C1", "topic": "science", "register": "formal",
@@ -393,29 +393,29 @@
       {"ctx": "W2", "text": "In many cities, cars now {outnumber} trees."},
       {"ctx": "S3", "text": "At my university, international students {outnumber} local ones."},
       {"ctx": "news", "text": "Protesters far {outnumbered} police on the streets of the capital."},
-      {"ctx": "form", "pos": "verb", "text": "Older voters were {outnumbered} by young voters for the first time."},
+      {"ctx": "reading", "text": "For the first time, young voters {outnumbered} older voters."},
       {"ctx": "pair", "text": "Mobile phones now far {outnumber} people on the planet."}
      ]},
     {"id": 37, "word": "dwindle", "sound": "DWIN-dl", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to slowly become smaller", "plain": "slowly get smaller", "family": ["dwindling"],
-     "pairs": ["dwindling numbers", "dwindle to", "rapidly dwindling"],
+     "pairs": ["numbers dwindle", "dwindle to", "rapidly dwindling"],
      "examples": [
       {"ctx": "W1", "text": "The number of farms {dwindled} from 12,000 to fewer than 3,000."},
       {"ctx": "W2", "text": "As rural populations {dwindle}, village schools are forced to close."},
       {"ctx": "S3", "text": "My savings {dwindled} quickly when I moved to the city."},
       {"ctx": "news", "text": "Clean water supplies are {dwindling} in the drought-hit region."},
-      {"ctx": "form", "pos": "adjective", "text": "{Dwindling} fish stocks threaten the future of coastal towns."},
+      {"ctx": "reading", "text": "Fish stocks have {dwindled}, threatening the future of coastal towns."},
       {"ctx": "pair", "text": "Bee numbers have {dwindled} to a fraction of what they were."}
      ]},
     {"id": 38, "word": "advocate", "sound": "AD-vuh-kayt", "pos": "verb", "level": "C1", "topic": "education", "register": "formal",
      "meaning": "to publicly support an idea", "plain": "speak in favour of", "family": ["advocacy"],
-     "pairs": ["advocate for", "strongly advocate", "a leading advocate of"],
+     "pairs": ["advocate for", "strongly advocate", "openly advocate"],
      "examples": [
       {"ctx": "W2", "text": "Many teachers {advocate} a shorter school day for young children."},
       {"ctx": "reading", "text": "The author {advocates} free university education for all."},
       {"ctx": "S3", "text": "I'd {advocate} learning a second language from primary school."},
       {"ctx": "news", "text": "Doctors {advocate} a ban on junk-food adverts before 9 p.m."},
-      {"ctx": "form", "pos": "noun", "text": "She is a leading {advocate} of renewable energy."},
+      {"ctx": "W1", "text": "Most of the experts surveyed {advocated} a switch to renewables."},
       {"ctx": "pair", "text": "Campaigners strongly {advocate} for equal pay for women."}
      ]},
     {"id": 39, "word": "contentious", "sound": "kuhn-TEN-shuhs", "pos": "adjective", "level": "C1", "topic": "media", "register": "formal",
@@ -426,7 +426,7 @@
       {"ctx": "reading", "text": "The film's ending proved {contentious} among critics."},
       {"ctx": "S3", "text": "Politics is a {contentious} topic at my family's dinner table."},
       {"ctx": "news", "text": "The {contentious} bill was passed by just three votes."},
-      {"ctx": "form", "pos": "noun", "text": "A major point of {contention} is who should pay for the clean-up."},
+      {"ctx": "W1", "text": "The new airport was the most {contentious} issue, opposed by 60%."},
       {"ctx": "pair", "text": "Immigration remains a {contentious} issue in many countries."}
      ]},
     {"id": 40, "word": "mandatory", "sound": "MAN-duh-tuh-ree", "pos": "adjective", "level": "C1", "topic": "education", "register": "formal",
@@ -437,7 +437,7 @@
       {"ctx": "reading", "text": "Seat belts became {mandatory} for front-seat passengers in 1983."},
       {"ctx": "S3", "text": "PE was {mandatory} at my school until the age of sixteen."},
       {"ctx": "news", "text": "Masks are no longer {mandatory} on public transport."},
-      {"ctx": "form", "pos": "noun", "text": "The new government has a clear {mandate} to reform education."},
+      {"ctx": "W1", "text": "Recycling became {mandatory} in 2015, and waste fell by a third."},
       {"ctx": "pair", "text": "Some countries make voting {mandatory} for all adults."}
      ]},
     {"id": 41, "word": "consecutive", "sound": "kuhn-SEK-yuh-tiv", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -448,18 +448,18 @@
       {"ctx": "W2", "text": "Some students work six {consecutive} days, leaving no time to rest."},
       {"ctx": "S3", "text": "It rained for ten {consecutive} days on my last holiday."},
       {"ctx": "news", "text": "Prices have risen for the fifth {consecutive} month."},
-      {"ctx": "form", "pos": "adverb", "text": "The team won the title three times {consecutively}."},
+      {"ctx": "reading", "text": "The team won the title for three {consecutive} years."},
       {"ctx": "pair", "text": "Profits grew for the third {consecutive} year."}
      ]},
     {"id": 42, "word": "subsequently", "sound": "SUHB-si-kwuhnt-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "after that; later", "plain": "after that", "family": ["subsequent"],
-     "pairs": ["subsequently fell", "and subsequently", "in subsequent years"],
+     "pairs": ["subsequently fell", "and subsequently", "subsequently rose"],
      "examples": [
       {"ctx": "W1", "text": "Prices peaked in 2008 and {subsequently} fell by 20%."},
       {"ctx": "W2", "text": "Many graduates take low-paid jobs and {subsequently} struggle with debt."},
       {"ctx": "reading", "text": "The drug was {subsequently} withdrawn from the market."},
       {"ctx": "news", "text": "He was arrested and {subsequently} released without charge."},
-      {"ctx": "form", "pos": "adjective", "text": "Numbers rose in {subsequent} years, reaching 5,000 by 2010."},
+      {"ctx": "S3", "text": "I moved here for work and {subsequently} met my wife."},
       {"ctx": "pair", "text": "Profits rose in 2015 and {subsequently} doubled by 2019."}
      ]},
     {"id": 43, "word": "subsidy", "sound": "SUHB-si-dee", "pos": "noun", "level": "C1", "topic": "government", "register": "neutral",
@@ -470,7 +470,7 @@
       {"ctx": "reading", "text": "Farm {subsidies} make up a large part of the EU budget."},
       {"ctx": "S3", "text": "In my country, students get a {subsidy} for public transport."},
       {"ctx": "news", "text": "The government plans to cut {subsidies} for fossil fuels."},
-      {"ctx": "form", "pos": "verb", "text": "Should governments {subsidise} museums and theatres?"},
+      {"ctx": "W1", "text": "{Subsidies} for museums fell from £50m to £30m between 2010 and 2020."},
       {"ctx": "pair", "text": "Housing {subsidies} for young families could boost birth rates."}
      ]},
     {"id": 44, "word": "infrastructure", "sound": "IN-fruh-struhk-cher", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
@@ -481,7 +481,7 @@
       {"ctx": "reading", "text": "Ageing {infrastructure} is a major cause of water leaks."},
       {"ctx": "S3", "text": "The {infrastructure} in my hometown has improved a lot."},
       {"ctx": "news", "text": "The storm caused serious damage to power {infrastructure}."},
-      {"ctx": "form", "pos": "adjective", "text": "The city faces major {infrastructural} challenges as it grows."},
+      {"ctx": "W1", "text": "Spending on transport {infrastructure} doubled between 2000 and 2020."},
       {"ctx": "pair", "text": "Good transport {infrastructure} attracts foreign investment."}
      ]},
     {"id": 45, "word": "scarcity", "sound": "SKAIR-si-tee", "pos": "noun", "level": "C1", "topic": "environment", "register": "formal",
@@ -492,7 +492,7 @@
       {"ctx": "reading", "text": "The {scarcity} of affordable housing pushes workers out of cities."},
       {"ctx": "S3", "text": "In summer, there's real water {scarcity} where my parents live."},
       {"ctx": "news", "text": "Farmers warn of a {scarcity} of workers at harvest time."},
-      {"ctx": "form", "pos": "adjective", "text": "Clean water is becoming increasingly {scarce} in the region."},
+      {"ctx": "W1", "text": "Water {scarcity} affected 40% of the region's farms by 2020."},
       {"ctx": "pair", "text": "Rising demand has led to a growing {scarcity} of resources."}
      ]},
     {"id": 46, "word": "disparity", "sound": "dih-SPAR-i-tee", "pos": "noun", "level": "C1", "topic": "data", "register": "formal",
@@ -503,18 +503,18 @@
       {"ctx": "W2", "text": "Governments should tackle the {disparity} between rich and poor."},
       {"ctx": "S3", "text": "There's a big {disparity} in wages between my city and the countryside."},
       {"ctx": "news", "text": "The report highlights regional {disparities} in life expectancy."},
-      {"ctx": "form", "pos": "adjective", "text": "The book links {disparate} ideas from science and art."},
+      {"ctx": "reading", "text": "The study found a wide {disparity} in pay between men and women."},
       {"ctx": "pair", "text": "Income {disparity} has grown in most rich countries."}
      ]},
     {"id": 47, "word": "twofold", "sound": "TOO-fohld", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "twice as much or as many", "plain": "double", "family": ["threefold", "fourfold"],
-     "pairs": ["a twofold increase", "increase twofold", "a threefold rise"],
+     "pairs": ["a twofold increase", "a twofold rise"],
      "examples": [
       {"ctx": "W1", "text": "Car ownership saw a {twofold} increase between 1990 and 2010."},
       {"ctx": "W2", "text": "The benefits of exercise are {twofold}: better health and better mood."},
-      {"ctx": "reading", "pos": "adverb", "text": "Demand for water is expected to rise {twofold} by 2050."},
-      {"ctx": "news", "pos": "adverb", "text": "Rents in the capital have risen {twofold} in a decade."},
-      {"ctx": "form", "pos": "adverb", "text": "Visitor numbers grew {fourfold} after the new airport opened."},
+      {"ctx": "reading", "text": "Experts predict a {twofold} rise in demand for water by 2050."},
+      {"ctx": "news", "text": "Rents in the capital have seen a {twofold} increase in a decade."},
+      {"ctx": "S3", "text": "I think we've seen a {twofold} increase in tourists here."},
       {"ctx": "pair", "text": "The study found a {twofold} increase in risk among smokers."}
      ]},
     {"id": 48, "word": "proliferation", "sound": "pruh-lif-uh-RAY-shuhn", "pos": "noun", "level": "C2", "topic": "technology", "register": "formal",
@@ -525,7 +525,7 @@
       {"ctx": "reading", "text": "The {proliferation} of smartphones has changed how we read."},
       {"ctx": "S3", "text": "I've noticed a {proliferation} of coffee shops near my office."},
       {"ctx": "news", "text": "World leaders discussed nuclear {proliferation} at the summit."},
-      {"ctx": "form", "pos": "verb", "text": "Online scams {proliferate} when regulation is weak."},
+      {"ctx": "W1", "text": "The {proliferation} of online scams tripled fraud reports by 2020."},
       {"ctx": "pair", "text": "Experts warn about the rapid {proliferation} of AI tools."}
      ]},
     {"id": 49, "word": "erosion", "sound": "ih-ROH-zhuhn", "pos": "noun", "level": "C1", "topic": "media", "register": "formal",
@@ -536,7 +536,7 @@
       {"ctx": "reading", "text": "Deforestation leads to soil {erosion} and flooding."},
       {"ctx": "S3", "text": "Coastal {erosion} is a big problem near my hometown."},
       {"ctx": "news", "text": "Critics warn of an {erosion} of press freedom."},
-      {"ctx": "form", "pos": "verb", "text": "Constant advertising can {erode} children's self-esteem."},
+      {"ctx": "W1", "text": "Coastal {erosion} destroyed 120 homes between 2000 and 2020."},
       {"ctx": "pair", "text": "Clickbait headlines add to the {erosion} of trust in news."}
      ]},
     {"id": 50, "word": "sedentary", "sound": "SED-n-tuh-ree", "pos": "adjective", "level": "C1", "topic": "health", "register": "formal",
@@ -552,24 +552,24 @@
      ]},
     {"id": 51, "word": "slump", "sound": "sluhmp", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to fall suddenly in value", "plain": "drop suddenly", "family": [],
-     "pairs": ["sales slump", "slump to", "a sharp slump in"],
+     "pairs": ["sales slump", "slump to", "slump sharply"],
      "examples": [
       {"ctx": "W1", "text": "Car sales {slumped} to 1.2 million in 2009, the lowest in a decade."},
       {"ctx": "W2", "text": "When tourism {slumps}, whole coastal towns can lose their income."},
       {"ctx": "S3", "text": "My motivation always {slumps} in the middle of the semester."},
       {"ctx": "news", "text": "The pound {slumped} against the dollar after the announcement."},
-      {"ctx": "form", "pos": "noun", "text": "The housing market is recovering from a long {slump}."},
+      {"ctx": "reading", "text": "House prices {slumped} after 2008 and took years to recover."},
       {"ctx": "pair", "text": "Profits {slumped} sharply in the final quarter of the year."}
      ]},
     {"id": 52, "word": "spike", "sound": "spyke", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "a sudden, short rise", "plain": "a sharp, brief jump", "family": ["spiked"],
-     "pairs": ["a spike in", "a sudden spike", "spike sharply"],
+     "pairs": ["a spike in", "a sudden spike", "a sharp spike"],
      "examples": [
       {"ctx": "W1", "text": "There was a brief {spike} in visitors in July, to 45,000."},
       {"ctx": "W2", "text": "A {spike} in youth crime is often linked to unemployment."},
       {"ctx": "S3", "text": "There's always a {spike} in flight prices around the holidays."},
       {"ctx": "news", "text": "Hospitals reported a {spike} in flu cases this week."},
-      {"ctx": "form", "pos": "verb", "text": "Electricity use {spiked} during the heatwave."},
+      {"ctx": "reading", "text": "There was a {spike} in electricity use during the heatwave."},
       {"ctx": "pair", "text": "The video caused a sudden {spike} in online searches."}
      ]},
     {"id": 53, "word": "degradation", "sound": "deg-ri-DAY-shuhn", "pos": "noun", "level": "C1", "topic": "environment", "register": "formal",
@@ -580,7 +580,7 @@
       {"ctx": "reading", "text": "Overgrazing is a major cause of land {degradation} in dry regions."},
       {"ctx": "S3", "text": "There's been serious {degradation} of the forests near my village."},
       {"ctx": "news", "text": "The report links soil {degradation} to falling crop yields."},
-      {"ctx": "form", "pos": "verb", "text": "Plastic takes centuries to {degrade} in the ocean."},
+      {"ctx": "W1", "text": "Land {degradation} cut crop yields by 20% over the decade."},
       {"ctx": "pair", "text": "Industrial farming can cause severe environmental {degradation}."}
      ]},
     {"id": 54, "word": "curriculum", "sound": "kuh-RIK-yuh-luhm", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -591,7 +591,7 @@
       {"ctx": "reading", "text": "The new {curriculum} places more emphasis on critical thinking."},
       {"ctx": "S3", "text": "Coding wasn't on the {curriculum} when I was at school."},
       {"ctx": "news", "text": "Schools must follow the national {curriculum} from next year."},
-      {"ctx": "form", "pos": "noun", "text": "Universities are redesigning their {curricula} for the AI era."},
+      {"ctx": "W1", "text": "Coding was on the {curriculum} in 30% of schools by 2020."},
       {"ctx": "pair", "text": "A broad {curriculum} prepares students for many careers."}
      ]},
     {"id": 55, "word": "automation", "sound": "aw-tuh-MAY-shuhn", "pos": "noun", "level": "C1", "topic": "technology", "register": "neutral",
@@ -602,7 +602,7 @@
       {"ctx": "reading", "text": "Factory {automation} has cut production costs by a third."},
       {"ctx": "S3", "text": "{Automation} at the supermarket means fewer cashiers these days."},
       {"ctx": "news", "text": "Unions fear job losses as {automation} spreads to warehouses."},
-      {"ctx": "form", "pos": "verb", "text": "Banks have {automated} most of their customer services."},
+      {"ctx": "W1", "text": "{Automation} replaced 15% of factory jobs between 2000 and 2020."},
       {"ctx": "pair", "text": "Increased {automation} could widen the gap between rich and poor."}
      ]},
     {"id": 56, "word": "level off", "sound": "lev-uhl-AWF", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -635,7 +635,7 @@
       {"ctx": "reading", "text": "Diabetes is a {chronic} condition that needs lifelong care."},
       {"ctx": "S3", "text": "My grandmother lives with {chronic} back pain."},
       {"ctx": "news", "text": "Hospitals face a {chronic} shortage of nurses."},
-      {"ctx": "form", "pos": "adverb", "text": "Many rural schools are {chronically} underfunded."},
+      {"ctx": "W1", "text": "Rural schools face a {chronic} shortage of 5,000 teachers."},
       {"ctx": "pair", "text": "Stress can make {chronic} pain much worse."}
      ]},
     {"id": 59, "word": "urbanisation", "sound": "ur-buh-ny-ZAY-shuhn", "pos": "noun", "level": "C1", "topic": "cities", "register": "formal",
@@ -646,7 +646,7 @@
       {"ctx": "reading", "text": "{Urbanisation} in China has moved hundreds of millions to cities."},
       {"ctx": "S3", "text": "{Urbanisation} has completely changed the area where I grew up."},
       {"ctx": "news", "text": "The UN warns that {urbanisation} is outpacing city planning."},
-      {"ctx": "form", "pos": "verb", "text": "As countries {urbanise}, family sizes tend to shrink."},
+      {"ctx": "W1", "text": "{Urbanisation} rose from 30% to 55% of the population by 2020."},
       {"ctx": "pair", "text": "The pace of {urbanisation} has slowed in Latin America."}
      ]},
     {"id": 60, "word": "productivity", "sound": "proh-duhk-TIV-i-tee", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
@@ -657,7 +657,7 @@
       {"ctx": "reading", "text": "Studies link open-plan offices to lower {productivity}."},
       {"ctx": "S3", "text": "My {productivity} is highest early in the morning."},
       {"ctx": "news", "text": "UK {productivity} growth has been weak since 2008."},
-      {"ctx": "form", "pos": "adjective", "text": "Short breaks help staff stay {productive} all day."},
+      {"ctx": "W1", "text": "{Productivity} rose by 12% after staff began taking short breaks."},
       {"ctx": "pair", "text": "Long working hours often lead to a drop in {productivity}."}
      ]},
     {"id": 61, "word": "taper off", "sound": "tay-per-AWF", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -673,13 +673,13 @@
      ]},
     {"id": 62, "word": "escalate", "sound": "ES-kuh-layt", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to rise or worsen quickly", "plain": "grow quickly; get worse", "family": ["escalation"],
-     "pairs": ["costs escalate", "escalate rapidly", "an escalation in"],
+     "pairs": ["costs escalate", "escalate rapidly", "tensions escalate"],
      "examples": [
       {"ctx": "W1", "text": "Spending on healthcare {escalated} from $2 billion to $5 billion."},
       {"ctx": "W2", "text": "Without dialogue, small disputes can {escalate} into conflict."},
       {"ctx": "S3", "text": "An argument with my neighbour {escalated} quite quickly once."},
       {"ctx": "news", "text": "Tensions {escalated} after the border incident on Sunday."},
-      {"ctx": "form", "pos": "noun", "text": "The report warns of an {escalation} in cyber attacks."},
+      {"ctx": "reading", "text": "The report warns that cyber attacks could {escalate} rapidly."},
       {"ctx": "pair", "text": "Fuel costs have {escalated} rapidly since last year."}
      ]},
     {"id": 63, "word": "offender", "sound": "uh-FEN-der", "pos": "noun", "level": "C1", "topic": "crime", "register": "neutral",
@@ -690,18 +690,18 @@
       {"ctx": "reading", "text": "Most {offenders} are under the age of twenty-five."},
       {"ctx": "S3", "text": "I think first-time {offenders} deserve a second chance."},
       {"ctx": "news", "text": "Repeat {offenders} will face longer sentences under the new law."},
-      {"ctx": "form", "pos": "noun", "text": "Driving without insurance is a serious {offence}."},
+      {"ctx": "W1", "text": "The number of young {offenders} fell by 20% between 2010 and 2020."},
       {"ctx": "pair", "text": "Community service works well for young {offenders}."}
      ]},
     {"id": 64, "word": "multinational", "sound": "muhl-tee-NASH-uh-nl", "pos": "adjective", "level": "C1", "topic": "globalisation", "register": "neutral",
      "meaning": "working in many countries", "plain": "operating in many countries", "family": ["multinationals"],
-     "pairs": ["a multinational company", "multinational corporations", "large multinationals"],
+     "pairs": ["a multinational company", "multinational corporations", "multinational firms"],
      "examples": [
       {"ctx": "W2", "text": "{Multinational} companies can avoid tax by moving profits abroad."},
       {"ctx": "reading", "text": "The study covered 300 {multinational} firms in 40 countries."},
       {"ctx": "S3", "text": "I'd love to work for a {multinational} company one day."},
-      {"ctx": "news", "pos": "noun", "text": "The {multinational} announced 2,000 job cuts in Europe."},
-      {"ctx": "form", "pos": "noun", "text": "Large {multinationals} now dominate the coffee industry."},
+      {"ctx": "news", "text": "A {multinational} company announced 2,000 job cuts in Europe."},
+      {"ctx": "W1", "text": "{Multinational} firms controlled 70% of the coffee market in 2020."},
       {"ctx": "pair", "text": "{Multinational} corporations shape what we eat and wear."}
      ]},
     {"id": 65, "word": "bias", "sound": "BY-uhs", "pos": "noun", "level": "C1", "topic": "media", "register": "neutral",
@@ -712,7 +712,7 @@
       {"ctx": "reading", "text": "The study corrected for {bias} in how people were chosen."},
       {"ctx": "S3", "text": "I try to read news from both sides to avoid {bias}."},
       {"ctx": "news", "text": "The broadcaster denied claims of {bias} in its election coverage."},
-      {"ctx": "form", "pos": "adjective", "text": "Some newspapers are openly {biased} towards one party."},
+      {"ctx": "W1", "text": "Two of the five newspapers showed a clear {bias} towards one party."},
       {"ctx": "pair", "text": "There is still a strong {bias} against older job applicants."}
      ]},
     {"id": 66, "word": "accelerate", "sound": "ak-SEL-uh-rayt", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -723,7 +723,7 @@
       {"ctx": "W2", "text": "The internet has {accelerated} the spread of global culture."},
       {"ctx": "S3", "text": "Moving abroad really {accelerated} my English learning."},
       {"ctx": "news", "text": "Melting ice is {accelerating} the rise in sea levels."},
-      {"ctx": "form", "pos": "noun", "text": "Experts warn of an {acceleration} in species loss."},
+      {"ctx": "reading", "text": "Experts warn that species loss is {accelerating}."},
       {"ctx": "pair", "text": "Tax cuts are meant to {accelerate} economic growth."}
      ]},
     {"id": 67, "word": "erratic", "sound": "ih-RAT-ik", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -734,7 +734,7 @@
       {"ctx": "W2", "text": "{Erratic} weather makes farming increasingly risky."},
       {"ctx": "S3", "text": "My sleep has been really {erratic} since I started night shifts."},
       {"ctx": "news", "text": "Police stopped the driver after noticing his {erratic} driving."},
-      {"ctx": "form", "pos": "adverb", "text": "Prices moved {erratically} throughout the decade."},
+      {"ctx": "reading", "text": "Prices were {erratic} throughout the decade."},
       {"ctx": "pair", "text": "Teachers noticed the boy's {erratic} behaviour in class."}
      ]},
     {"id": 68, "word": "legislation", "sound": "lej-is-LAY-shuhn", "pos": "noun", "level": "C1", "topic": "government", "register": "formal",
@@ -745,7 +745,7 @@
       {"ctx": "reading", "text": "Strict {legislation} cut air pollution in many European cities."},
       {"ctx": "S3", "text": "There's new {legislation} on e-scooters in my city."},
       {"ctx": "news", "text": "Parliament passed {legislation} banning single-use plastics."},
-      {"ctx": "form", "pos": "verb", "text": "It is difficult to {legislate} against online abuse."},
+      {"ctx": "W1", "text": "New {legislation} in 2018 cut plastic bag use by 80%."},
       {"ctx": "pair", "text": "Many countries have new {legislation} on data privacy."}
      ]},
     {"id": 69, "word": "empirical", "sound": "em-PIR-i-kuhl", "pos": "adjective", "level": "C1", "topic": "science", "register": "formal",
@@ -756,7 +756,7 @@
       {"ctx": "reading", "text": "The theory has not yet been tested by {empirical} research."},
       {"ctx": "S3", "text": "I prefer {empirical} arguments to personal opinions."},
       {"ctx": "news", "text": "The minister's claim lacks {empirical} support, experts say."},
-      {"ctx": "form", "pos": "adverb", "text": "The effect has been {empirically} tested in three countries."},
+      {"ctx": "W1", "text": "{Empirical} data from three countries supports the theory."},
       {"ctx": "pair", "text": "Researchers collected {empirical} data from 50 schools."}
      ]},
     {"id": 70, "word": "heritage", "sound": "HER-i-tij", "pos": "noun", "level": "C1", "topic": "culture", "register": "neutral",
@@ -778,7 +778,7 @@
       {"ctx": "W2", "text": "Investing savings in a {volatile} market is risky for most people."},
       {"ctx": "S3", "text": "The weather here is quite {volatile} in spring."},
       {"ctx": "news", "text": "Shares had a {volatile} week as investors reacted to the news."},
-      {"ctx": "form", "pos": "noun", "text": "Currency {volatility} hurts small exporters most."},
+      {"ctx": "reading", "text": "{Volatile} exchange rates hurt small exporters most."},
       {"ctx": "pair", "text": "Food prices are {volatile} in countries hit by drought."}
      ]},
     {"id": 72, "word": "moderate", "sound": "MOD-er-it", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -789,7 +789,7 @@
       {"ctx": "W2", "text": "Most people support {moderate} rather than extreme policies."},
       {"ctx": "S3", "text": "I'd say my English was at a {moderate} level before I moved."},
       {"ctx": "news", "text": "Economists forecast {moderate} growth of around 2% next year."},
-      {"ctx": "form", "pos": "adverb", "text": "Spending rose {moderately} between 2010 and 2015."},
+      {"ctx": "reading", "text": "Spending saw a {moderate} rise between 2010 and 2015."},
       {"ctx": "pair", "text": "Doctors recommend {moderate} exercise five days a week."}
      ]},
     {"id": 73, "word": "inherent", "sound": "in-HEER-uhnt", "pos": "adjective", "level": "C1", "topic": "general", "register": "formal",
@@ -800,18 +800,18 @@
       {"ctx": "reading", "text": "Some degree of error is {inherent} in any survey."},
       {"ctx": "S3", "text": "I think there's an {inherent} danger in extreme sports."},
       {"ctx": "news", "text": "Officials admitted the system had {inherent} weaknesses."},
-      {"ctx": "form", "pos": "adverb", "text": "No technology is {inherently} good or bad."},
+      {"ctx": "W1", "text": "Some risk is {inherent} in all investments, as the chart shows."},
       {"ctx": "pair", "text": "Conflict is {inherent} in any large organisation."}
      ]},
     {"id": 74, "word": "deplete", "sound": "di-PLEET", "pos": "verb", "level": "C1", "topic": "environment", "register": "formal",
      "meaning": "to reduce something greatly", "plain": "use up", "family": ["depletion"],
-     "pairs": ["deplete resources", "severely depleted", "ozone depletion"],
+     "pairs": ["deplete resources", "severely depleted", "deplete fish stocks"],
      "examples": [
       {"ctx": "W2", "text": "Overfishing has {depleted} fish stocks in many oceans."},
       {"ctx": "reading", "text": "Intensive farming {depletes} the nutrients in the soil."},
       {"ctx": "S3", "text": "Long exams really {deplete} my energy."},
       {"ctx": "news", "text": "Water reserves have been {depleted} by three years of drought."},
-      {"ctx": "form", "pos": "noun", "text": "The {depletion} of natural resources threatens future growth."},
+      {"ctx": "W1", "text": "Groundwater was {depleted} by 30% between 1990 and 2020."},
       {"ctx": "pair", "text": "Rich nations have {depleted} their forests for centuries."}
      ]},
     {"id": 75, "word": "rote", "sound": "roht", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -833,7 +833,7 @@
       {"ctx": "W2", "text": "Even a {modest} tax on sugar can change people's habits."},
       {"ctx": "S3", "text": "We stayed in a {modest} hotel near the station."},
       {"ctx": "news", "text": "The company reported {modest} growth in the third quarter."},
-      {"ctx": "form", "pos": "adverb", "text": "Prices increased {modestly} over the period."},
+      {"ctx": "reading", "text": "Prices saw a {modest} increase over the period."},
       {"ctx": "pair", "text": "Many artists live on a {modest} income."}
      ]},
     {"id": 77, "word": "considerable", "sound": "kuhn-SID-er-uh-buhl", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -844,7 +844,7 @@
       {"ctx": "W2", "text": "New airports come at {considerable} cost to the environment."},
       {"ctx": "S3", "text": "I spent a {considerable} amount of time preparing for this test."},
       {"ctx": "news", "text": "The new law has faced {considerable} opposition from farmers."},
-      {"ctx": "form", "pos": "adverb", "text": "Rents in the capital are {considerably} higher than elsewhere."},
+      {"ctx": "reading", "text": "Rents in the capital are a {considerable} burden for young workers."},
       {"ctx": "pair", "text": "Doctors are under {considerable} pressure in winter."}
      ]},
     {"id": 78, "word": "obsolete", "sound": "ob-suh-LEET", "pos": "adjective", "level": "C1", "topic": "technology", "register": "neutral",
@@ -855,7 +855,7 @@
       {"ctx": "reading", "text": "Fax machines became largely {obsolete} in the 2000s."},
       {"ctx": "S3", "text": "My old phone is {obsolete} now; it can't even run the apps."},
       {"ctx": "news", "text": "The army's equipment is {obsolete}, a report says."},
-      {"ctx": "form", "pos": "noun", "text": "Planned {obsolescence} forces people to replace devices often."},
+      {"ctx": "W1", "text": "By 2015, the fax machine had become {obsolete} in most offices."},
       {"ctx": "pair", "text": "Streaming has rendered DVDs almost {obsolete}."}
      ]},
     {"id": 79, "word": "epidemic", "sound": "ep-i-DEM-ik", "pos": "noun", "level": "C1", "topic": "health", "register": "neutral",
@@ -877,18 +877,18 @@
       {"ctx": "reading", "text": "Road {congestion} costs the economy billions each year."},
       {"ctx": "S3", "text": "{Congestion} in my city is terrible during rush hour."},
       {"ctx": "news", "text": "The new metro line has eased {congestion} on major roads."},
-      {"ctx": "form", "pos": "adjective", "text": "The centre is so {congested} that buses move at walking pace."},
+      {"ctx": "W1", "text": "Traffic {congestion} fell by 25% after the charge was introduced."},
       {"ctx": "pair", "text": "Wider roads rarely reduce traffic {congestion} for long."}
      ]},
     {"id": 81, "word": "notable", "sound": "NOH-tuh-buhl", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "worth noticing; important", "plain": "worth noticing", "family": ["notably"],
-     "pairs": ["a notable exception", "a notable increase", "most notably"],
+     "pairs": ["a notable exception", "a notable increase", "a notable feature of"],
      "examples": [
       {"ctx": "W1", "text": "The most {notable} change was in Asia, where sales tripled."},
       {"ctx": "W2", "text": "With a few {notable} exceptions, rich countries emit the most carbon."},
       {"ctx": "S3", "text": "The most {notable} thing about my city is its street food."},
       {"ctx": "news", "text": "The festival attracted several {notable} artists this year."},
-      {"ctx": "form", "pos": "adverb", "text": "Prices fell, {notably} for electronics and clothing."},
+      {"ctx": "reading", "text": "Prices fell, with a {notable} drop for electronics and clothing."},
       {"ctx": "pair", "text": "There was a {notable} increase in female graduates."}
      ]},
     {"id": 82, "word": "minimal", "sound": "MIN-uh-muhl", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
@@ -899,7 +899,7 @@
       {"ctx": "W2", "text": "Online courses can educate millions at {minimal} cost."},
       {"ctx": "S3", "text": "I try to keep my wardrobe {minimal} and practical."},
       {"ctx": "news", "text": "Officials said the leak had a {minimal} impact on wildlife."},
-      {"ctx": "form", "pos": "verb", "text": "Good design can {minimise} waste in factories."},
+      {"ctx": "reading", "text": "Well-designed factories produce {minimal} waste."},
       {"ctx": "pair", "text": "The new rules had {minimal} impact on traffic levels."}
      ]},
     {"id": 83, "word": "workforce", "sound": "WURK-fawrs", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
@@ -921,18 +921,18 @@
       {"ctx": "reading", "text": "Education in prison is a key part of {rehabilitation}."},
       {"ctx": "S3", "text": "My uncle did {rehabilitation} for months after his accident."},
       {"ctx": "news", "text": "The centre offers drug {rehabilitation} to young people."},
-      {"ctx": "form", "pos": "verb", "text": "It is cheaper to {rehabilitate} offenders than to jail them."},
+      {"ctx": "W1", "text": "{Rehabilitation} programmes cut reoffending from 50% to 30%."},
       {"ctx": "pair", "text": "{Rehabilitation} programmes reduce reoffending rates."}
      ]},
     {"id": 85, "word": "outsource", "sound": "OUT-sawrs", "pos": "verb", "level": "C1", "topic": "globalisation", "register": "neutral",
      "meaning": "to pay another firm to do work", "plain": "hire an outside company for work", "family": ["outsourcing"],
-     "pairs": ["outsource jobs", "outsource production to", "the outsourcing of"],
+     "pairs": ["outsource jobs", "outsource production to", "outsource services"],
      "examples": [
       {"ctx": "W2", "text": "When companies {outsource} jobs, local communities often suffer."},
       {"ctx": "reading", "text": "Customer service is often {outsourced} to call centres abroad."},
       {"ctx": "S3", "text": "My company {outsources} all its IT work."},
       {"ctx": "news", "text": "The bank plans to {outsource} 1,000 jobs to India."},
-      {"ctx": "form", "pos": "noun", "text": "{Outsourcing} has cut costs but harmed local employment."},
+      {"ctx": "W1", "text": "Firms {outsourced} 20% of their jobs to cheaper countries by 2010."},
       {"ctx": "pair", "text": "Clothing brands {outsource} production to factories in Asia."}
      ]},
     {"id": 86, "word": "fraction", "sound": "FRAK-shuhn", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -954,29 +954,29 @@
       {"ctx": "W2", "text": "Demand for housing far {exceeds} supply in most capital cities."},
       {"ctx": "S3", "text": "The trip {exceeded} all my expectations."},
       {"ctx": "news", "text": "Temperatures {exceeded} 40C in parts of Spain on Monday."},
-      {"ctx": "form", "pos": "adjective", "text": "{Excessive} screen time can harm young children's sleep."},
+      {"ctx": "reading", "text": "Screen time for young children often {exceeds} safe limits."},
       {"ctx": "pair", "text": "The project's costs {exceeded} the budget by 20%."}
      ]},
     {"id": 88, "word": "sensational", "sound": "sen-SAY-shuh-nl", "pos": "adjective", "level": "C1", "topic": "media", "register": "neutral",
      "meaning": "shocking, to attract attention", "plain": "shocking to get attention", "family": ["sensationalism", "sensationalist"],
-     "pairs": ["sensational headlines", "sensational stories", "sensationalist reporting"],
+     "pairs": ["sensational headlines", "sensational stories", "sensational news"],
      "examples": [
       {"ctx": "W2", "text": "{Sensational} headlines attract readers but spread fear."},
       {"ctx": "reading", "text": "Tabloids often make crime stories more {sensational} than they are."},
       {"ctx": "S3", "text": "I don't trust {sensational} stories on social media."},
       {"ctx": "news", "text": "The paper apologised for its {sensational} coverage of the trial."},
-      {"ctx": "form", "pos": "noun", "text": "Critics accuse the channel of {sensationalism}."},
+      {"ctx": "W1", "text": "Over half of the headlines studied were {sensational}."},
       {"ctx": "pair", "text": "The magazine is known for {sensational} stories about celebrities."}
      ]},
     {"id": 89, "word": "regulate", "sound": "REG-yuh-layt", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
      "meaning": "to control with rules", "plain": "control with rules", "family": ["regulation", "regulatory"],
-     "pairs": ["strictly regulate", "regulate the industry", "tighter regulation"],
+     "pairs": ["strictly regulate", "regulate the industry", "regulate the use of"],
      "examples": [
       {"ctx": "W2", "text": "Governments must {regulate} social media more strictly."},
       {"ctx": "reading", "text": "Sleep helps the body {regulate} hormones and appetite."},
       {"ctx": "S3", "text": "I use an app to {regulate} how long I spend online."},
       {"ctx": "news", "text": "New laws will {regulate} the use of facial recognition."},
-      {"ctx": "form", "pos": "noun", "text": "Tighter {regulation} of banks could prevent another crisis."},
+      {"ctx": "W1", "text": "Banks were more strictly {regulated} after the 2008 crisis."},
       {"ctx": "pair", "text": "Pharmacies are strictly {regulated} in most countries."}
      ]},
     {"id": 90, "word": "hypothesis", "sound": "hy-POTH-uh-sis", "pos": "noun", "level": "C1", "topic": "science", "register": "formal",
@@ -987,7 +987,7 @@
       {"ctx": "reading", "text": "The results support the {hypothesis} that sleep improves memory."},
       {"ctx": "S3", "text": "My {hypothesis} is that people are happier in smaller towns."},
       {"ctx": "news", "text": "A new study challenges the {hypothesis} that dinosaurs died quickly."},
-      {"ctx": "form", "pos": "noun", "text": "The team tested three {hypotheses} about the cause."},
+      {"ctx": "W1", "text": "Data from 2010 to 2020 supports the {hypothesis}."},
       {"ctx": "pair", "text": "Researchers designed an experiment to test the {hypothesis}."}
      ]},
     {"id": 91, "word": "surpass", "sound": "ser-PAS", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -998,29 +998,29 @@
       {"ctx": "W2", "text": "Machines may one day {surpass} humans in most tasks."},
       {"ctx": "S3", "text": "The new tower {surpassed} the old one as the city's tallest."},
       {"ctx": "news", "text": "Ticket sales have already {surpassed} last year's total."},
-      {"ctx": "form", "pos": "adjective", "text": "The view from the summit is {unsurpassed}."},
+      {"ctx": "reading", "text": "The new bridge {surpassed} the old one as the longest in Asia."},
       {"ctx": "pair", "text": "The athlete {surpassed} the world record by two seconds."}
      ]},
     {"id": 92, "word": "equivalent", "sound": "ih-KWIV-uh-luhnt", "pos": "noun", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "something equal in value", "plain": "equal amount; same as", "family": ["equivalence"],
-     "pairs": ["the equivalent of", "equivalent to", "roughly equivalent"],
+     "pairs": ["the equivalent of", "the modern equivalent", "the nearest equivalent"],
      "examples": [
       {"ctx": "W1", "text": "Spending fell by $3 million, the {equivalent} of 15%."},
       {"ctx": "W2", "text": "A degree in one country may have no {equivalent} in another."},
       {"ctx": "S3", "text": "Some words in my language have no English {equivalent}."},
-      {"ctx": "news", "pos": "adjective", "text": "The fine is {equivalent} to a year's salary for most workers."},
-      {"ctx": "reading", "pos": "adjective", "text": "The energy saved is {equivalent} to powering 5,000 homes."},
+      {"ctx": "news", "text": "The fine is the {equivalent} of a year's salary for most workers."},
+      {"ctx": "reading", "text": "The energy saved is the {equivalent} of powering 5,000 homes."},
       {"ctx": "pair", "text": "Each person wastes the {equivalent} of 100kg of food a year."}
      ]},
     {"id": 93, "word": "assimilate", "sound": "uh-SIM-uh-layt", "pos": "verb", "level": "C1", "topic": "culture", "register": "formal",
      "meaning": "to become part of a group", "plain": "fit into a new culture", "family": ["assimilation"],
-     "pairs": ["assimilate into", "fully assimilate", "cultural assimilation"],
+     "pairs": ["assimilate into", "fully assimilate", "assimilate quickly"],
      "examples": [
       {"ctx": "W2", "text": "Immigrants should not be forced to {assimilate} completely."},
       {"ctx": "reading", "text": "Migrants' children usually {assimilate} faster than their parents."},
       {"ctx": "S3", "text": "It took me a year to {assimilate} into university life."},
       {"ctx": "news", "text": "The programme helps refugees {assimilate} into new communities."},
-      {"ctx": "form", "pos": "noun", "text": "Full {assimilation} can lead to the loss of minority languages."},
+      {"ctx": "W1", "text": "Within ten years, 80% of the migrants had fully {assimilated}."},
       {"ctx": "pair", "text": "Children tend to {assimilate} into a new culture quickly."}
      ]},
     {"id": 94, "word": "constraint", "sound": "kuhn-STRAYNT", "pos": "noun", "level": "C1", "topic": "general", "register": "formal",
@@ -1031,7 +1031,7 @@
       {"ctx": "reading", "text": "Lack of water is the main {constraint} on farming in the region."},
       {"ctx": "S3", "text": "Because of time {constraints}, I couldn't visit every museum."},
       {"ctx": "news", "text": "Hospitals are operating under severe financial {constraints}."},
-      {"ctx": "form", "pos": "verb", "text": "Growth is {constrained} by a shortage of skilled workers."},
+      {"ctx": "W1", "text": "Budget {constraints} cut the number of new hospitals from 12 to 7."},
       {"ctx": "pair", "text": "Cost is a major {constraint} for students who want to study abroad."}
      ]},
     {"id": 95, "word": "conservation", "sound": "kon-ser-VAY-shuhn", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
@@ -1042,7 +1042,7 @@
       {"ctx": "reading", "text": "{Conservation} efforts have saved the species from extinction."},
       {"ctx": "S3", "text": "I volunteered on a turtle {conservation} project last summer."},
       {"ctx": "news", "text": "A new {conservation} area will protect 2,000 square km of forest."},
-      {"ctx": "form", "pos": "verb", "text": "Simple habits can help {conserve} water at home."},
+      {"ctx": "W1", "text": "Spending on wildlife {conservation} rose by 40% between 2010 and 2020."},
       {"ctx": "pair", "text": "Energy {conservation} is the cheapest way to cut emissions."}
      ]},
     {"id": 96, "word": "virtually", "sound": "VUR-choo-uh-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "neutral",
@@ -1058,13 +1058,13 @@
      ]},
     {"id": 97, "word": "per capita", "sound": "per-KAP-i-tuh", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "for each person", "plain": "per person", "family": [],
-     "pairs": ["per capita income", "GDP per capita", "spending per capita"],
+     "pairs": ["per capita income", "GDP per capita", "per capita spending"],
      "examples": [
-      {"ctx": "W1", "pos": "adverb", "text": "Meat consumption was highest in the US, at 120kg {per capita}."},
-      {"ctx": "W2", "pos": "adverb", "text": "Rich countries produce far more waste {per capita} than poor ones."},
+      {"ctx": "W1", "text": "The US had the highest {per capita} meat consumption, at 120kg."},
+      {"ctx": "W2", "text": "Rich countries have far higher {per capita} waste than poor ones."},
       {"ctx": "reading", "text": "{Per capita} income doubled between 1990 and 2010."},
       {"ctx": "news", "text": "The country has the highest {per capita} rate of car ownership."},
-      {"ctx": "S3", "pos": "adverb", "text": "My town has a lot of restaurants {per capita}."},
+      {"ctx": "S3", "text": "I think {per capita} spending on health is quite low here."},
       {"ctx": "pair", "text": "GDP {per capita} is a common measure of living standards."}
      ]},
     {"id": 98, "word": "literacy", "sound": "LIT-er-uh-see", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -1075,7 +1075,7 @@
       {"ctx": "W2", "text": "Digital {literacy} is now as important as reading and writing."},
       {"ctx": "reading", "text": "Free schooling greatly improved {literacy} in rural areas."},
       {"ctx": "S3", "text": "My grandparents' generation had much lower {literacy} rates."},
-      {"ctx": "form", "pos": "adjective", "text": "Almost a fifth of adults in the region are not fully {literate}."},
+      {"ctx": "news", "text": "Almost a fifth of adults in the region lack basic {literacy}."},
       {"ctx": "pair", "text": "Financial {literacy} should be taught in secondary schools."}
      ]},
     {"id": 99, "word": "breakthrough", "sound": "BRAYK-throo", "pos": "noun", "level": "C1", "topic": "technology", "register": "neutral",
@@ -1097,7 +1097,7 @@
       {"ctx": "reading", "text": "{Preventive} medicine focuses on diet, exercise and screening."},
       {"ctx": "S3", "text": "I think {preventive} care like yearly check-ups is really important."},
       {"ctx": "news", "text": "The city took {preventive} measures ahead of the storm."},
-      {"ctx": "form", "pos": "noun", "text": "{Prevention} is better than cure, as the saying goes."},
+      {"ctx": "W1", "text": "Spending on {preventive} care rose from 3% to 5% of the health budget."},
       {"ctx": "pair", "text": "Vaccines are among the most effective {preventive} measures."}
      ]},
     {"id": 101, "word": "bulk", "sound": "buhlk", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -1113,25 +1113,25 @@
      ]},
     {"id": 102, "word": "correspond", "sound": "kor-uh-SPOND", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to match or be similar to", "plain": "match", "family": ["corresponding"],
-     "pairs": ["correspond to", "correspond with", "the corresponding period"],
+     "pairs": ["correspond to", "correspond with", "correspond closely"],
      "examples": [
       {"ctx": "W1", "text": "Each colour on the map {corresponds} to a different land use."},
       {"ctx": "W2", "text": "Pay rarely {corresponds} to how useful a job is to society."},
       {"ctx": "S3", "text": "My dream job doesn't really {correspond} to what I studied."},
       {"ctx": "news", "text": "The rise in cases {corresponded} with colder weather."},
-      {"ctx": "form", "pos": "adjective", "text": "Sales were lower than in the {corresponding} period last year."},
+      {"ctx": "reading", "text": "The rise in sales {corresponds} with the advertising campaign."},
       {"ctx": "pair", "text": "The figures closely {correspond} with last year's survey."}
      ]},
     {"id": 103, "word": "sprawl", "sound": "sprawl", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
      "meaning": "uncontrolled spread of a city", "plain": "a city spreading out", "family": ["sprawling"],
-     "pairs": ["urban sprawl", "suburban sprawl", "a sprawling city"],
+     "pairs": ["urban sprawl", "suburban sprawl", "unchecked sprawl"],
      "examples": [
       {"ctx": "W1", "text": "The map shows suburban {sprawl} to the north of the river by 2020."},
       {"ctx": "W2", "text": "Urban {sprawl} increases car use and destroys farmland."},
       {"ctx": "reading", "text": "Suburban {sprawl} makes public transport expensive to run."},
       {"ctx": "S3", "text": "My hometown has turned into one big {sprawl} of shopping malls."},
       {"ctx": "news", "text": "Planners want to limit {sprawl} by building upwards."},
-      {"ctx": "form", "pos": "adjective", "text": "Los Angeles is a famously {sprawling} city."}
+      {"ctx": "pair", "text": "Los Angeles is famous for its urban {sprawl}."}
      ]},
     {"id": 104, "word": "burnout", "sound": "BURN-out", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
      "meaning": "exhaustion from too much work", "plain": "exhaustion from overwork", "family": ["burned out"],
@@ -1141,7 +1141,7 @@
       {"ctx": "reading", "text": "{Burnout} is especially common among nurses and teachers."},
       {"ctx": "S3", "text": "I had {burnout} in my last job, so I now work fewer hours."},
       {"ctx": "news", "text": "A survey found that half of young workers fear {burnout}."},
-      {"ctx": "form", "pos": "adjective", "text": "After six months of night shifts, I felt completely {burned out}."},
+      {"ctx": "W1", "text": "Teacher {burnout} rose sharply, with 40% reporting symptoms in 2022."},
       {"ctx": "pair", "text": "Flexible hours can lower the risk of {burnout}."}
      ]},
     {"id": 105, "word": "juvenile", "sound": "JOO-vuh-nyle", "pos": "adjective", "level": "C1", "topic": "crime", "register": "formal",
@@ -1152,7 +1152,7 @@
       {"ctx": "reading", "text": "{Juvenile} offenders are tried in special courts."},
       {"ctx": "S3", "text": "I think {juvenile} crime has gone down in my area."},
       {"ctx": "news", "text": "{Juvenile} arrests fell by a third over the past decade."},
-      {"ctx": "form", "pos": "noun", "text": "The police arrested two {juveniles} near the scene."},
+      {"ctx": "W1", "text": "{Juvenile} crime fell by a third between 2005 and 2015."},
       {"ctx": "pair", "text": "The case was heard in a {juvenile} court."}
      ]},
     {"id": 106, "word": "conversely", "sound": "KON-vurs-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -1174,7 +1174,7 @@
       {"ctx": "W2", "text": "Teachers deserve salaries {comparable} to those of doctors."},
       {"ctx": "S3", "text": "The prices here are {comparable} to my hometown."},
       {"ctx": "news", "text": "No {comparable} storm has hit the region in 50 years."},
-      {"ctx": "form", "pos": "adverb", "text": "The two schools are {comparably} sized but differ in results."},
+      {"ctx": "reading", "text": "The two schools are {comparable} in size but differ in results."},
       {"ctx": "pair", "text": "There are no {comparable} figures for earlier years."}
      ]},
     {"id": 108, "word": "interconnected", "sound": "in-ter-kuh-NEK-tid", "pos": "adjective", "level": "C1", "topic": "globalisation", "register": "formal",
@@ -1185,7 +1185,7 @@
       {"ctx": "reading", "text": "Climate and food security are closely {interconnected}."},
       {"ctx": "S3", "text": "Social media makes us feel more {interconnected} but also lonelier."},
       {"ctx": "news", "text": "Global supply chains are more {interconnected} than ever."},
-      {"ctx": "form", "pos": "noun", "text": "The {interconnection} of markets increases financial risk."},
+      {"ctx": "W1", "text": "By 2020, the world's markets were closely {interconnected}."},
       {"ctx": "pair", "text": "Economies have become increasingly {interconnected} since the 1990s."}
      ]},
     {"id": 109, "word": "censorship", "sound": "SEN-ser-ship", "pos": "noun", "level": "C1", "topic": "media", "register": "formal",
@@ -1196,18 +1196,18 @@
       {"ctx": "reading", "text": "Strict {censorship} limited what writers could publish."},
       {"ctx": "S3", "text": "I think some {censorship} of violent content is reasonable."},
       {"ctx": "news", "text": "Journalists protested against new internet {censorship} laws."},
-      {"ctx": "form", "pos": "verb", "text": "The government {censored} news about the protests."},
+      {"ctx": "W1", "text": "Internet {censorship} increased in 12 of the 20 countries studied."},
       {"ctx": "pair", "text": "Government {censorship} of the press threatens democracy."}
      ]},
     {"id": 110, "word": "enforce", "sound": "in-FAWRS", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
      "meaning": "to make people obey a rule", "plain": "make people follow (a law)", "family": ["enforcement"],
-     "pairs": ["enforce the law", "strictly enforce", "law enforcement"],
+     "pairs": ["enforce the law", "strictly enforce", "enforce a ban"],
      "examples": [
       {"ctx": "W2", "text": "Laws against littering are rarely {enforced}."},
       {"ctx": "reading", "text": "Speed limits are easier to {enforce} with cameras."},
       {"ctx": "S3", "text": "My school {enforced} a strict no-phone rule."},
       {"ctx": "news", "text": "Police will {enforce} the new parking rules from Monday."},
-      {"ctx": "form", "pos": "noun", "text": "Better {enforcement} could reduce illegal fishing."},
+      {"ctx": "W1", "text": "Illegal fishing fell by half once the rules were {enforced}."},
       {"ctx": "pair", "text": "Officials must strictly {enforce} safety standards in factories."}
      ]},
     {"id": 111, "word": "discrepancy", "sound": "dih-SKREP-uhn-see", "pos": "noun", "level": "C2", "topic": "data", "register": "formal",
@@ -1240,7 +1240,7 @@
       {"ctx": "reading", "text": "The study was {rigorous}, with over 10,000 participants."},
       {"ctx": "S3", "text": "The training for my job was quite {rigorous}."},
       {"ctx": "news", "text": "The new exam is more {rigorous} than the old one."},
-      {"ctx": "form", "pos": "adverb", "text": "Every claim in the report was {rigorously} checked."},
+      {"ctx": "W1", "text": "All 50 products went through {rigorous} safety testing."},
       {"ctx": "pair", "text": "Universities should keep {rigorous} academic standards."}
      ]},
     {"id": 114, "word": "indigenous", "sound": "in-DIJ-uh-nuhs", "pos": "adjective", "level": "C1", "topic": "culture", "register": "formal",
@@ -1262,19 +1262,19 @@
       {"ctx": "reading", "text": "The {implications} of the findings are still unclear."},
       {"ctx": "S3", "text": "I hadn't thought about the {implications} of moving abroad."},
       {"ctx": "news", "text": "The ruling has wide {implications} for online privacy."},
-      {"ctx": "form", "pos": "verb", "text": "The data {imply} that the policy is working."},
+      {"ctx": "W1", "text": "The rising figures have serious {implications} for hospitals."},
       {"ctx": "pair", "text": "The study considers the wider {implications} for public health."}
      ]},
     {"id": 116, "word": "project", "sound": "pruh-JEKT", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to predict a future amount", "plain": "forecast", "family": ["projection", "projected"],
-     "pairs": ["be projected to", "projected growth", "projections show"],
+     "pairs": ["be projected to", "project growth of", "project a rise in"],
      "examples": [
       {"ctx": "W1", "text": "The number of cars is {projected} to reach 3 million by 2040."},
       {"ctx": "W2", "text": "Global population is {projected} to peak this century."},
       {"ctx": "reading", "text": "Sea levels are {projected} to rise by up to a metre by 2100."},
       {"ctx": "news", "text": "The airline {projects} record profits this year."},
-      {"ctx": "form", "pos": "noun", "text": "Official {projections} show a shortage of 50,000 nurses."},
-      {"ctx": "pair", "pos": "adjective", "text": "{Projected} growth for next year has been cut to 1%."}
+      {"ctx": "S3", "text": "Experts say my city is {projected} to double in size by 2050."},
+      {"ctx": "pair", "text": "Growth is {projected} to slow to 1% next year."}
      ]},
     {"id": 117, "word": "anticipate", "sound": "an-TIS-uh-payt", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to expect something to happen", "plain": "expect", "family": ["anticipation"],
@@ -1284,7 +1284,7 @@
       {"ctx": "W2", "text": "Good leaders {anticipate} problems before they arise."},
       {"ctx": "S3", "text": "I didn't {anticipate} how hard the first year abroad would be."},
       {"ctx": "news", "text": "The decision was widely {anticipated} by investors."},
-      {"ctx": "form", "pos": "noun", "text": "There is great {anticipation} ahead of the final."},
+      {"ctx": "reading", "text": "Organisers {anticipate} a record crowd for the final."},
       {"ctx": "pair", "text": "Experts {anticipate} a rise in demand for electric cars."}
      ]},
     {"id": 118, "word": "biodiversity", "sound": "by-oh-dy-VUR-si-tee", "pos": "noun", "level": "C1", "topic": "environment", "register": "formal",
@@ -1306,7 +1306,7 @@
       {"ctx": "reading", "text": "Germany is known for its strong {vocational} education system."},
       {"ctx": "S3", "text": "My brother chose a {vocational} course in cooking."},
       {"ctx": "news", "text": "The government will fund 50,000 new {vocational} places."},
-      {"ctx": "form", "pos": "noun", "text": "She found her true {vocation} in nursing."},
+      {"ctx": "W1", "text": "Enrolment in {vocational} courses rose from 20% to 35% of students."},
       {"ctx": "pair", "text": "Young people need more practical, {vocational} skills."}
      ]},
     {"id": 120, "word": "surveillance", "sound": "ser-VAY-luhns", "pos": "noun", "level": "C1", "topic": "technology", "register": "formal",
@@ -1322,13 +1322,13 @@
      ]},
     {"id": 121, "word": "cumulative", "sound": "KYOO-myuh-luh-tiv", "pos": "adjective", "level": "C2", "topic": "data", "register": "formal",
      "meaning": "growing by being added to", "plain": "added together over time", "family": ["cumulatively"],
-     "pairs": ["a cumulative effect", "a cumulative total", "cumulatively"],
+     "pairs": ["a cumulative effect", "a cumulative total", "the cumulative impact of"],
      "examples": [
       {"ctx": "W1", "text": "{Cumulative} sales reached 10 million units by 2018."},
       {"ctx": "W2", "text": "The {cumulative} effect of small changes can be huge."},
       {"ctx": "reading", "text": "Each test score adds to a {cumulative} final grade."},
       {"ctx": "news", "text": "The {cumulative} cost of the project has passed $5 billion."},
-      {"ctx": "form", "pos": "adverb", "text": "{Cumulatively}, these small savings add up to millions."},
+      {"ctx": "S3", "text": "I think the {cumulative} effect of small savings is huge."},
       {"ctx": "pair", "text": "The {cumulative} total for the decade was 2.4 million."}
      ]},
     {"id": 122, "word": "consistently", "sound": "kuhn-SIS-tuhnt-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "neutral",
@@ -1339,7 +1339,7 @@
       {"ctx": "W2", "text": "Countries that {consistently} invest in education grow faster."},
       {"ctx": "S3", "text": "My best friend is {consistently} late, which drives me crazy."},
       {"ctx": "news", "text": "The team has performed {consistently} well this season."},
-      {"ctx": "form", "pos": "noun", "text": "{Consistency} is more important than talent in sport."},
+      {"ctx": "reading", "text": "Top athletes train {consistently}, not just before big events."},
       {"ctx": "pair", "text": "Unemployment stayed {consistently} high in the north."}
      ]},
     {"id": 123, "word": "susceptible", "sound": "suh-SEP-tuh-buhl", "pos": "adjective", "level": "C1", "topic": "health", "register": "formal",
@@ -1350,7 +1350,7 @@
       {"ctx": "reading", "text": "Older people are more {susceptible} to heat stroke."},
       {"ctx": "S3", "text": "I'm quite {susceptible} to colds in winter."},
       {"ctx": "news", "text": "Coastal towns are particularly {susceptible} to flooding."},
-      {"ctx": "form", "pos": "noun", "text": "Stress increases our {susceptibility} to illness."},
+      {"ctx": "W1", "text": "Children under 5 were the most {susceptible} to the virus."},
       {"ctx": "pair", "text": "Young plants are highly {susceptible} to frost."}
      ]},
     {"id": 124, "word": "amenity", "sound": "uh-MEN-i-tee", "pos": "noun", "level": "C1", "topic": "cities", "register": "formal",
@@ -1372,18 +1372,18 @@
       {"ctx": "reading", "text": "Many successful {entrepreneurs} failed several times before."},
       {"ctx": "S3", "text": "My uncle is an {entrepreneur} who runs three cafés."},
       {"ctx": "news", "text": "A local {entrepreneur} has won a national business award."},
-      {"ctx": "form", "pos": "adjective", "text": "Schools should encourage an {entrepreneurial} spirit."},
+      {"ctx": "W1", "text": "The number of young {entrepreneurs} doubled between 2010 and 2020."},
       {"ctx": "pair", "text": "The fund supports aspiring {entrepreneurs} in rural areas."}
      ]},
     {"id": 126, "word": "intermittent", "sound": "in-ter-MIT-nt", "pos": "adjective", "level": "C2", "topic": "data", "register": "formal",
      "meaning": "stopping and starting again", "plain": "on and off", "family": ["intermittently"],
-     "pairs": ["intermittent rain", "intermittent problems", "intermittently"],
+     "pairs": ["intermittent rain", "intermittent problems", "intermittent power cuts"],
      "examples": [
       {"ctx": "W1", "text": "Growth was {intermittent}, with short rises followed by long falls."},
       {"ctx": "W2", "text": "Wind and solar are {intermittent}, so storage is essential."},
       {"ctx": "S3", "text": "The Wi-Fi in my flat is {intermittent} at best."},
       {"ctx": "news", "text": "Forecasters expect {intermittent} rain throughout the weekend."},
-      {"ctx": "form", "pos": "adverb", "text": "Production continued {intermittently} until the factory closed."},
+      {"ctx": "reading", "text": "Production was {intermittent} until the factory finally closed."},
       {"ctx": "pair", "text": "Users reported {intermittent} problems with the app."}
      ]},
     {"id": 127, "word": "incremental", "sound": "in-kruh-MEN-tl", "pos": "adjective", "level": "C2", "topic": "data", "register": "formal",
@@ -1394,18 +1394,18 @@
       {"ctx": "W2", "text": "{Incremental} change is often more lasting than sudden reform."},
       {"ctx": "S3", "text": "My progress in English has been slow and {incremental}."},
       {"ctx": "news", "text": "The company announced {incremental} improvements to its phones."},
-      {"ctx": "form", "pos": "adverb", "text": "Salaries rise {incrementally} with each year of service."},
+      {"ctx": "reading", "text": "Salaries rise in {incremental} steps with each year of service."},
       {"ctx": "pair", "text": "Small, {incremental} increases in tax are easier to accept."}
      ]},
     {"id": 128, "word": "reoffend", "sound": "ree-uh-FEND", "pos": "verb", "level": "C1", "topic": "crime", "register": "formal",
      "meaning": "to commit another crime", "plain": "commit crime again", "family": ["reoffending"],
-     "pairs": ["likely to reoffend", "reoffending rates", "reduce reoffending"],
+     "pairs": ["likely to reoffend", "reoffend within a year"],
      "examples": [
       {"ctx": "W2", "text": "Education in prison makes people less likely to {reoffend}."},
       {"ctx": "reading", "text": "In the study, a third of released prisoners {reoffended} within a year."},
       {"ctx": "S3", "text": "If prisons don't help people, they'll just {reoffend}."},
       {"ctx": "news", "text": "Most young people who {reoffend} have no stable home, a report says."},
-      {"ctx": "form", "pos": "noun", "text": "Job training in prison can reduce {reoffending}."},
+      {"ctx": "W1", "text": "Only 20% of trained prisoners {reoffended}, against 45% of others."},
       {"ctx": "pair", "text": "Young men are the group most likely to {reoffend}."}
      ]},
     {"id": 129, "word": "exploitation", "sound": "ek-sploy-TAY-shuhn", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "formal",
@@ -1416,7 +1416,7 @@
       {"ctx": "reading", "text": "The {exploitation} of natural resources damaged the island."},
       {"ctx": "S3", "text": "I avoid brands that are known for {exploitation}."},
       {"ctx": "news", "text": "Police uncovered the {exploitation} of migrant workers on farms."},
-      {"ctx": "form", "pos": "verb", "text": "Some firms {exploit} weak labour laws in poorer countries."},
+      {"ctx": "W1", "text": "The {exploitation} of child workers fell by 30% over the decade."},
       {"ctx": "pair", "text": "Laws must protect children from economic {exploitation}."}
      ]},
     {"id": 130, "word": "misinformation", "sound": "mis-in-fer-MAY-shuhn", "pos": "noun", "level": "C1", "topic": "media", "register": "neutral",
@@ -1427,18 +1427,18 @@
       {"ctx": "reading", "text": "{Misinformation} spreads faster online than true news."},
       {"ctx": "S3", "text": "My parents sometimes share {misinformation} without realising."},
       {"ctx": "news", "text": "The ministry launched a campaign against health {misinformation}."},
-      {"ctx": "form", "pos": "adjective", "text": "Many voters were {misinformed} about the new policy."},
+      {"ctx": "W1", "text": "Health {misinformation} on social media doubled during 2020."},
       {"ctx": "pair", "text": "Bots are often used to spread {misinformation}."}
      ]},
     {"id": 131, "word": "exponential", "sound": "ek-spoh-NEN-shuhl", "pos": "adjective", "level": "C2", "topic": "data", "register": "formal",
      "meaning": "increasing faster and faster", "plain": "growing faster and faster", "family": ["exponentially"],
-     "pairs": ["exponential growth", "an exponential rise", "grow exponentially"],
+     "pairs": ["exponential growth", "an exponential rise", "an exponential increase"],
      "examples": [
       {"ctx": "W1", "text": "The graph shows an {exponential} curve, rising faster each year."},
       {"ctx": "W2", "text": "Technology is changing at an {exponential} rate."},
       {"ctx": "S3", "text": "There's been an {exponential} rise in food delivery apps."},
       {"ctx": "news", "text": "Experts warned of an {exponential} increase in cases."},
-      {"ctx": "form", "pos": "adverb", "text": "Computing power has grown {exponentially} since the 1960s."},
+      {"ctx": "reading", "text": "Computing power has seen {exponential} growth since the 1960s."},
       {"ctx": "pair", "text": "The virus showed {exponential} growth in its early weeks."}
      ]},
     {"id": 132, "word": "halve", "sound": "hahv", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -1460,29 +1460,29 @@
       {"ctx": "reading", "text": "{Bureaucracy} slowed the delivery of aid after the earthquake."},
       {"ctx": "S3", "text": "Getting a visa involved a lot of {bureaucracy}."},
       {"ctx": "news", "text": "The new minister promised to cut {bureaucracy} in schools."},
-      {"ctx": "form", "pos": "adjective", "text": "Hospitals waste time on {bureaucratic} paperwork."},
+      {"ctx": "W1", "text": "Doctors spent 30% of their time dealing with {bureaucracy} in 2020."},
       {"ctx": "pair", "text": "Doctors complain about government {bureaucracy}."}
      ]},
     {"id": 134, "word": "conclusive", "sound": "kuhn-KLOO-siv", "pos": "adjective", "level": "C1", "topic": "science", "register": "formal",
      "meaning": "proving something without doubt", "plain": "final; proving it clearly", "family": ["conclusively", "inconclusive"],
-     "pairs": ["conclusive evidence", "conclusive proof", "inconclusive results"],
+     "pairs": ["conclusive evidence", "conclusive proof", "far from conclusive"],
      "examples": [
       {"ctx": "W2", "text": "Without {conclusive} evidence, banning the product would be unfair."},
       {"ctx": "reading", "text": "More research is needed before a {conclusive} answer is possible."},
       {"ctx": "S3", "text": "I don't think there's {conclusive} proof that coffee is bad for you."},
       {"ctx": "news", "text": "Tests on the water were not {conclusive}, officials said."},
-      {"ctx": "form", "pos": "adjective", "text": "The results of the trial were {inconclusive}."},
+      {"ctx": "W1", "text": "The trial gave {conclusive} evidence that the drug works."},
       {"ctx": "pair", "text": "Scientists now have {conclusive} proof of the link."}
      ]},
     {"id": 135, "word": "conformity", "sound": "kuhn-FAWR-mi-tee", "pos": "noun", "level": "C1", "topic": "culture", "register": "formal",
      "meaning": "behaving like everyone else", "plain": "following the group", "family": ["conform"],
-     "pairs": ["pressure for conformity", "social conformity", "conform to"],
+     "pairs": ["pressure for conformity", "social conformity", "a culture of conformity"],
      "examples": [
       {"ctx": "W2", "text": "School uniforms encourage {conformity} rather than creativity."},
       {"ctx": "reading", "text": "Studies show strong {conformity} in group decisions."},
       {"ctx": "S3", "text": "There's a lot of {conformity} in fashion among teenagers."},
       {"ctx": "news", "text": "Critics say the policy rewards {conformity} over new ideas."},
-      {"ctx": "form", "pos": "verb", "text": "Young people often feel pressure to {conform}."},
+      {"ctx": "W1", "text": "Pressure for {conformity} was highest among 13- to 15-year-olds."},
       {"ctx": "pair", "text": "Social media creates pressure for {conformity}."}
      ]},
     {"id": 136, "word": "quadruple", "sound": "kwod-ROO-puhl", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -1515,18 +1515,18 @@
       {"ctx": "reading", "text": "The printing press was {arguably} more important than the internet."},
       {"ctx": "S3", "text": "My city has {arguably} the best street food in the region."},
       {"ctx": "news", "text": "It was {arguably} the most important election in decades."},
-      {"ctx": "form", "pos": "verb", "text": "Some {argue} that homework does more harm than good."},
+      {"ctx": "W1", "text": "Coal is {arguably} the biggest cause of the rise shown in the chart."},
       {"ctx": "pair", "text": "Teachers are {arguably} more important than any technology."}
      ]},
     {"id": 139, "word": "contaminate", "sound": "kuhn-TAM-uh-nayt", "pos": "verb", "level": "C1", "topic": "environment", "register": "formal",
      "meaning": "to make something impure", "plain": "pollute", "family": ["contamination"],
-     "pairs": ["contaminated water", "contaminate the soil", "the contamination of"],
+     "pairs": ["contaminate water supplies", "contaminate the soil", "contaminate food"],
      "examples": [
       {"ctx": "W2", "text": "Factories that {contaminate} rivers should face heavy fines."},
       {"ctx": "reading", "text": "Chemicals from farms can {contaminate} groundwater."},
       {"ctx": "S3", "text": "We had to boil our water after the supply was {contaminated}."},
       {"ctx": "news", "text": "Officials say the food was {contaminated} with bacteria."},
-      {"ctx": "form", "pos": "noun", "text": "The {contamination} of the river killed thousands of fish."},
+      {"ctx": "W1", "text": "Waste from the factory {contaminated} 40km of the river in 2019."},
       {"ctx": "pair", "text": "Drinking {contaminated} water causes many deadly diseases."}
      ]},
     {"id": 140, "word": "tertiary", "sound": "TUR-shuh-ree", "pos": "adjective", "level": "C1", "topic": "education", "register": "formal",
@@ -1542,35 +1542,35 @@
      ]},
     {"id": 141, "word": "demolish", "sound": "di-MOL-ish", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to knock down a building", "plain": "knock down", "family": ["demolition"],
-     "pairs": ["demolish a building", "be demolished to make way for", "demolition work"],
+     "pairs": ["demolish a building", "be demolished to make way for", "plans to demolish"],
      "examples": [
       {"ctx": "W1", "text": "The old factory was {demolished} to make way for housing."},
       {"ctx": "W2", "text": "Historic buildings should not be {demolished} for shopping centres."},
       {"ctx": "S3", "text": "They {demolished} my primary school last year, which made me sad."},
       {"ctx": "news", "text": "The stadium will be {demolished} next spring."},
-      {"ctx": "form", "pos": "noun", "text": "The {demolition} of the bridge took three months."},
+      {"ctx": "reading", "text": "The old bridge took three months to {demolish}."},
       {"ctx": "pair", "text": "The council plans to {demolish} the car park and build a library."}
      ]},
     {"id": 142, "word": "relocate", "sound": "ree-LOH-kayt", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to move to a new place", "plain": "move somewhere else", "family": ["relocation"],
-     "pairs": ["relocate to", "be relocated", "relocation costs"],
+     "pairs": ["relocate to", "be relocated", "relocate abroad"],
      "examples": [
       {"ctx": "W1", "text": "By 2010, the hospital had been {relocated} to the east of the town."},
       {"ctx": "W2", "text": "Firms that {relocate} abroad often leave unemployment behind."},
       {"ctx": "S3", "text": "My family {relocated} to the coast when I was ten."},
       {"ctx": "news", "text": "The company will {relocate} its headquarters to Dublin."},
-      {"ctx": "form", "pos": "noun", "text": "Staff will receive help with {relocation} costs."},
+      {"ctx": "reading", "text": "The firm will help staff who {relocate} to the new office."},
       {"ctx": "pair", "text": "Residents were {relocated} to make way for the dam."}
      ]},
     {"id": 143, "word": "intrusive", "sound": "in-TROO-siv", "pos": "adjective", "level": "C1", "topic": "technology", "register": "formal",
      "meaning": "annoyingly entering private life", "plain": "too personal; annoying", "family": ["intrusion", "intrude"],
-     "pairs": ["intrusive questions", "intrusive advertising", "an intrusion into"],
+     "pairs": ["intrusive questions", "intrusive advertising", "intrusive surveillance"],
      "examples": [
       {"ctx": "W2", "text": "{Intrusive} online advertising should be more strictly controlled."},
       {"ctx": "reading", "text": "Many users find personalised ads {intrusive}."},
       {"ctx": "S3", "text": "I find questions about my salary quite {intrusive}."},
       {"ctx": "news", "text": "The new app was criticised for its {intrusive} data collection."},
-      {"ctx": "form", "pos": "noun", "text": "Cameras in the workplace are an {intrusion} into privacy."},
+      {"ctx": "W1", "text": "Two-thirds of workers find cameras in the office {intrusive}."},
       {"ctx": "pair", "text": "Journalists should avoid {intrusive} questions about grief."}
      ]},
     {"id": 144, "word": "well-being", "sound": "wel-BEE-ing", "pos": "noun", "level": "C1", "topic": "health", "register": "neutral",
@@ -1586,24 +1586,24 @@
      ]},
     {"id": 145, "word": "gentrification", "sound": "jen-truh-fi-KAY-shuhn", "pos": "noun", "level": "C2", "topic": "cities", "register": "formal",
      "meaning": "richer people remaking an area", "plain": "an area becoming richer and pricier", "family": ["gentrify", "gentrified"],
-     "pairs": ["the gentrification of", "rapid gentrification", "a gentrified area"],
+     "pairs": ["the gentrification of", "rapid gentrification", "resist gentrification"],
      "examples": [
       {"ctx": "W2", "text": "{Gentrification} often forces long-term residents out of their homes."},
       {"ctx": "reading", "text": "The {gentrification} of the docks brought cafés and high rents."},
       {"ctx": "S3", "text": "{Gentrification} has made my favourite area too expensive."},
       {"ctx": "news", "text": "Protesters marched against {gentrification} in the city centre."},
-      {"ctx": "form", "pos": "adjective", "text": "My old neighbourhood has been completely {gentrified}."},
+      {"ctx": "W1", "text": "{Gentrification} pushed rents up by 60% in the old district."},
       {"ctx": "pair", "text": "Rapid {gentrification} has pushed up rents in the east of the city."}
      ]},
     {"id": 146, "word": "convert", "sound": "kuhn-VURT", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to change into something else", "plain": "change into", "family": ["conversion"],
-     "pairs": ["convert into", "be converted to", "the conversion of"],
+     "pairs": ["convert into", "be converted to", "convert waste into energy"],
      "examples": [
       {"ctx": "W1", "text": "The warehouse was {converted} into flats in 2015."},
       {"ctx": "W2", "text": "Empty offices could be {converted} into affordable homes."},
       {"ctx": "S3", "text": "My parents {converted} our garage into a small gym."},
       {"ctx": "news", "text": "The church has been {converted} into a concert hall."},
-      {"ctx": "form", "pos": "noun", "text": "The {conversion} of farmland to housing is controversial."},
+      {"ctx": "pair", "text": "Many farms have been {converted} to housing."},
       {"ctx": "reading", "text": "Plants {convert} sunlight into chemical energy."}
      ]},
     {"id": 147, "word": "adjacent", "sound": "uh-JAY-suhnt", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
@@ -1636,7 +1636,7 @@
       {"ctx": "reading", "text": "{Punitive} fines failed to change drivers' behaviour."},
       {"ctx": "S3", "text": "I think my school's rules were too {punitive}."},
       {"ctx": "news", "text": "The country faces {punitive} tariffs on its steel exports."},
-      {"ctx": "form", "pos": "noun", "text": "Is prison the most effective form of {punishment}?"},
+      {"ctx": "W1", "text": "Countries with {punitive} drug laws have higher prison rates."},
       {"ctx": "pair", "text": "The government announced {punitive} measures against tax evaders."}
      ]},
     {"id": 150, "word": "brain drain", "sound": "BRAYN-drayn", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "neutral",
@@ -1658,18 +1658,18 @@
       {"ctx": "W2", "text": "Heavy lorries should be banned from {residential} streets."},
       {"ctx": "S3", "text": "I live in a quiet {residential} area outside the city."},
       {"ctx": "news", "text": "A new {residential} development will include 500 homes."},
-      {"ctx": "form", "pos": "noun", "text": "Local {residents} opposed the new airport runway."},
+      {"ctx": "reading", "text": "Most of the new {residential} areas lack shops and schools."},
       {"ctx": "pair", "text": "Speed limits in {residential} areas should be 20mph."}
      ]},
     {"id": 152, "word": "redevelop", "sound": "ree-di-VEL-uhp", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to rebuild or reuse an area", "plain": "rebuild (an area)", "family": ["redevelopment"],
-     "pairs": ["redevelop the site", "be redeveloped as", "redevelopment plans"],
+     "pairs": ["redevelop the site", "be redeveloped as", "redevelop the area"],
      "examples": [
       {"ctx": "W1", "text": "By 2020, the docks had been {redeveloped} with shops and offices."},
       {"ctx": "W2", "text": "Cities should {redevelop} old industrial land instead of green fields."},
       {"ctx": "S3", "text": "The area near the river was {redeveloped} a few years ago."},
       {"ctx": "news", "text": "The council will {redevelop} the old bus station site."},
-      {"ctx": "form", "pos": "noun", "text": "{Redevelopment} plans include a park and 300 homes."},
+      {"ctx": "reading", "text": "The docks will be {redeveloped} as a park with 300 homes."},
       {"ctx": "pair", "text": "The airport site will be {redeveloped} as a business park."}
      ]},
     {"id": 153, "word": "coverage", "sound": "KUHV-er-ij", "pos": "noun", "level": "C1", "topic": "media", "register": "neutral",
@@ -1680,7 +1680,7 @@
       {"ctx": "reading", "text": "Positive {coverage} can boost a small company's sales."},
       {"ctx": "S3", "text": "I watched the live {coverage} of the Olympics every night."},
       {"ctx": "news", "text": "The election received extensive {coverage} on TV."},
-      {"ctx": "form", "pos": "verb", "text": "Few newspapers {covered} the story in any detail."},
+      {"ctx": "W1", "text": "TV {coverage} of climate news doubled between 2015 and 2020."},
       {"ctx": "pair", "text": "The disaster attracted worldwide media {coverage}."}
      ]},
     {"id": 154, "word": "accountable", "sound": "uh-KOUN-tuh-buhl", "pos": "adjective", "level": "C1", "topic": "government", "register": "formal",
@@ -1691,7 +1691,7 @@
       {"ctx": "reading", "text": "Elected officials are {accountable} to the voters."},
       {"ctx": "S3", "text": "I think parents should be {accountable} for their children's behaviour."},
       {"ctx": "news", "text": "The company will be held {accountable} for the oil spill."},
-      {"ctx": "form", "pos": "noun", "text": "A free press improves government {accountability}."},
+      {"ctx": "W1", "text": "A free press helps to hold governments {accountable}."},
       {"ctx": "pair", "text": "Police officers should be publicly {accountable}."}
      ]},
     {"id": 155, "word": "phenomenon", "sound": "fuh-NOM-uh-non", "pos": "noun", "level": "C1", "topic": "science", "register": "formal",
@@ -1702,7 +1702,7 @@
       {"ctx": "reading", "text": "The northern lights are a natural {phenomenon} caused by solar wind."},
       {"ctx": "S3", "text": "K-pop has become a global {phenomenon}."},
       {"ctx": "news", "text": "Scientists are studying a strange {phenomenon} in the Arctic."},
-      {"ctx": "form", "pos": "noun", "text": "Both {phenomena} are linked to rising sea temperatures."},
+      {"ctx": "W1", "text": "Coral bleaching, a {phenomenon} rare before 1980, is now common."},
       {"ctx": "pair", "text": "Remote working is no longer a new {phenomenon}."}
      ]},
     {"id": 156, "word": "expansion", "sound": "ik-SPAN-shuhn", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -1713,7 +1713,7 @@
       {"ctx": "W2", "text": "The {expansion} of cities threatens farmland and forests."},
       {"ctx": "S3", "text": "There's been a big {expansion} of cycle lanes in my city."},
       {"ctx": "news", "text": "The firm announced a major {expansion} into Asia."},
-      {"ctx": "form", "pos": "verb", "text": "The university plans to {expand} its science department."},
+      {"ctx": "reading", "text": "The university plans a major {expansion} of its science department."},
       {"ctx": "pair", "text": "The country went through a period of rapid {expansion}."}
      ]},
     {"id": 157, "word": "commence", "sound": "kuh-MENS", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -1724,7 +1724,7 @@
       {"ctx": "W2", "text": "Formal education should not {commence} before the age of six."},
       {"ctx": "reading", "text": "Construction {commenced} in 1887 and took two years."},
       {"ctx": "news", "text": "Work on the new bridge will {commence} next month."},
-      {"ctx": "form", "pos": "noun", "text": "The {commencement} ceremony is held every June."},
+      {"ctx": "S3", "text": "In my country, the school year {commences} in September."},
       {"ctx": "pair", "text": "The trial is due to {commence} on Monday."}
      ]},
     {"id": 158, "word": "authentic", "sound": "aw-THEN-tik", "pos": "adjective", "level": "C1", "topic": "culture", "register": "neutral",
@@ -1735,7 +1735,7 @@
       {"ctx": "reading", "text": "Experts confirmed the painting was {authentic}."},
       {"ctx": "S3", "text": "The most {authentic} food in my city is sold at street stalls."},
       {"ctx": "news", "text": "Police seized fake goods sold as {authentic} designer bags."},
-      {"ctx": "form", "pos": "noun", "text": "Mass tourism can destroy the {authenticity} of a place."},
+      {"ctx": "W1", "text": "Only 30% of tourists felt the food was {authentic}."},
       {"ctx": "pair", "text": "Travellers want an {authentic} experience of local culture."}
      ]},
     {"id": 159, "word": "trade-off", "sound": "TRAYD-awf", "pos": "noun", "level": "C1", "topic": "general", "register": "neutral",
@@ -1751,35 +1751,35 @@
      ]},
     {"id": 160, "word": "irreversible", "sound": "ir-i-VUR-suh-buhl", "pos": "adjective", "level": "C1", "topic": "environment", "register": "formal",
      "meaning": "impossible to change back", "plain": "permanent; can't be undone", "family": ["irreversibly"],
-     "pairs": ["irreversible damage", "irreversible effects", "irreversibly"],
+     "pairs": ["irreversible damage", "irreversible effects", "an irreversible decline"],
      "examples": [
       {"ctx": "W2", "text": "Climate change could cause {irreversible} damage to ecosystems."},
       {"ctx": "reading", "text": "Some forms of hearing loss are {irreversible}."},
       {"ctx": "S3", "text": "Getting a tattoo felt like an {irreversible} decision."},
       {"ctx": "news", "text": "Scientists warn the ice loss may soon be {irreversible}."},
-      {"ctx": "form", "pos": "adverb", "text": "The coral reef has been {irreversibly} damaged."},
+      {"ctx": "W1", "text": "Scientists say 15% of the reef has suffered {irreversible} damage."},
       {"ctx": "pair", "text": "Deforestation can have {irreversible} effects on rainfall."}
      ]},
     {"id": 161, "word": "extract", "sound": "ik-STRAKT", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to remove or take out", "plain": "take out", "family": ["extraction"],
-     "pairs": ["extract oil", "extract from", "the extraction of"],
+     "pairs": ["extract oil", "extract from", "extract minerals"],
      "examples": [
       {"ctx": "W1", "text": "In the first stage, juice is {extracted} from the fruit."},
       {"ctx": "W2", "text": "Countries that {extract} oil should invest the profits in education."},
       {"ctx": "reading", "text": "Bees {extract} nectar from flowers to make honey."},
       {"ctx": "news", "text": "The company has been fined for illegally {extracting} sand."},
-      {"ctx": "form", "pos": "noun", "text": "Coal {extraction} has damaged large areas of land."},
+      {"ctx": "S3", "text": "In my region, companies {extract} coal from huge open mines."},
       {"ctx": "pair", "text": "Engineers can now {extract} gas from deep rock."}
      ]},
     {"id": 162, "word": "refine", "sound": "ri-FYNE", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to make purer or better", "plain": "purify; improve", "family": ["refinery", "refined"],
-     "pairs": ["refine oil", "refine a method", "refined sugar"],
+     "pairs": ["refine oil", "refine a method", "refine sugar"],
      "examples": [
       {"ctx": "W1", "text": "The crude oil is then {refined} into petrol and diesel."},
       {"ctx": "W2", "text": "Scientists keep {refining} their theories as new data appears."},
       {"ctx": "S3", "text": "I'm trying to {refine} my writing style for the exam."},
-      {"ctx": "form", "pos": "noun", "text": "The {refinery} will close next year with the loss of 600 jobs."},
-      {"ctx": "reading", "pos": "adjective", "text": "Diets high in {refined} sugar are linked to diabetes."},
+      {"ctx": "news", "text": "The plant that {refines} the region's oil will close next year."},
+      {"ctx": "reading", "text": "Factories {refine} sugar until almost no fibre is left."},
       {"ctx": "pair", "text": "The team spent months {refining} the method."}
      ]},
     {"id": 163, "word": "cognitive", "sound": "KOG-ni-tiv", "pos": "adjective", "level": "C1", "topic": "education", "register": "formal",
@@ -1790,7 +1790,7 @@
       {"ctx": "reading", "text": "Sleep loss affects {cognitive} performance."},
       {"ctx": "S3", "text": "Puzzles are great for {cognitive} health in old age."},
       {"ctx": "news", "text": "The study links air pollution to {cognitive} decline."},
-      {"ctx": "form", "pos": "noun", "text": "Exercise has a positive effect on {cognition}."},
+      {"ctx": "W1", "text": "Exercise improved {cognitive} test scores by 15%."},
       {"ctx": "pair", "text": "Early reading supports {cognitive} development."}
      ]},
     {"id": 164, "word": "disruptive", "sound": "dis-RUHP-tiv", "pos": "adjective", "level": "C1", "topic": "technology", "register": "neutral",
@@ -1801,7 +1801,7 @@
       {"ctx": "reading", "text": "Phones in class are {disruptive} to learning."},
       {"ctx": "S3", "text": "Building work next door has been really {disruptive}."},
       {"ctx": "news", "text": "The strike will be highly {disruptive} for commuters."},
-      {"ctx": "form", "pos": "noun", "text": "The storm caused major {disruption} to flights."},
+      {"ctx": "W1", "text": "Strikes were the most {disruptive} factor for flights in 2019."},
       {"ctx": "pair", "text": "Teachers struggle with {disruptive} behaviour in large classes."}
      ]},
     {"id": 165, "word": "deprivation", "sound": "dep-ri-VAY-shuhn", "pos": "noun", "level": "C1", "topic": "health", "register": "formal",
@@ -1812,18 +1812,18 @@
       {"ctx": "reading", "text": "Areas of high {deprivation} have lower life expectancy."},
       {"ctx": "S3", "text": "Exam season always leaves me with sleep {deprivation}."},
       {"ctx": "news", "text": "The report links child {deprivation} to poor school results."},
-      {"ctx": "form", "pos": "adjective", "text": "Children in {deprived} areas need extra support."},
+      {"ctx": "W1", "text": "Child poverty was highest in areas of {deprivation}, at 40%."},
       {"ctx": "pair", "text": "Social {deprivation} is closely linked to crime."}
      ]},
     {"id": 166, "word": "allocate", "sound": "AL-uh-kayt", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to give for a purpose", "plain": "give out (money, time)", "family": ["allocation"],
-     "pairs": ["allocate funds", "allocate resources", "budget allocation"],
+     "pairs": ["allocate funds", "allocate resources", "allocate money to"],
      "examples": [
       {"ctx": "W1", "text": "The largest share of the budget was {allocated} to health."},
       {"ctx": "W2", "text": "Should governments {allocate} more money to the arts or to sport?"},
       {"ctx": "S3", "text": "I {allocate} an hour every day to studying vocabulary."},
       {"ctx": "news", "text": "The city will {allocate} $10 million to repair roads."},
-      {"ctx": "form", "pos": "noun", "text": "The {allocation} of funds has been criticised as unfair."},
+      {"ctx": "reading", "text": "The way the council {allocates} funds has been criticised."},
       {"ctx": "pair", "text": "Schools must {allocate} resources fairly."}
      ]},
     {"id": 167, "word": "expenditure", "sound": "ik-SPEN-di-cher", "pos": "noun", "level": "C1", "topic": "data", "register": "formal",
@@ -1839,13 +1839,13 @@
      ]},
     {"id": 168, "word": "density", "sound": "DEN-si-tee", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
      "meaning": "how crowded a place is", "plain": "how crowded", "family": ["dense", "densely"],
-     "pairs": ["population density", "high-density housing", "densely populated"],
+     "pairs": ["population density", "high-density housing", "an increase in density"],
      "examples": [
       {"ctx": "W1", "text": "Population {density} was highest in the city centre."},
       {"ctx": "W2", "text": "High-{density} housing can reduce the need for cars."},
       {"ctx": "reading", "text": "Low {density} makes public transport expensive in the suburbs."},
       {"ctx": "S3", "text": "The {density} of my city surprises visitors."},
-      {"ctx": "form", "pos": "adverb", "text": "Hong Kong is one of the most {densely} populated places on Earth."},
+      {"ctx": "news", "text": "Hong Kong has one of the highest population {densities} on Earth."},
       {"ctx": "pair", "text": "Tokyo has a very high population {density}."}
      ]},
     {"id": 169, "word": "remuneration", "sound": "ri-myoo-nuh-RAY-shuhn", "pos": "noun", "level": "C2", "topic": "work", "register": "formal",
@@ -1856,7 +1856,7 @@
       {"ctx": "reading", "text": "Executive {remuneration} has risen far faster than workers' pay."},
       {"ctx": "S3", "text": "The {remuneration} was good, but I didn't enjoy the work."},
       {"ctx": "news", "text": "Shareholders rejected the CEO's {remuneration} package."},
-      {"ctx": "form", "pos": "verb", "text": "Interns should be fairly {remunerated} for their work."},
+      {"ctx": "W1", "text": "Average {remuneration} for interns rose by 10% in 2021."},
       {"ctx": "pair", "text": "Fair {remuneration} helps companies keep good staff."}
      ]},
     {"id": 170, "word": "law-abiding", "sound": "LAW-uh-by-ding", "pos": "adjective", "level": "C1", "topic": "crime", "register": "neutral",
@@ -1900,7 +1900,7 @@
       {"ctx": "reading", "text": "European {integration} began with a deal on coal and steel."},
       {"ctx": "S3", "text": "{Integration} into a new school was hard for me at first."},
       {"ctx": "news", "text": "The minister announced new funding for refugee {integration}."},
-      {"ctx": "form", "pos": "verb", "text": "Schools help children {integrate} into a new culture."},
+      {"ctx": "W1", "text": "{Integration} was faster in cities, where 70% of migrants found work."},
       {"ctx": "pair", "text": "Sport can promote social {integration} in diverse cities."}
      ]},
     {"id": 174, "word": "credible", "sound": "KRED-uh-buhl", "pos": "adjective", "level": "C1", "topic": "media", "register": "formal",
@@ -1911,26 +1911,26 @@
       {"ctx": "reading", "text": "The witness was not considered {credible} by the court."},
       {"ctx": "S3", "text": "I only trust news from {credible} sources."},
       {"ctx": "news", "text": "Police said there was no {credible} threat to the event."},
-      {"ctx": "form", "pos": "noun", "text": "The scandal damaged the newspaper's {credibility}."},
+      {"ctx": "W1", "text": "Only 40% of readers found online news {credible} in 2020."},
       {"ctx": "pair", "text": "Scientists need {credible} evidence before making claims."}
      ]},
     {"id": 175, "word": "intervene", "sound": "in-ter-VEEN", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
      "meaning": "to act to change a situation", "plain": "step in", "family": ["intervention"],
-     "pairs": ["intervene in", "government intervention", "intervene to stop"],
+     "pairs": ["intervene in", "intervene early", "intervene to stop"],
      "examples": [
       {"ctx": "W2", "text": "Governments should {intervene} when markets fail."},
       {"ctx": "reading", "text": "Teachers are trained to {intervene} early when pupils struggle."},
       {"ctx": "S3", "text": "My friend {intervened} when two people started arguing."},
       {"ctx": "news", "text": "The central bank {intervened} to support the currency."},
-      {"ctx": "form", "pos": "noun", "text": "Early {intervention} can prevent serious health problems."},
+      {"ctx": "W1", "text": "The state {intervened} in 2009, when unemployment reached 10%."},
       {"ctx": "pair", "text": "Police {intervened} to stop the fight."}
      ]},
     {"id": 176, "word": "surplus", "sound": "SUR-pluhs", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "an amount more than is needed", "plain": "extra; more than needed", "family": [],
-     "pairs": ["a trade surplus", "a budget surplus", "surplus food"],
+     "pairs": ["a trade surplus", "a budget surplus", "a large surplus"],
      "examples": [
       {"ctx": "W1", "text": "The trade {surplus} grew from $10 billion to $25 billion."},
-      {"ctx": "W2", "pos": "adjective", "text": "Supermarkets should give {surplus} food to charities."},
+      {"ctx": "W2", "text": "Supermarkets should give any food {surplus} to charities."},
       {"ctx": "reading", "text": "Countries with a budget {surplus} can invest more."},
       {"ctx": "news", "text": "The country recorded its first budget {surplus} in decades."},
       {"ctx": "S3", "text": "We had a {surplus} of tomatoes from our garden this year."},
@@ -1949,24 +1949,24 @@
      ]},
     {"id": 178, "word": "ethical", "sound": "ETH-i-kuhl", "pos": "adjective", "level": "C1", "topic": "science", "register": "formal",
      "meaning": "morally right", "plain": "morally acceptable", "family": ["ethics", "ethically", "unethical"],
-     "pairs": ["ethical issues", "ethical concerns", "unethical behaviour"],
+     "pairs": ["ethical issues", "ethical concerns", "ethical standards"],
      "examples": [
       {"ctx": "W2", "text": "Genetic engineering raises serious {ethical} questions."},
       {"ctx": "reading", "text": "{Ethical} investment funds avoid weapons and tobacco."},
       {"ctx": "S3", "text": "I try to buy from {ethical} brands when I can."},
       {"ctx": "news", "text": "Experts raised {ethical} concerns about the use of AI in hiring."},
-      {"ctx": "form", "pos": "noun", "text": "All studies must be approved by an {ethics} committee."},
-      {"ctx": "pair", "text": "Many people argue that testing on animals is {unethical}."}
+      {"ctx": "W1", "text": "Only 35% of shoppers said {ethical} issues affected their choices."},
+      {"ctx": "pair", "text": "Testing on animals raises serious {ethical} concerns."}
      ]},
     {"id": 179, "word": "preserve", "sound": "pri-ZURV", "pos": "verb", "level": "C1", "topic": "culture", "register": "neutral",
      "meaning": "to keep something as it is", "plain": "protect; keep safe", "family": ["preservation"],
-     "pairs": ["preserve traditions", "well-preserved", "preserve the environment"],
+     "pairs": ["preserve traditions", "preserve old buildings", "preserve the environment"],
      "examples": [
       {"ctx": "W2", "text": "Governments should help {preserve} minority languages."},
       {"ctx": "reading", "text": "The city has {preserved} its medieval walls."},
       {"ctx": "S3", "text": "My family tries to {preserve} old traditions at New Year."},
       {"ctx": "news", "text": "Volunteers are working to {preserve} the historic ship."},
-      {"ctx": "form", "pos": "noun", "text": "The {preservation} of old buildings attracts tourists."},
+      {"ctx": "W1", "text": "Visitors rose by 40% after the town {preserved} its old buildings."},
       {"ctx": "pair", "text": "Ancient festivals help {preserve} local traditions."}
      ]},
     {"id": 180, "word": "drawback", "sound": "DRAW-bak", "pos": "noun", "level": "C1", "topic": "general", "register": "neutral",
@@ -1988,7 +1988,7 @@
       {"ctx": "W2", "text": "Films often {depict} scientists as cold and strange."},
       {"ctx": "reading", "text": "The painting {depicts} life in a 17th-century village."},
       {"ctx": "news", "text": "The advert was banned for {depicting} dangerous driving."},
-      {"ctx": "form", "pos": "noun", "text": "The film's {depiction} of war is very realistic."},
+      {"ctx": "S3", "text": "I think the film {depicts} war in a very realistic way."},
       {"ctx": "pair", "text": "The city is {depicted} in many famous novels."}
      ]},
     {"id": 182, "word": "breakdown", "sound": "BRAYK-down", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -1999,11 +1999,11 @@
       {"ctx": "W2", "text": "Family {breakdown} can affect children's performance at school."},
       {"ctx": "reading", "text": "A {breakdown} in communication caused the accident."},
       {"ctx": "news", "text": "The ministry published a {breakdown} of the figures by region."},
-      {"ctx": "form", "pos": "phrasal verb", "text": "The data can be {broken down} by gender."},
+      {"ctx": "S3", "text": "I'd like to see a {breakdown} of the data by gender."},
       {"ctx": "pair", "text": "Can you give me a detailed {breakdown} of the costs?"}
      ]},
     {"id": 183, "word": "carbon footprint", "sound": "kar-buhn-FOOT-print", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
-     "meaning": "the CO2 something produces", "plain": "how much carbon you produce", "family": [],
+     "meaning": "the CO2 something produces", "plain": "the CO2 your lifestyle produces", "family": [],
      "pairs": ["reduce your carbon footprint", "a large carbon footprint", "the carbon footprint of"],
      "examples": [
       {"ctx": "W1", "text": "The average {carbon footprint} was highest in the US, at 15 tonnes."},
@@ -2026,14 +2026,14 @@
      ]},
     {"id": 185, "word": "cutting-edge", "sound": "KUHT-ing-ej", "pos": "adjective", "level": "C1", "topic": "technology", "register": "neutral",
      "meaning": "the most advanced", "plain": "very latest; most advanced", "family": ["cutting edge"],
-     "pairs": ["cutting-edge technology", "cutting-edge research", "at the cutting edge"],
+     "pairs": ["cutting-edge technology", "cutting-edge research", "cutting-edge medicine"],
      "examples": [
       {"ctx": "W1", "text": "Spending on {cutting-edge} technology doubled between 2015 and 2020."},
       {"ctx": "W2", "text": "Universities need funding for {cutting-edge} research."},
       {"ctx": "reading", "text": "The hospital uses {cutting-edge} imaging equipment."},
       {"ctx": "S3", "text": "My phone isn't {cutting-edge}, but it works fine."},
       {"ctx": "news", "text": "The factory will produce {cutting-edge} batteries."},
-      {"ctx": "pair", "pos": "noun", "text": "The company is at the {cutting edge} of AI research."}
+      {"ctx": "pair", "text": "The company develops {cutting-edge} technology for AI research."}
      ]},
     {"id": 186, "word": "distribution", "sound": "dis-truh-BYOO-shuhn", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "how something is shared out", "plain": "how something is spread out", "family": ["distribute"],
@@ -2043,7 +2043,7 @@
       {"ctx": "W2", "text": "The unequal {distribution} of wealth fuels social unrest."},
       {"ctx": "reading", "text": "Food {distribution} was difficult after the floods."},
       {"ctx": "news", "text": "Aid {distribution} will begin next week in the affected areas."},
-      {"ctx": "form", "pos": "verb", "text": "Volunteers {distributed} food to 2,000 families."},
+      {"ctx": "S3", "text": "I think the {distribution} of wealth in my country is very uneven."},
       {"ctx": "pair", "text": "Income {distribution} is very uneven in many countries."}
      ]},
     {"id": 187, "word": "demographic", "sound": "dem-uh-GRAF-ik", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
@@ -2053,8 +2053,8 @@
       {"ctx": "W1", "text": "The chart shows {demographic} changes between 1950 and 2050."},
       {"ctx": "W2", "text": "An ageing population is a major {demographic} challenge."},
       {"ctx": "reading", "text": "{Demographic} data shows a fall in family size."},
-      {"ctx": "news", "pos": "noun", "text": "Young voters are a key {demographic} in this election."},
-      {"ctx": "form", "pos": "noun", "text": "The {demographics} of the city have changed rapidly."},
+      {"ctx": "news", "text": "{Demographic} shifts mean young voters could decide this election."},
+      {"ctx": "S3", "text": "I think {demographic} change is the biggest issue in my city."},
       {"ctx": "pair", "text": "Japan faces severe {demographic} change."}
      ]},
     {"id": 188, "word": "longevity", "sound": "lon-JEV-i-tee", "pos": "noun", "level": "C1", "topic": "health", "register": "formal",
@@ -2070,24 +2070,24 @@
      ]},
     {"id": 189, "word": "fulfilling", "sound": "fool-FIL-ing", "pos": "adjective", "level": "C1", "topic": "work", "register": "neutral",
      "meaning": "making you feel satisfied", "plain": "satisfying", "family": ["fulfil", "fulfilment"],
-     "pairs": ["a fulfilling career", "deeply fulfilling", "find fulfilment"],
+     "pairs": ["a fulfilling career", "deeply fulfilling", "a fulfilling life"],
      "examples": [
       {"ctx": "W2", "text": "A {fulfilling} job matters more to many people than a high salary."},
       {"ctx": "reading", "text": "Retired people with hobbies lead more {fulfilling} lives."},
       {"ctx": "S3", "text": "Teaching children is the most {fulfilling} thing I've done."},
       {"ctx": "news", "text": "Most workers want a {fulfilling} career, a survey finds."},
-      {"ctx": "form", "pos": "noun", "text": "Many people find {fulfilment} in helping others."},
+      {"ctx": "W1", "text": "Two-thirds of nurses described their work as deeply {fulfilling}."},
       {"ctx": "pair", "text": "Nursing can be a deeply {fulfilling} career."}
      ]},
     {"id": 190, "word": "custodial", "sound": "kuh-STOH-dee-uhl", "pos": "adjective", "level": "C1", "topic": "crime", "register": "formal",
      "meaning": "involving time in prison", "plain": "prison (sentence)", "family": ["custody"],
-     "pairs": ["a custodial sentence", "non-custodial", "in custody"],
+     "pairs": ["a custodial sentence", "avoid a custodial sentence"],
      "examples": [
       {"ctx": "W2", "text": "Short {custodial} sentences rarely stop people reoffending."},
       {"ctx": "reading", "text": "Judges can choose {custodial} or community sentences."},
       {"ctx": "S3", "text": "I think {custodial} sentences are too harsh for minor crimes."},
       {"ctx": "news", "text": "He received a two-year {custodial} sentence for fraud."},
-      {"ctx": "form", "pos": "noun", "text": "The suspect remains in police {custody}."},
+      {"ctx": "W1", "text": "{Custodial} sentences for minor crimes fell by a third after 2010."},
       {"ctx": "pair", "text": "Non-{custodial} punishments are cheaper than prison."}
      ]},
     {"id": 191, "word": "skewed", "sound": "skyood", "pos": "adjective", "level": "C2", "topic": "data", "register": "neutral",
@@ -2096,8 +2096,8 @@
      "examples": [
       {"ctx": "W1", "text": "The age profile was {skewed} towards people over 60."},
       {"ctx": "W2", "text": "Media coverage is often {skewed} towards bad news."},
-      {"ctx": "reading", "pos": "verb", "text": "The small sample may have {skewed} the results."},
-      {"ctx": "news", "pos": "verb", "text": "Critics say the survey questions {skew} the results."},
+      {"ctx": "reading", "text": "With such a small sample, the results may be {skewed}."},
+      {"ctx": "news", "text": "Critics say the survey questions produced {skewed} results."},
       {"ctx": "S3", "text": "My view of the city is {skewed} because I only see the centre."},
       {"ctx": "pair", "text": "Wealth is heavily {skewed} towards the top 1%."}
      ]},
@@ -2142,7 +2142,7 @@
       {"ctx": "reading", "text": "Scientists failed to {replicate} the original findings."},
       {"ctx": "S3", "text": "I tried to {replicate} my grandmother's recipe, but it wasn't the same."},
       {"ctx": "news", "text": "The study has been {replicated} in three other countries."},
-      {"ctx": "form", "pos": "noun", "text": "{Replication} is essential for good science."},
+      {"ctx": "W1", "text": "Only 40% of the studies could be {replicated} by other teams."},
       {"ctx": "pair", "text": "Results that are difficult to {replicate} need careful checking."}
      ]},
     {"id": 196, "word": "predominantly", "sound": "pri-DOM-uh-nuhnt-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -2154,7 +2154,7 @@
       {"ctx": "reading", "text": "The population is {predominantly} rural."},
       {"ctx": "news", "text": "Visitors to the festival are {predominantly} young."},
       {"ctx": "S3", "text": "My hometown is {predominantly} made up of older people."},
-      {"ctx": "form", "pos": "adjective", "text": "Rice is the {predominant} crop in the region."}
+      {"ctx": "pair", "text": "The region is {predominantly} rural, and rice is the main crop."}
      ]},
     {"id": 197, "word": "eliminate", "sound": "ih-LIM-uh-nayt", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to remove completely", "plain": "get rid of", "family": ["elimination"],
@@ -2164,7 +2164,7 @@
       {"ctx": "W2", "text": "Technology cannot completely {eliminate} the need for teachers."},
       {"ctx": "reading", "text": "Vaccination {eliminated} smallpox worldwide by 1980."},
       {"ctx": "news", "text": "The team was {eliminated} in the first round."},
-      {"ctx": "form", "pos": "noun", "text": "The {elimination} of plastic straws is a small but useful step."},
+      {"ctx": "S3", "text": "I don't think we can {eliminate} plastic completely, but we can try."},
       {"ctx": "pair", "text": "The UN aims to {eliminate} extreme poverty by 2030."}
      ]},
     {"id": 198, "word": "pivotal", "sound": "PIV-uh-tl", "pos": "adjective", "level": "C1", "topic": "general", "register": "formal",
@@ -2197,7 +2197,7 @@
       {"ctx": "reading", "text": "With GPS, paper maps are almost {redundant}."},
       {"ctx": "S3", "text": "My father was made {redundant} when the factory closed."},
       {"ctx": "news", "text": "The bank will make 500 staff {redundant} this year."},
-      {"ctx": "form", "pos": "noun", "text": "{Redundancy} payments will be offered to all affected staff."},
+      {"ctx": "W1", "text": "About 2,000 staff were made {redundant} when the plant closed."},
       {"ctx": "pair", "text": "Many office jobs could become {redundant} within ten years."}
      ]},
     {"id": 201, "word": "deforestation", "sound": "dee-for-i-STAY-shuhn", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
@@ -2208,7 +2208,7 @@
       {"ctx": "W2", "text": "{Deforestation} for cattle farming is a major driver of climate change."},
       {"ctx": "S3", "text": "I think people care more about {deforestation} when they see images."},
       {"ctx": "news", "text": "Satellite data shows {deforestation} in the Amazon slowed this year."},
-      {"ctx": "form", "pos": "verb", "text": "Huge areas were {deforested} for palm oil plantations."},
+      {"ctx": "reading", "text": "Palm oil farming is a major cause of {deforestation}."},
       {"ctx": "pair", "text": "Governments must act now to tackle {deforestation}."}
      ]},
     {"id": 202, "word": "plunge", "sound": "pluhnj", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -2219,7 +2219,7 @@
       {"ctx": "W2", "text": "If funding is cut, standards in schools could {plunge} quickly."},
       {"ctx": "S3", "text": "Interest in the sport {plunged} after the scandal, I think."},
       {"ctx": "news", "text": "The pound {plunged} to its lowest level against the dollar in 30 years."},
-      {"ctx": "form", "pos": "noun", "text": "The {plunge} in oil prices hit exporters hard."},
+      {"ctx": "reading", "text": "Oil prices {plunged}, hitting exporters hard."},
       {"ctx": "pair", "text": "Prices {plunge} sharply whenever there is a good harvest."}
      ]},
     {"id": 203, "word": "plagiarism", "sound": "PLAY-juh-riz-uhm", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -2230,7 +2230,7 @@
       {"ctx": "S3", "text": "With AI tools, {plagiarism} is much harder to spot than before."},
       {"ctx": "reading", "text": "{Plagiarism} undermines the trust on which research depends."},
       {"ctx": "news", "text": "A minister resigned after being accused of {plagiarism} in his thesis."},
-      {"ctx": "form", "pos": "verb", "text": "She was expelled for {plagiarising} an essay from a website."},
+      {"ctx": "W1", "text": "Cases of {plagiarism} rose by 50% after essay websites appeared."},
       {"ctx": "pair", "text": "Most universities now use {plagiarism} software to check essays."}
      ]},
     {"id": 204, "word": "by and large", "sound": "bai-uhnd-LAHJ", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -2263,7 +2263,7 @@
       {"ctx": "W2", "text": "{Malnutrition} remains a leading cause of death in poorer nations."},
       {"ctx": "S3", "text": "Oddly, {malnutrition} exists even in countries with too much food."},
       {"ctx": "news", "text": "Aid agencies warn that thousands face severe {malnutrition}."},
-      {"ctx": "form", "pos": "adjective", "text": "Many {malnourished} children struggle to concentrate at school."},
+      {"ctx": "reading", "text": "Children suffering from {malnutrition} struggle to concentrate."},
       {"ctx": "pair", "text": "Millions of people still suffer from {malnutrition}."}
      ]},
     {"id": 207, "word": "dip", "sound": "dip", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -2273,8 +2273,8 @@
       {"ctx": "W1", "text": "After a slight {dip} in 2008, the figure rose steadily."},
       {"ctx": "W2", "text": "A temporary {dip} in profits should not stop investment in staff."},
       {"ctx": "S3", "text": "There's usually a {dip} in tourism after the summer holidays."},
-      {"ctx": "news", "pos": "verb", "text": "Consumer confidence {dipped} in March but recovered in April."},
-      {"ctx": "form", "pos": "verb", "text": "Unemployment {dipped} below 4% for the first time in 2019."},
+      {"ctx": "news", "text": "Consumer confidence saw a {dip} in March but recovered in April."},
+      {"ctx": "reading", "text": "A {dip} in unemployment took it below 4% for the first time in 2019."},
       {"ctx": "pair", "text": "The company reported a {dip} in sales over Christmas."}
      ]},
     {"id": 208, "word": "overcrowding", "sound": "oh-ver-KROWD-ing", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
@@ -2285,7 +2285,7 @@
       {"ctx": "S3", "text": "{Overcrowding} on trains is the worst part of city life."},
       {"ctx": "reading", "text": "{Overcrowding} is closely linked to the spread of disease."},
       {"ctx": "news", "text": "Hospitals report severe {overcrowding} in emergency departments."},
-      {"ctx": "form", "pos": "adjective", "text": "Many families live in {overcrowded} flats with no outdoor space."},
+      {"ctx": "W1", "text": "Prison {overcrowding} rose as inmate numbers grew by 30%."},
       {"ctx": "pair", "text": "Building more prisons will not solve prison {overcrowding}."}
      ]},
     {"id": 209, "word": "more often than not", "sound": "mor-OF-uhn-thuhn-not", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -2300,7 +2300,7 @@
       {"ctx": "chat", "text": "{More often than not}, the weather ruins our plans."}
      ]},
     {"id": 210, "word": "flexitime", "sound": "FLEK-si-taim", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
-     "meaning": "choosing your own work hours", "plain": "flexible working hours", "family": [],
+     "meaning": "choosing your own work hours", "plain": "picking your own working hours", "family": [],
      "pairs": ["work flexitime", "offer flexitime", "a flexitime scheme"],
      "examples": [
       {"ctx": "W1", "text": "The share of firms offering {flexitime} doubled from 20% to 40%."},
@@ -2329,11 +2329,11 @@
       {"ctx": "W2", "text": "School results often {mirror} the wealth of a neighbourhood."},
       {"ctx": "S3", "text": "I think fashion {mirrors} what's happening in society."},
       {"ctx": "news", "text": "The rise in prices {mirrors} trends across Europe."},
-      {"ctx": "form", "pos": "noun", "text": "The two lines are almost a {mirror} image of each other."},
+      {"ctx": "reading", "text": "The two lines almost {mirror} each other."},
       {"ctx": "pair", "text": "Crime figures closely {mirror} the rate of unemployment."}
      ]},
     {"id": 213, "word": "free trade", "sound": "free-TRAYD", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "neutral",
-     "meaning": "trade without taxes or limits", "plain": "trade with no barriers", "family": [],
+     "meaning": "trade without taxes or limits", "plain": "buying and selling with no tariffs", "family": [],
      "pairs": ["a free trade agreement", "promote free trade", "a free trade zone"],
      "examples": [
       {"ctx": "W1", "text": "Exports grew by 60% in the five years after {free trade} began."},
@@ -2373,7 +2373,7 @@
       {"ctx": "S3", "text": "People lose faith in politics when {corruption} goes unpunished."},
       {"ctx": "reading", "text": "{Corruption} tends to flourish where institutions are weak."},
       {"ctx": "news", "text": "The mayor was arrested on charges of {corruption}."},
-      {"ctx": "form", "pos": "adjective", "text": "{Corrupt} officials took bribes in exchange for building permits."},
+      {"ctx": "W1", "text": "Reports of {corruption} fell by half after the reforms of 2015."},
       {"ctx": "pair", "text": "The new president promised to tackle {corruption}."}
      ]},
     {"id": 217, "word": "coincide", "sound": "koh-in-SAID", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -2384,22 +2384,22 @@
       {"ctx": "W2", "text": "Higher crime often {coincides} with periods of high unemployment."},
       {"ctx": "S3", "text": "My birthday usually {coincides} with the exam period."},
       {"ctx": "news", "text": "The strike {coincides} with the busiest week of the year."},
-      {"ctx": "form", "pos": "noun", "text": "It was no {coincidence} that sales rose after the advert."},
+      {"ctx": "reading", "text": "The rise in sales {coincided} with the new advert."},
       {"ctx": "pair", "text": "The two peaks roughly {coincide} with school holidays."}
      ]},
     {"id": 218, "word": "peer review", "sound": "PEER-ri-vyoo", "pos": "noun", "level": "C1", "topic": "science", "register": "formal",
      "meaning": "experts checking research", "plain": "checking by other scientists", "family": ["peer-reviewed"],
-     "pairs": ["undergo peer review", "peer-reviewed journals", "rigorous peer review"],
+     "pairs": ["undergo peer review", "subject to peer review", "rigorous peer review"],
      "examples": [
       {"ctx": "W2", "text": "{Peer review} helps protect the public from poor science."},
       {"ctx": "S3", "text": "I trust studies more if they've gone through {peer review}."},
       {"ctx": "reading", "text": "{Peer review} is the main way science checks its own work."},
       {"ctx": "news", "text": "The study has not yet undergone {peer review}."},
-      {"ctx": "form", "pos": "adjective", "text": "Only {peer-reviewed} studies should guide health policy."},
+      {"ctx": "W1", "text": "Only studies that pass {peer review} should guide health policy."},
       {"ctx": "pair", "text": "Every paper faces rigorous {peer review} before publication."}
      ]},
     {"id": 219, "word": "to be fair", "sound": "tuh-bee-FAIR", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "to be honest and balanced", "plain": "in fairness", "family": [],
+     "meaning": "to be honest and balanced", "plain": "giving the other side credit", "family": [],
      "pairs": ["to be fair, though", "but to be fair"],
      "examples": [
       {"ctx": "S1", "text": "{To be fair}, my hometown has improved a lot recently."},
@@ -2417,7 +2417,7 @@
       {"ctx": "S3", "text": "A lot of {folklore} in my country is about ghosts and spirits."},
       {"ctx": "reading", "text": "{Folklore} often reveals what earlier societies feared."},
       {"ctx": "news", "text": "A new museum celebrates the region's {folklore}."},
-      {"ctx": "form", "pos": "adjective", "text": "{Folk} music is enjoying a revival among young people."},
+      {"ctx": "W1", "text": "Interest in local {folklore} has grown among young people."},
       {"ctx": "pair", "text": "The forest is steeped in {folklore} and legend."}
      ]},
     {"id": 221, "word": "landfill", "sound": "LAND-fil", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
@@ -2439,7 +2439,7 @@
       {"ctx": "W2", "text": "Rich and poor areas {diverge} further when services are cut."},
       {"ctx": "S3", "text": "My views {diverge} from my parents' on most things."},
       {"ctx": "news", "text": "Analysts' forecasts {diverge} widely on next year's growth."},
-      {"ctx": "form", "pos": "noun", "text": "There is a growing {divergence} between wages and house prices."},
+      {"ctx": "reading", "text": "Wages and house prices have {diverged} sharply since 2000."},
       {"ctx": "pair", "text": "Male and female pay began to {diverge} in the 1990s."}
      ]},
     {"id": 223, "word": "extracurricular", "sound": "ekstruh-kuh-RIK-yuh-ler", "pos": "adjective", "level": "C1", "topic": "education", "register": "neutral",
@@ -2472,11 +2472,11 @@
       {"ctx": "S3", "text": "The {algorithm} seems to know exactly what I want to watch."},
       {"ctx": "reading", "text": "An {algorithm} is only as fair as the data used to train it."},
       {"ctx": "news", "text": "The firm changed its {algorithm} after complaints of bias."},
-      {"ctx": "form", "pos": "adjective", "text": "{Algorithmic} decisions about loans should be explained."},
+      {"ctx": "W1", "text": "{Algorithms} now make 60% of decisions about small loans."},
       {"ctx": "pair", "text": "Social media {algorithms} decide which posts we see first."}
      ]},
     {"id": 226, "word": "life expectancy", "sound": "laif-ik-SPEK-tuhn-see", "pos": "noun", "level": "C1", "topic": "health", "register": "neutral",
-     "meaning": "how long people usually live", "plain": "the average length of life", "family": [],
+     "meaning": "how long people usually live", "plain": "how long people live on average", "family": [],
      "pairs": ["average life expectancy", "life expectancy rises", "increase life expectancy"],
      "examples": [
       {"ctx": "W1", "text": "{Life expectancy} in Japan rose from 68 to 84 years over the period."},
@@ -2494,11 +2494,11 @@
       {"ctx": "W2", "text": "Living standards in rich and poor nations may slowly {converge}."},
       {"ctx": "S3", "text": "Crowds {converge} on the city centre every New Year's Eve."},
       {"ctx": "news", "text": "Protesters {converged} on parliament on Saturday."},
-      {"ctx": "form", "pos": "noun", "text": "There has been a {convergence} of male and female pay."},
+      {"ctx": "reading", "text": "Male and female pay have slowly {converged}."},
       {"ctx": "pair", "text": "Birth rates in the two countries gradually {converged}."}
      ]},
     {"id": 228, "word": "inner-city", "sound": "IN-er-sit-ee", "pos": "adjective", "level": "C1", "topic": "cities", "register": "neutral",
-     "meaning": "of a city's poor central areas", "plain": "in the poor middle part of a city", "family": [],
+     "meaning": "of a city's poor central areas", "plain": "in the poor central part of a town", "family": [],
      "pairs": ["inner-city areas", "inner-city schools", "inner-city poverty"],
      "examples": [
       {"ctx": "W1", "text": "The population of {inner-city} areas fell by 10% from 1980 to 2000."},
@@ -2509,7 +2509,7 @@
       {"ctx": "pair", "text": "Many {inner-city} areas have been rebuilt since the 1990s."}
      ]},
     {"id": 229, "word": "come to think of it", "sound": "kuhm-tuh-THINK-uhv-it", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "now that I think about it", "plain": "now I think about it", "family": [],
+     "meaning": "now that I think about it", "plain": "now that it occurs to me", "family": [],
      "pairs": ["come to think of it, I", "actually, come to think of it"],
      "examples": [
       {"ctx": "S1", "text": "{Come to think of it}, I haven't been to the cinema in years."},
@@ -2549,7 +2549,7 @@
       {"ctx": "W2", "text": "Free school meals can help {narrow} the gap between rich and poor."},
       {"ctx": "S3", "text": "The gap between city and village life has {narrowed}, I think."},
       {"ctx": "news", "text": "The lead in the polls has {narrowed} to three points."},
-      {"ctx": "form", "pos": "noun", "text": "The {narrowing} of the pay gap has been slow."},
+      {"ctx": "reading", "text": "The pay gap has {narrowed} only slowly."},
       {"ctx": "pair", "text": "Policies to {narrow} the gap have had mixed results."}
      ]},
     {"id": 233, "word": "tariff", "sound": "TAR-if", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "formal",
@@ -2575,7 +2575,7 @@
       {"ctx": "chat", "text": "Oh, {now that you mention it}, I forgot to call her."}
      ]},
     {"id": 235, "word": "clickbait", "sound": "KLIK-bayt", "pos": "noun", "level": "C1", "topic": "media", "register": "neutral",
-     "meaning": "headlines made to get clicks", "plain": "misleading headlines that attract clicks", "family": [],
+     "meaning": "headlines made to get clicks", "plain": "misleading headlines made to get views", "family": [],
      "pairs": ["pure clickbait", "clickbait headlines", "fall for clickbait"],
      "examples": [
       {"ctx": "W1", "text": "The share of articles classed as {clickbait} doubled to 30%."},
@@ -2604,7 +2604,7 @@
       {"ctx": "W2", "text": "Private tutoring may {widen} inequality in education."},
       {"ctx": "S3", "text": "Sadly, the gap between rich and poor has {widened} here."},
       {"ctx": "news", "text": "The trade deficit {widened} again last month."},
-      {"ctx": "form", "pos": "adjective", "text": "The {widening} gap in life expectancy worries doctors."},
+      {"ctx": "reading", "text": "Doctors are worried that the gap in life expectancy has {widened}."},
       {"ctx": "pair", "text": "Differences in pay could {widen} further next year."}
      ]},
     {"id": 238, "word": "genetically modified", "sound": "juh-NET-iklee-modi-faid", "pos": "adjective", "level": "C1", "topic": "science", "register": "neutral",
@@ -2615,7 +2615,7 @@
       {"ctx": "S3", "text": "I don't mind eating {genetically modified} food, honestly."},
       {"ctx": "reading", "text": "{Genetically modified} plants can resist pests and drought."},
       {"ctx": "news", "text": "The country has banned {genetically modified} maize."},
-      {"ctx": "form", "pos": "noun", "text": "{Genetic modification} of humans raises serious ethical concerns."},
+      {"ctx": "W1", "text": "{Genetically modified} crops covered 10% of farmland by 2020."},
       {"ctx": "pair", "text": "Most {genetically modified} food is grown in the Americas."}
      ]},
     {"id": 239, "word": "up to a point", "sound": "uhp-tuh-uh-POYNT", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -2660,7 +2660,7 @@
       {"ctx": "S3", "text": "I think my country {lags behind} in renewable energy."},
       {"ctx": "news", "text": "Wages continue to {lag behind} rising prices."},
       {"ctx": "reading", "text": "Girls' enrolment still {lags behind} boys' in some regions."},
-      {"ctx": "pair", "text": "The company now {lags far behind} its main rivals."}
+      {"ctx": "pair", "text": "The company now {lags behind} its main rivals."}
      ]},
     {"id": 243, "word": "attainment", "sound": "uh-TAYN-muhnt", "pos": "noun", "level": "C1", "topic": "education", "register": "formal",
      "meaning": "the level reached in learning", "plain": "how well students do", "family": ["attain"],
@@ -2671,7 +2671,7 @@
       {"ctx": "S3", "text": "Parents' income still affects {attainment} a lot here."},
       {"ctx": "reading", "text": "Early reading strongly predicts later academic {attainment}."},
       {"ctx": "news", "text": "Schools must report pupils' {attainment} in maths each year."},
-      {"ctx": "form", "pos": "verb", "text": "Few students {attain} top grades in every subject."}
+      {"ctx": "pair", "text": "The {attainment} gap between rich and poor pupils is growing."}
      ]},
     {"id": 244, "word": "if anything", "sound": "if-EN-ee-thing", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
      "meaning": "if there's a difference, rather", "plain": "actually, the opposite", "family": [],
@@ -2692,7 +2692,7 @@
       {"ctx": "S3", "text": "I prefer messaging apps with good {encryption}."},
       {"ctx": "reading", "text": "Without {encryption}, online banking would not be safe."},
       {"ctx": "news", "text": "Police want access to {encryption} keys in serious cases."},
-      {"ctx": "form", "pos": "verb", "text": "All patient records must be {encrypted} before being shared."},
+      {"ctx": "W1", "text": "Use of {encryption} in messaging apps rose from 20% to 80%."},
       {"ctx": "pair", "text": "End-to-end {encryption} means only you can read your messages."}
      ]},
     {"id": 246, "word": "outbreak", "sound": "OWT-brayk", "pos": "noun", "level": "C1", "topic": "health", "register": "neutral",
@@ -2733,7 +2733,7 @@
      "pairs": ["as a rule, I", "as a general rule"],
      "examples": [
       {"ctx": "S1", "text": "{As a rule}, I don't check emails at the weekend."},
-      {"ctx": "S1", "text": "{As a general rule}, I go to bed before midnight."},
+      {"ctx": "S1", "text": "{As a rule}, I go to bed before midnight."},
       {"ctx": "S2", "text": "{As a rule}, my family always eats dinner together."},
       {"ctx": "S3", "text": "{As a rule}, older people are more careful with money."},
       {"ctx": "chat", "text": "{As a rule}, I avoid driving into town on Saturdays."},
@@ -2747,11 +2747,11 @@
       {"ctx": "W2", "text": "{Remote working} saves time but can blur work and home life."},
       {"ctx": "S3", "text": "Since {remote working} became normal, I rarely see colleagues."},
       {"ctx": "news", "text": "Banks are asking staff to cut back on {remote working}."},
-      {"ctx": "form", "pos": "adverb", "text": "Half the team now works {remotely} at least twice a week."},
+      {"ctx": "reading", "text": "Since 2020, {remote working} has become normal for office staff."},
       {"ctx": "pair", "text": "Many firms have embraced {remote working} since 2020."}
      ]},
     {"id": 251, "word": "petty crime", "sound": "PET-ee-kraim", "pos": "noun", "level": "C1", "topic": "crime", "register": "neutral",
-     "meaning": "minor crime such as theft", "plain": "small, less serious crimes", "family": [],
+     "meaning": "minor crime such as theft", "plain": "small, less serious offences", "family": [],
      "pairs": ["commit petty crime", "a rise in petty crime", "petty crime rates"],
      "examples": [
       {"ctx": "W1", "text": "{Petty crime} fell by a third after street lighting was improved."},
@@ -2769,7 +2769,7 @@
       {"ctx": "W2", "text": "There is a {marked} difference between rural and urban incomes."},
       {"ctx": "S3", "text": "I've noticed a {marked} change in how young people dress."},
       {"ctx": "news", "text": "The report shows a {marked} decline in reading among children."},
-      {"ctx": "form", "pos": "adverb", "text": "Figures for 2020 were {markedly} lower than in previous years."},
+      {"ctx": "reading", "text": "Figures for 2020 showed a {marked} fall from previous years."},
       {"ctx": "pair", "text": "In {marked} contrast, exports to Asia doubled."}
      ]},
     {"id": 253, "word": "migrant", "sound": "MAI-gruhnt", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "neutral",
@@ -2780,7 +2780,7 @@
       {"ctx": "W2", "text": "{Migrant} workers often fill jobs that locals do not want."},
       {"ctx": "S3", "text": "Many {migrants} from my country work in the Middle East."},
       {"ctx": "news", "text": "Thousands of {migrants} crossed the border last month."},
-      {"ctx": "form", "pos": "noun", "text": "{Migration} from rural areas has emptied many villages."},
+      {"ctx": "reading", "text": "Many villages are almost empty as {migrants} leave for the cities."},
       {"ctx": "pair", "text": "Economic {migrants} send much of their pay home."}
      ]},
     {"id": 254, "word": "the thing is", "sound": "thuh-THING-iz", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -2802,11 +2802,11 @@
       {"ctx": "S3", "text": "It's hard to find news that feels truly {impartial} these days."},
       {"ctx": "reading", "text": "No journalist can be completely {impartial}."},
       {"ctx": "news", "text": "The broadcaster insisted that its coverage was {impartial}."},
-      {"ctx": "form", "pos": "noun", "text": "The BBC's {impartiality} is often questioned by both sides."},
+      {"ctx": "W1", "text": "Only 45% of viewers thought the news channel was {impartial}."},
       {"ctx": "pair", "text": "Judges must remain {impartial} at all times."}
      ]},
     {"id": 256, "word": "public spending", "sound": "puhb-lik-SPEN-ding", "pos": "noun", "level": "C1", "topic": "government", "register": "neutral",
-     "meaning": "money spent by the government", "plain": "the state's spending", "family": [],
+     "meaning": "money spent by the government", "plain": "money the state pays out", "family": [],
      "pairs": ["cuts in public spending", "increase public spending"],
      "examples": [
       {"ctx": "W1", "text": "{Public spending} on health rose from 6% to 9% of GDP."},
@@ -2835,7 +2835,7 @@
       {"ctx": "S3", "text": "{Cloning} pets sounds strange to me, but some people do it."},
       {"ctx": "reading", "text": "{Cloning} could help save endangered species."},
       {"ctx": "news", "text": "Scientists have reported the first {cloning} of a primate."},
-      {"ctx": "form", "pos": "verb", "text": "Dolly the sheep was the first mammal to be {cloned}."},
+      {"ctx": "W1", "text": "Support for animal {cloning} fell from 30% to 18% in ten years."},
       {"ctx": "pair", "text": "Most countries have banned human {cloning}."}
      ]},
     {"id": 259, "word": "it goes without saying", "sound": "it-gohz-withowt-SAY-ing", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -2850,7 +2850,7 @@
       {"ctx": "chat", "text": "{It goes without saying} that you're welcome to stay."}
      ]},
     {"id": 260, "word": "endangered language", "sound": "in-DAYN-jerd-lang-gwij", "pos": "noun", "level": "C1", "topic": "culture", "register": "neutral",
-     "meaning": "a language that may die out", "plain": "a language few people still speak", "family": [],
+     "meaning": "a language that may die out", "plain": "a tongue few people still speak", "family": [],
      "pairs": ["save endangered languages", "an endangered language"],
      "examples": [
       {"ctx": "W1", "text": "The number of {endangered languages} rose to over 3,000."},
@@ -2879,7 +2879,7 @@
       {"ctx": "W2", "text": "Investing in teachers would {substantially} improve results."},
       {"ctx": "S3", "text": "Rents here have gone up {substantially} in the last few years."},
       {"ctx": "news", "text": "The new law will {substantially} cut waiting times, ministers say."},
-      {"ctx": "form", "pos": "adjective", "text": "There was a {substantial} drop in car use during the period."},
+      {"ctx": "reading", "text": "Car use dropped {substantially} during the period."},
       {"ctx": "pair", "text": "Women's pay is still {substantially} lower than men's."}
      ]},
     {"id": 263, "word": "dropout", "sound": "DROP-owt", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -2891,10 +2891,10 @@
       {"ctx": "S3", "text": "Some famous entrepreneurs were college {dropouts}."},
       {"ctx": "reading", "text": "{Dropout} rates are highest in the first year of university."},
       {"ctx": "news", "text": "The scheme cut {dropout} rates in rural schools by half."},
-      {"ctx": "form", "pos": "phrasal verb", "text": "Many students {drop out} because they cannot afford the fees."}
+      {"ctx": "pair", "text": "The {dropout} rate rises when students cannot afford the fees."}
      ]},
     {"id": 264, "word": "couldn't agree more", "sound": "kud-uhnt-uh-GREE-mor", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "I agree completely", "plain": "I totally agree", "family": [],
+     "meaning": "I agree completely", "plain": "I'm with you completely", "family": [],
      "pairs": ["I couldn't agree more", "couldn't agree more with you"],
      "examples": [
       {"ctx": "S1", "text": "Is family important? I {couldn't agree more}."},
@@ -2923,7 +2923,7 @@
       {"ctx": "S3", "text": "Laughter is {contagious}, I think, especially among friends."},
       {"ctx": "reading", "text": "Measles is one of the most {contagious} diseases known."},
       {"ctx": "news", "text": "The new variant is more {contagious} but less severe."},
-      {"ctx": "form", "pos": "noun", "text": "Fear of {contagion} kept many people away from hospitals."},
+      {"ctx": "W1", "text": "The new strain was twice as {contagious} as the original virus."},
       {"ctx": "pair", "text": "Flu is a highly {contagious} disease."}
      ]},
     {"id": 267, "word": "marginally", "sound": "MAH-ji-nuh-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -2949,14 +2949,14 @@
       {"ctx": "pair", "text": "There is a serious lack of {affordable housing} in the capital."}
      ]},
     {"id": 269, "word": "a fair point", "sound": "uh-fair-POYNT", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "a reasonable argument", "plain": "a good point", "family": ["fair point"],
+     "meaning": "a reasonable argument", "plain": "a reasonable thing to say", "family": ["fair point"],
      "pairs": ["that's a fair point", "you make a fair point"],
      "examples": [
       {"ctx": "S1", "text": "That's {a fair point}; I hadn't thought of it that way."},
       {"ctx": "S2", "text": "My teacher made {a fair point} that changed my mind."},
       {"ctx": "S3", "text": "That's {a fair point}, but cost matters too."},
       {"ctx": "S3", "text": "Critics make {a fair point} about the cost of these projects."},
-      {"ctx": "chat", "text": "{Fair point}. Let's leave earlier, then."},
+      {"ctx": "chat", "text": "That's {a fair point}. Let's leave earlier, then."},
       {"ctx": "chat", "text": "You make {a fair point} about the price."}
      ]},
     {"id": 270, "word": "gig economy", "sound": "GIG-i-kon-uh-mee", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
@@ -2978,7 +2978,7 @@
       {"ctx": "W2", "text": "Youth centres can reduce {vandalism} by giving teenagers a place to go."},
       {"ctx": "S3", "text": "There's not much {vandalism} in my neighbourhood."},
       {"ctx": "news", "text": "The statue was damaged in an act of {vandalism}."},
-      {"ctx": "form", "pos": "verb", "text": "Bus shelters are often {vandalised} at weekends."},
+      {"ctx": "reading", "text": "Bus shelters suffer the most {vandalism} at weekends."},
       {"ctx": "pair", "text": "Residents are tired of mindless {vandalism}."}
      ]},
     {"id": 272, "word": "amount to", "sound": "uh-MOWNT-too", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -3000,7 +3000,7 @@
       {"ctx": "S3", "text": "Countries are so {interdependent} that one crisis affects everyone."},
       {"ctx": "reading", "text": "Modern economies are deeply {interdependent}."},
       {"ctx": "news", "text": "The pandemic showed how {interdependent} supply chains are."},
-      {"ctx": "form", "pos": "noun", "text": "Trade creates an {interdependence} that can discourage war."},
+      {"ctx": "W1", "text": "Trade makes nations {interdependent}, which can discourage war."},
       {"ctx": "pair", "text": "The two economies have become increasingly {interdependent}."}
      ]},
     {"id": 274, "word": "a grey area", "sound": "uh-grey-AIR-ee-uh", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -3011,18 +3011,18 @@
       {"ctx": "S2", "text": "Downloading films was {a grey area} when I was younger."},
       {"ctx": "S3", "text": "AI-generated art is still {a grey area} legally."},
       {"ctx": "S3", "text": "Privacy online is very much {a grey area}."},
-      {"ctx": "chat", "text": "It's {a bit of a grey area}, to be honest."},
+      {"ctx": "chat", "text": "It's a bit of {a grey area}, to be honest."},
       {"ctx": "chat", "text": "Whether that counts as cheating is {a grey area}."}
      ]},
     {"id": 275, "word": "freedom of the press", "sound": "free-duhm-uhv-thuh-PRES", "pos": "noun", "level": "C1", "topic": "media", "register": "formal",
      "meaning": "the right to report freely", "plain": "journalists' right to report freely", "family": ["press freedom"],
-     "pairs": ["defend freedom of the press", "threats to press freedom"],
+     "pairs": ["defend freedom of the press", "threats to freedom of the press"],
      "examples": [
       {"ctx": "W2", "text": "{Freedom of the press} is essential for holding leaders to account."},
       {"ctx": "S3", "text": "{Freedom of the press} is something we shouldn't take for granted."},
       {"ctx": "reading", "text": "{Freedom of the press} varies widely between countries."},
       {"ctx": "news", "text": "Journalists marched to defend {freedom of the press}."},
-      {"ctx": "form", "pos": "noun", "text": "{Press freedom} has declined in many countries, a report says."},
+      {"ctx": "W1", "text": "{Freedom of the press} declined in 30 of the 50 countries studied."},
       {"ctx": "pair", "text": "The new law is a serious threat to {freedom of the press}."}
      ]},
     {"id": 276, "word": "policymaker", "sound": "POL-uh-see-may-ker", "pos": "noun", "level": "C1", "topic": "government", "register": "formal",
@@ -3033,7 +3033,7 @@
       {"ctx": "S3", "text": "I don't think {policymakers} understand young people's problems."},
       {"ctx": "reading", "text": "Good data helps {policymakers} make better decisions."},
       {"ctx": "news", "text": "Scientists urged {policymakers} to act on air pollution."},
-      {"ctx": "form", "pos": "noun", "text": "Government {policy} on housing has changed many times."},
+      {"ctx": "W1", "text": "{Policymakers} changed housing rules five times between 2000 and 2020."},
       {"ctx": "pair", "text": "Senior {policymakers} met to discuss the crisis."}
      ]},
     {"id": 277, "word": "stand at", "sound": "STAND-at", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -3055,7 +3055,7 @@
       {"ctx": "S3", "text": "Teenage years are a time of {experimentation}, I suppose."},
       {"ctx": "reading", "text": "Scientific progress depends on careful {experimentation}."},
       {"ctx": "news", "text": "The ban on animal {experimentation} for cosmetics begins today."},
-      {"ctx": "form", "pos": "adjective", "text": "The drug is still {experimental} and not widely available."},
+      {"ctx": "W1", "text": "Public support for animal {experimentation} fell to 35% by 2020."},
       {"ctx": "pair", "text": "Good schools leave room for {experimentation} in teaching."}
      ]},
     {"id": 279, "word": "hit and miss", "sound": "hit-uhnd-MIS", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -3077,7 +3077,7 @@
       {"ctx": "S3", "text": "My city has become much more {multicultural} recently."},
       {"ctx": "reading", "text": "{Multicultural} classrooms prepare children for a global world."},
       {"ctx": "news", "text": "The festival celebrates the city's {multicultural} heritage."},
-      {"ctx": "form", "pos": "noun", "text": "Debates about {multiculturalism} often focus on language."},
+      {"ctx": "W1", "text": "London became more {multicultural}, with 300 languages spoken by 2020."},
       {"ctx": "pair", "text": "London is a famously {multicultural} city."}
      ]},
     {"id": 281, "word": "ecological", "sound": "ee-kuh-LOJ-i-kuhl", "pos": "adjective", "level": "C1", "topic": "environment", "register": "neutral",
@@ -3088,17 +3088,17 @@
       {"ctx": "S3", "text": "People are more aware of the {ecological} cost of fast fashion."},
       {"ctx": "reading", "text": "Wolves help restore the {ecological} balance of forests."},
       {"ctx": "news", "text": "The oil spill caused severe {ecological} damage."},
-      {"ctx": "form", "pos": "noun", "text": "Students learn about {ecology} from a young age."},
+      {"ctx": "W1", "text": "{Ecological} damage was worst in the north, where 45% of forest was lost."},
       {"ctx": "pair", "text": "Draining the wetlands upset the {ecological} balance."}
      ]},
     {"id": 282, "word": "threefold", "sound": "THREE-fohld", "pos": "adjective", "level": "C1", "topic": "data", "register": "neutral",
-     "meaning": "three times as much", "plain": "three times bigger", "family": [],
-     "pairs": ["a threefold increase", "rise threefold"],
+     "meaning": "three times as much", "plain": "tripled in size or amount", "family": [],
+     "pairs": ["a threefold increase", "a threefold rise"],
      "examples": [
       {"ctx": "W1", "text": "There was a {threefold} increase in solar power from 2015 to 2020."},
       {"ctx": "W2", "text": "A {threefold} rise in tuition fees would put many students off."},
-      {"ctx": "S3", "pos": "adverb", "text": "Rents in my area have gone up {threefold} since I was a child."},
-      {"ctx": "news", "pos": "adverb", "text": "Demand for electric cars has risen {threefold}."},
+      {"ctx": "S3", "text": "There's been a {threefold} rise in rents in my area since I was a child."},
+      {"ctx": "news", "text": "Demand for electric cars has seen a {threefold} increase."},
       {"ctx": "reading", "text": "Smokers face a {threefold} risk of heart disease."},
       {"ctx": "pair", "text": "The report predicts a {threefold} increase in flooding."}
      ]},
@@ -3154,7 +3154,7 @@
       {"ctx": "W2", "text": "Economies often {rally} quickly after a natural disaster."},
       {"ctx": "S3", "text": "Our team was losing badly but {rallied} in the second half."},
       {"ctx": "news", "text": "Shares {rallied} after the bank cut interest rates."},
-      {"ctx": "form", "pos": "noun", "text": "A late {rally} in December lifted annual profits."},
+      {"ctx": "reading", "text": "Profits {rallied} late in December, lifting the annual total."},
       {"ctx": "pair", "text": "Oil prices {rallied} strongly in the final quarter."}
      ]},
     {"id": 288, "word": "slum", "sound": "sluhm", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
@@ -3198,7 +3198,7 @@
       {"ctx": "S3", "text": "My parents were quite {lenient} when I was a teenager."},
       {"ctx": "reading", "text": "Judges tend to be more {lenient} with first-time offenders."},
       {"ctx": "news", "text": "The judge was criticised for giving such a {lenient} sentence."},
-      {"ctx": "form", "pos": "noun", "text": "The court showed {leniency} because of his age."},
+      {"ctx": "W1", "text": "Judges were more {lenient} with young offenders, jailing only 10%."},
       {"ctx": "pair", "text": "Many people feel the law is too {lenient} on drink-drivers."}
      ]},
     {"id": 292, "word": "downturn", "sound": "DOWN-tern", "pos": "noun", "level": "C1", "topic": "data", "register": "neutral",
@@ -3275,7 +3275,7 @@
       {"ctx": "W2", "text": "One cold winter is an {anomaly}, not evidence against warming."},
       {"ctx": "S3", "text": "My city's low crime rate is a bit of an {anomaly} in the region."},
       {"ctx": "reading", "text": "Scientists check each {anomaly} before discarding it."},
-      {"ctx": "form", "pos": "adjective", "text": "The {anomalous} results were tested again in another lab."},
+      {"ctx": "news", "text": "Scientists say the strange results were an {anomaly}."},
       {"ctx": "pair", "text": "The high figure for March is a statistical {anomaly}."}
      ]},
     {"id": 299, "word": "the best of both worlds", "sound": "best-uhv-bohth-WERLDZ", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -3297,7 +3297,7 @@
       {"ctx": "S3", "text": "In my country, it's {customary} to take off your shoes indoors."},
       {"ctx": "reading", "text": "Gift-giving is {customary} at weddings across Asia."},
       {"ctx": "news", "text": "As is {customary}, the new president gave a speech."},
-      {"ctx": "form", "pos": "noun", "text": "Bowing is a common {custom} when greeting people in Japan."},
+      {"ctx": "W1", "text": "Bowing is {customary} when greeting people in Japan."},
       {"ctx": "pair", "text": "It is {customary} to tip waiters about 10% here."}
      ]},
     {"id": 301, "word": "single-use", "sound": "sing-guhl-YOOS", "pos": "adjective", "level": "C1", "topic": "environment", "register": "neutral",
@@ -3319,7 +3319,7 @@
       {"ctx": "W2", "text": "{Cyclical} unemployment rises and falls with the economy."},
       {"ctx": "S3", "text": "Fashion is {cyclical}; old styles always come back."},
       {"ctx": "reading", "text": "Many animal populations follow a {cyclical} pattern."},
-      {"ctx": "form", "pos": "noun", "text": "The economy goes through a {cycle} of boom and bust."},
+      {"ctx": "news", "text": "Experts say the fall in house prices is {cyclical}, not permanent."},
       {"ctx": "pair", "text": "The data reveal a {cyclical} pattern over each decade."}
      ]},
     {"id": 303, "word": "tuition", "sound": "tyoo-ISH-uhn", "pos": "noun", "level": "C1", "topic": "education", "register": "neutral",
@@ -3334,7 +3334,7 @@
       {"ctx": "pair", "text": "Many families cannot afford private {tuition}."}
      ]},
     {"id": 304, "word": "a steep learning curve", "sound": "uh-steep-LER-ning-kerv", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "a lot to learn quickly", "plain": "lots to learn fast", "family": ["steep learning curve"],
+     "meaning": "a lot to learn quickly", "plain": "lots to master quickly", "family": ["steep learning curve"],
      "pairs": ["face a steep learning curve", "quite a steep learning curve"],
      "examples": [
       {"ctx": "S1", "text": "My first job was {a steep learning curve}."},
@@ -3345,7 +3345,7 @@
       {"ctx": "chat", "text": "It's {a steep learning curve}, but you'll get there."}
      ]},
     {"id": 305, "word": "screen time", "sound": "SKREEN-taim", "pos": "noun", "level": "C1", "topic": "technology", "register": "neutral",
-     "meaning": "time spent looking at screens", "plain": "time on phones and computers", "family": [],
+     "meaning": "time spent looking at screens", "plain": "hours on phones and computers", "family": [],
      "pairs": ["limit screen time", "too much screen time", "daily screen time"],
      "examples": [
       {"ctx": "W1", "text": "Children's average {screen time} rose from 2 to 5 hours a day."},
@@ -3400,7 +3400,7 @@
       {"ctx": "chat", "text": "This cafe is {a breath of fresh air} after all those chains."}
      ]},
     {"id": 310, "word": "work-life balance", "sound": "werk-laif-BAL-uhns", "pos": "noun", "level": "C1", "topic": "work", "register": "neutral",
-     "meaning": "time split between job and life", "plain": "enough time for work and for yourself", "family": [],
+     "meaning": "time split between job and life", "plain": "enough time for your job and yourself", "family": [],
      "pairs": ["a healthy work-life balance", "improve work-life balance"],
      "examples": [
       {"ctx": "W1", "text": "Staff satisfied with their {work-life balance} fell to 40%."},
@@ -3418,22 +3418,22 @@
       {"ctx": "W2", "text": "Companies that pollute rivers should be {prosecuted}."},
       {"ctx": "S3", "text": "In my country, people are rarely {prosecuted} for jaywalking."},
       {"ctx": "news", "text": "The firm will be {prosecuted} for breaking safety laws."},
-      {"ctx": "form", "pos": "noun", "text": "The {prosecution} argued that he had planned the crime."},
+      {"ctx": "reading", "text": "He was {prosecuted} for planning the crime."},
       {"ctx": "pair", "text": "He was {prosecuted} for fraud last year."}
      ]},
     {"id": 312, "word": "latter", "sound": "LAT-er", "pos": "noun", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "the second of two things", "plain": "the second one mentioned", "family": [],
-     "pairs": ["the latter group", "in the latter case", "the former and the latter"],
+     "pairs": ["the latter is", "with the latter", "the former and the latter"],
      "examples": [
       {"ctx": "W1", "text": "Of cars and buses, the {latter} were used far less in 2020."},
       {"ctx": "W2", "text": "Between cost and quality, most parents put the {latter} first."},
       {"ctx": "S3", "text": "I drink tea, not coffee; the {latter} keeps me awake."},
       {"ctx": "reading", "text": "Genes and upbringing both matter, but the {latter} is easier to change."},
       {"ctx": "news", "text": "Sales in France and Spain rose, with the {latter} up 8%."},
-      {"ctx": "form", "pos": "adjective", "text": "In the {latter} half of the century, exports grew rapidly."}
+      {"ctx": "pair", "text": "Of the two options, the {latter} is far cheaper."}
      ]},
     {"id": 313, "word": "cross-cultural", "sound": "kros-KUHL-chuh-ruhl", "pos": "adjective", "level": "C1", "topic": "globalisation", "register": "neutral",
-     "meaning": "between different cultures", "plain": "involving different cultures", "family": [],
+     "meaning": "between different cultures", "plain": "between people of different nations", "family": [],
      "pairs": ["cross-cultural communication", "cross-cultural understanding"],
      "examples": [
       {"ctx": "W1", "text": "Firms offering {cross-cultural} training rose from 15% to 40%."},
@@ -3473,7 +3473,7 @@
       {"ctx": "W2", "text": "Governments must {implement} stricter rules on air pollution."},
       {"ctx": "S3", "text": "My school {implemented} a phone ban last year."},
       {"ctx": "news", "text": "The council failed to {implement} the plan on time."},
-      {"ctx": "form", "pos": "noun", "text": "The {implementation} of the scheme has been slow."},
+      {"ctx": "reading", "text": "The scheme has been {implemented} slowly."},
       {"ctx": "pair", "text": "It will take years to fully {implement} the reforms."}
      ]},
     {"id": 317, "word": "simultaneously", "sound": "sim-uhl-TAY-nee-uhs-lee", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -3484,7 +3484,7 @@
       {"ctx": "W2", "text": "Governments must {simultaneously} cut emissions and protect jobs."},
       {"ctx": "S3", "text": "I find it hard to work and listen to music {simultaneously}."},
       {"ctx": "news", "text": "Strikes took place {simultaneously} in five cities."},
-      {"ctx": "form", "pos": "adjective", "text": "{Simultaneous} translation is offered at the conference."},
+      {"ctx": "reading", "text": "The conference is translated {simultaneously} into six languages."},
       {"ctx": "pair", "text": "Both events occurred {simultaneously} in 2008."}
      ]},
     {"id": 318, "word": "variable", "sound": "VAIR-ee-uh-buhl", "pos": "noun", "level": "C1", "topic": "science", "register": "formal",
@@ -3517,7 +3517,7 @@
       {"ctx": "S3", "text": "My morning coffee is a {ritual} I never skip."},
       {"ctx": "reading", "text": "Many ancient {rituals} were linked to the farming year."},
       {"ctx": "news", "text": "Thousands gathered for the {ritual} at sunrise."},
-      {"ctx": "form", "pos": "adjective", "text": "The dance has a {ritual} meaning for the local people."},
+      {"ctx": "W1", "text": "The dance is a {ritual} with deep meaning for local people."},
       {"ctx": "pair", "text": "Tea-making is a daily {ritual} in many British homes."}
      ]},
     {"id": 321, "word": "emit", "sound": "i-MIT", "pos": "verb", "level": "C1", "topic": "environment", "register": "formal",
@@ -3528,7 +3528,7 @@
       {"ctx": "W2", "text": "Factories that {emit} toxic gases should pay heavy fines."},
       {"ctx": "S3", "text": "Old cars in my city {emit} a lot of black smoke."},
       {"ctx": "news", "text": "Planes {emit} far more carbon per passenger than trains."},
-      {"ctx": "form", "pos": "noun", "text": "Carbon {emissions} must fall by half by 2030."},
+      {"ctx": "reading", "text": "Factories {emit} half of the region's carbon dioxide."},
       {"ctx": "pair", "text": "Burning coal {emits} large amounts of carbon dioxide."}
      ]},
     {"id": 322, "word": "thereafter", "sound": "thair-AHF-ter", "pos": "adverb", "level": "C1", "topic": "data", "register": "formal",
@@ -3550,7 +3550,7 @@
       {"ctx": "W2", "text": "Free meals can boost {enrolment} among poorer families."},
       {"ctx": "S3", "text": "{Enrolment} on evening classes is popular in my city."},
       {"ctx": "news", "text": "University {enrolment} has fallen for the third year."},
-      {"ctx": "form", "pos": "verb", "text": "More adults are {enrolling} on online courses."},
+      {"ctx": "reading", "text": "Online course {enrolment} among adults has risen sharply."},
       {"ctx": "pair", "text": "{Enrolment} rates for girls have risen sharply."}
      ]},
     {"id": 324, "word": "get the hang of", "sound": "get-thuh-HANG-uhv", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -3573,7 +3573,7 @@
       {"ctx": "S3", "text": "Social media is incredibly {addictive}, I have to admit."},
       {"ctx": "reading", "text": "Sugar may be as {addictive} as some drugs."},
       {"ctx": "news", "text": "The company denied that its platform was {addictive}."},
-      {"ctx": "form", "pos": "noun", "text": "Smartphone {addiction} is a growing concern among teenagers."}
+      {"ctx": "pair", "text": "Many teenagers find social media apps highly {addictive}."}
      ]},
     {"id": 326, "word": "therapeutic", "sound": "the-ruh-PYOO-tik", "pos": "adjective", "level": "C1", "topic": "health", "register": "neutral",
      "meaning": "helping to heal or relax", "plain": "good for your health or mood", "family": ["therapy"],
@@ -3583,7 +3583,7 @@
       {"ctx": "S3", "text": "I find cooking really {therapeutic} after a long day."},
       {"ctx": "reading", "text": "Music has {therapeutic} effects on patients with dementia."},
       {"ctx": "news", "text": "The drug shows {therapeutic} promise in early trials."},
-      {"ctx": "form", "pos": "noun", "text": "Art {therapy} helps children express difficult feelings."},
+      {"ctx": "W1", "text": "Art had a {therapeutic} effect on 70% of the children in the study."},
       {"ctx": "pair", "text": "Walking in nature has strong {therapeutic} effects."}
      ]},
     {"id": 327, "word": "contract", "sound": "kuhn-TRAKT", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -3594,7 +3594,7 @@
       {"ctx": "W2", "text": "When industries {contract}, whole towns can lose their jobs."},
       {"ctx": "S3", "text": "The fishing industry here has {contracted} a lot."},
       {"ctx": "news", "text": "Manufacturing {contracted} for the third month in a row."},
-      {"ctx": "form", "pos": "noun", "text": "A sharp {contraction} in trade followed the crisis."},
+      {"ctx": "reading", "text": "Trade {contracted} sharply after the crisis."},
       {"ctx": "pair", "text": "The economy may {contract} sharply next year."}
      ]},
     {"id": 328, "word": "metropolis", "sound": "muh-TROP-uh-lis", "pos": "noun", "level": "C1", "topic": "cities", "register": "neutral",
@@ -3606,7 +3606,7 @@
       {"ctx": "S3", "text": "I'd rather live in a small town than a huge {metropolis}."},
       {"ctx": "reading", "text": "Every {metropolis} depends on food from distant farms."},
       {"ctx": "news", "text": "The {metropolis} is home to over 20 million people."},
-      {"ctx": "form", "pos": "adjective", "text": "The {metropolitan} area has grown by a third."}
+      {"ctx": "pair", "text": "Shanghai is a bustling {metropolis} of over 20 million people."}
      ]},
     {"id": 329, "word": "take for granted", "sound": "tayk-fer-GRAN-tid", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
      "meaning": "to not value something enough", "plain": "fail to appreciate", "family": ["took for granted", "taken for granted"],
@@ -3638,7 +3638,7 @@
       {"ctx": "W2", "text": "Those {convicted} of violent crimes should not work with children."},
       {"ctx": "S3", "text": "In films, innocent people are often wrongly {convicted}."},
       {"ctx": "news", "text": "He was {convicted} of fraud and jailed for five years."},
-      {"ctx": "form", "pos": "noun", "text": "She has no previous {convictions}."},
+      {"ctx": "reading", "text": "She has never been {convicted} of a crime."},
       {"ctx": "pair", "text": "Two men were {convicted} of robbery yesterday."}
      ]},
     {"id": 332, "word": "outstrip", "sound": "owt-STRIP", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
@@ -3653,7 +3653,7 @@
       {"ctx": "pair", "text": "Imports far {outstripped} exports throughout the decade."}
      ]},
     {"id": 333, "word": "emerging economy", "sound": "i-MER-jing-ikon-uh-mee", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "neutral",
-     "meaning": "a fast-growing developing nation", "plain": "a country whose economy is growing fast", "family": [],
+     "meaning": "a fast-growing developing nation", "plain": "a fast-growing developing country", "family": [],
      "pairs": ["emerging economies such as", "fast-growing emerging economies"],
      "examples": [
       {"ctx": "W1", "text": "{Emerging economies} accounted for 60% of growth by 2020."},
@@ -3708,7 +3708,7 @@
       {"ctx": "pair", "text": "The gap between the groups gradually {evened out}."}
      ]},
     {"id": 338, "word": "space exploration", "sound": "SPAYS-ek-spluh-rayshuhn", "pos": "noun", "level": "C1", "topic": "science", "register": "neutral",
-     "meaning": "travel and research in space", "plain": "sending people and machines into space", "family": [],
+     "meaning": "travel and research in space", "plain": "sending people and machines beyond Earth", "family": [],
      "pairs": ["fund space exploration", "the cost of space exploration"],
      "examples": [
       {"ctx": "W1", "text": "Spending on {space exploration} doubled between 2000 and 2020."},
@@ -3730,7 +3730,7 @@
       {"ctx": "chat", "text": "Don't {go out of your way}; I'll take the bus."}
      ]},
     {"id": 340, "word": "cultural exchange", "sound": "KUHL-chuhruhl-iks-chaynj", "pos": "noun", "level": "C1", "topic": "culture", "register": "neutral",
-     "meaning": "sharing ideas between cultures", "plain": "people from different cultures sharing", "family": [],
+     "meaning": "sharing ideas between cultures", "plain": "nations sharing ideas and traditions", "family": [],
      "pairs": ["promote cultural exchange", "a cultural exchange programme"],
      "examples": [
       {"ctx": "W1", "text": "Students joining {cultural exchange} programmes rose by 40%."},
@@ -3792,7 +3792,7 @@
       {"ctx": "W2", "text": "Technology can {streamline} public services and save money."},
       {"ctx": "S3", "text": "My bank's new app has really {streamlined} paying bills."},
       {"ctx": "news", "text": "The firm will {streamline} its operations, cutting 500 jobs."},
-      {"ctx": "form", "pos": "adjective", "text": "The {streamlined} system processes visas in days, not weeks."},
+      {"ctx": "reading", "text": "The government {streamlined} the visa system, cutting waits to days."},
       {"ctx": "pair", "text": "Online forms help {streamline} the application process."}
      ]},
     {"id": 346, "word": "immunity", "sound": "i-MYOO-ni-tee", "pos": "noun", "level": "C1", "topic": "health", "register": "neutral",
@@ -3804,7 +3804,7 @@
       {"ctx": "S3", "text": "I think time outdoors builds {immunity} in children."},
       {"ctx": "reading", "text": "{Immunity} to some diseases fades over time."},
       {"ctx": "news", "text": "The study found that natural {immunity} lasts about a year."},
-      {"ctx": "form", "pos": "adjective", "text": "Some people seem to be {immune} to the virus."}
+      {"ctx": "pair", "text": "Vaccination helps to build {immunity} across the population."}
      ]},
     {"id": 347, "word": "dispatch", "sound": "di-SPACH", "pos": "verb", "level": "C1", "topic": "data", "register": "formal",
      "meaning": "to send something off", "plain": "send out", "family": ["dispatched"],
@@ -3814,7 +3814,7 @@
       {"ctx": "W2", "text": "Online retailers must {dispatch} orders quickly to compete."},
       {"ctx": "S3", "text": "My order was {dispatched} the same day, which surprised me."},
       {"ctx": "news", "text": "The army has {dispatched} troops to the flooded region."},
-      {"ctx": "form", "pos": "noun", "text": "The final stage of the process is {dispatch}."},
+      {"ctx": "reading", "text": "In the final stage, the goods are {dispatched} to shops."},
       {"ctx": "pair", "text": "The parts are {dispatched} to factories across Europe."}
      ]},
     {"id": 348, "word": "municipal", "sound": "myoo-NIS-i-puhl", "pos": "adjective", "level": "C1", "topic": "cities", "register": "formal",

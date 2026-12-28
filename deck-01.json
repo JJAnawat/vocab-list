@@ -19,18 +19,18 @@
       {"ctx": "W2", "text": "Many phones are designed in one country and {assembled} in another."},
       {"ctx": "S3", "text": "I {assembled} all my furniture myself when I moved in."},
       {"ctx": "news", "text": "The cars will be {assembled} at a new plant in Mexico."},
-      {"ctx": "form", "pos": "noun", "text": "The {assembly} line runs 24 hours a day."},
+      {"ctx": "reading", "text": "The cars are {assembled} 24 hours a day."},
       {"ctx": "pair", "text": "The frames are then {assembled} and painted."}
      ]},
     {"id": 353, "word": "westernisation", "sound": "wes-ter-nai-ZAY-shuhn", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "formal",
-     "meaning": "adopting Western ways", "plain": "becoming more like Western countries", "family": ["westernised"],
+     "meaning": "adopting Western ways", "plain": "becoming more like Europe and the US", "family": ["westernised"],
      "pairs": ["the westernisation of", "rapid westernisation"],
      "examples": [
       {"ctx": "W2", "text": "Some fear that {westernisation} threatens traditional cultures."},
       {"ctx": "S3", "text": "{Westernisation} has changed what young people eat in my country."},
       {"ctx": "reading", "text": "{Westernisation} spread through trade, media and education."},
       {"ctx": "news", "text": "Critics blame {westernisation} for falling interest in local crafts."},
-      {"ctx": "form", "pos": "adjective", "text": "Young people in big cities are increasingly {westernised}."},
+      {"ctx": "W1", "text": "{Westernisation} has changed diets in big cities, the survey found."},
       {"ctx": "pair", "text": "The rapid {westernisation} of diets has raised obesity rates."}
      ]},
     {"id": 354, "word": "can't stand", "sound": "kahnt-STAND", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -74,7 +74,7 @@
       {"ctx": "W2", "text": "Farmers must {irrigate} crops more efficiently as water runs short."},
       {"ctx": "S3", "text": "In my region, rice fields are {irrigated} from the river."},
       {"ctx": "news", "text": "Drought means farmers cannot {irrigate} their crops."},
-      {"ctx": "form", "pos": "noun", "text": "Drip {irrigation} uses far less water than sprinklers."},
+      {"ctx": "reading", "text": "Drip systems {irrigate} crops with far less water than sprinklers."},
       {"ctx": "pair", "text": "Ancient Egyptians used the Nile to {irrigate} the land."}
      ]},
     {"id": 358, "word": "theoretical", "sound": "theer-uh-RET-i-kuhl", "pos": "adjective", "level": "C1", "topic": "science", "register": "formal",
@@ -85,7 +85,7 @@
       {"ctx": "S3", "text": "My degree was very {theoretical}, so work was a shock."},
       {"ctx": "reading", "text": "The risk is {theoretical}, but scientists are watching closely."},
       {"ctx": "news", "text": "The danger remains largely {theoretical}, experts say."},
-      {"ctx": "form", "pos": "noun", "text": "Darwin's {theory} changed how we see the natural world."},
+      {"ctx": "W1", "text": "Half the course is {theoretical}, and half is practical work."},
       {"ctx": "pair", "text": "Students need practical skills, not just {theoretical} knowledge."}
      ]},
     {"id": 359, "word": "torn between", "sound": "torn-bi-TWEEN", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -107,7 +107,7 @@
       {"ctx": "S3", "text": "I think Christmas has become far too {commercialised}."},
       {"ctx": "reading", "text": "Once a craft is {commercialised}, its meaning can change."},
       {"ctx": "news", "text": "Locals fear the festival is being {commercialised}."},
-      {"ctx": "form", "pos": "noun", "text": "The {commercialisation} of sport has driven up ticket prices."},
+      {"ctx": "W1", "text": "As sport became {commercialised}, ticket prices doubled."},
       {"ctx": "pair", "text": "Many traditional festivals are now heavily {commercialised}."}
      ]},
     {"id": 361, "word": "pollutant", "sound": "puh-LOO-tuhnt", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
@@ -129,7 +129,7 @@
       {"ctx": "W2", "text": "Cheap filters that {purify} water could save millions of lives."},
       {"ctx": "S3", "text": "We use a machine to {purify} the air in our flat."},
       {"ctx": "news", "text": "A new plant will {purify} sea water for drinking."},
-      {"ctx": "form", "pos": "noun", "text": "Water {purification} is vital in disaster zones."},
+      {"ctx": "reading", "text": "In disaster zones, it is vital to {purify} drinking water."},
       {"ctx": "pair", "text": "Plants naturally {purify} the air indoors."}
      ]},
     {"id": 363, "word": "inquisitive", "sound": "in-KWIZ-i-tiv", "pos": "adjective", "level": "C1", "topic": "education", "register": "neutral",
@@ -163,7 +163,7 @@
       {"ctx": "S3", "text": "{Cyberbullying} wasn't a problem when my parents were young."},
       {"ctx": "reading", "text": "Victims of {cyberbullying} often feel there is no escape."},
       {"ctx": "news", "text": "A new law makes {cyberbullying} a criminal offence."},
-      {"ctx": "form", "pos": "noun", "text": "Platforms should ban any {cyberbully} immediately."}
+      {"ctx": "pair", "text": "Platforms must do more to tackle {cyberbullying} among teens."}
      ]},
     {"id": 366, "word": "nutritious", "sound": "nyoo-TRISH-uhs", "pos": "adjective", "level": "C1", "topic": "health", "register": "neutral",
      "meaning": "full of things the body needs", "plain": "healthy and good for you", "family": ["nutrition", "nutrient"],
@@ -173,7 +173,7 @@
       {"ctx": "S3", "text": "My grandmother always cooked simple but {nutritious} food."},
       {"ctx": "reading", "text": "Beans are cheap and highly {nutritious}."},
       {"ctx": "news", "text": "Families struggle to afford {nutritious} food, a survey finds."},
-      {"ctx": "form", "pos": "noun", "text": "Good {nutrition} in early life affects health for decades."},
+      {"ctx": "W1", "text": "Only 40% of school meals were rated {nutritious} in 2015."},
       {"ctx": "pair", "text": "A {nutritious} breakfast helps children concentrate."}
      ]},
     {"id": 367, "word": "vicinity", "sound": "vi-SIN-i-tee", "pos": "noun", "level": "C1", "topic": "data", "register": "formal",
@@ -217,7 +217,7 @@
       {"ctx": "S3", "text": "My first job was quite {monotonous}, just data entry."},
       {"ctx": "reading", "text": "{Monotonous} work can lead to mistakes and accidents."},
       {"ctx": "news", "text": "Robots will take over many {monotonous} jobs, a report says."},
-      {"ctx": "form", "pos": "noun", "text": "Music helps workers cope with the {monotony} of the job."},
+      {"ctx": "W1", "text": "Music helps workers cope with {monotonous} jobs."},
       {"ctx": "pair", "text": "Factory workers often do {monotonous} work for hours."}
      ]},
     {"id": 371, "word": "antisocial", "sound": "an-tee-SOH-shuhl", "pos": "adjective", "level": "C1", "topic": "crime", "register": "neutral",
@@ -273,7 +273,7 @@
       {"ctx": "S3", "text": "Lots of teenagers here want to become {influencers}."},
       {"ctx": "reading", "text": "{Influencers} can shape what millions of people buy."},
       {"ctx": "news", "text": "An {influencer} was fined for promoting a fake product."},
-      {"ctx": "form", "pos": "noun", "text": "Advertising has a strong {influence} on children's choices."}
+      {"ctx": "pair", "text": "Fashion {influencers} have a strong effect on children's choices."}
      ]},
     {"id": 376, "word": "infringe", "sound": "in-FRINJ", "pos": "verb", "level": "C1", "topic": "government", "register": "formal",
      "meaning": "to break a law or limit a right", "plain": "break (a rule); limit (a right)", "family": ["infringement"],
@@ -283,7 +283,7 @@
       {"ctx": "S3", "text": "Some people thought mask rules {infringed} their freedom."},
       {"ctx": "reading", "text": "Laws must not {infringe} basic human rights."},
       {"ctx": "news", "text": "The company was found to have {infringed} copyright."},
-      {"ctx": "form", "pos": "noun", "text": "Sharing films online is a copyright {infringement}."},
+      {"ctx": "W1", "text": "Sharing films online can {infringe} copyright."},
       {"ctx": "pair", "text": "Critics say the bill would {infringe} on privacy."}
      ]},
     {"id": 377, "word": "adjoining", "sound": "uh-JOY-ning", "pos": "adjective", "level": "C1", "topic": "data", "register": "formal",
@@ -305,7 +305,7 @@
       {"ctx": "S3", "text": "I like it when friends {validate} my feelings instead of judging."},
       {"ctx": "reading", "text": "Each result must be {validated} by another laboratory."},
       {"ctx": "news", "text": "The findings have not yet been {validated} by other teams."},
-      {"ctx": "form", "pos": "adjective", "text": "Without a control group, the study is not {valid}."},
+      {"ctx": "W1", "text": "Without a control group, the results cannot be {validated}."},
       {"ctx": "pair", "text": "Further tests are needed to {validate} the theory."}
      ]},
     {"id": 379, "word": "no big deal", "sound": "noh-big-DEEL", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
@@ -327,7 +327,7 @@
       {"ctx": "S3", "text": "I admire the {craftsmanship} of traditional silk weaving."},
       {"ctx": "reading", "text": "Old buildings show a level of {craftsmanship} that is now rare."},
       {"ctx": "news", "text": "The award celebrates fine {craftsmanship} in furniture."},
-      {"ctx": "form", "pos": "noun", "text": "Local {crafts} such as pottery attract many tourists."},
+      {"ctx": "W1", "text": "Tourists pay more for the fine {craftsmanship} of local pottery."},
       {"ctx": "pair", "text": "The temple is a fine example of traditional {craftsmanship}."}
      ]},
     {"id": 381, "word": "extinction", "sound": "ik-STINGK-shuhn", "pos": "noun", "level": "C1", "topic": "environment", "register": "neutral",
@@ -339,7 +339,7 @@
       {"ctx": "S3", "text": "It's sad that some animals here are close to {extinction}."},
       {"ctx": "reading", "text": "Human activity has sped up {extinction} rates dramatically."},
       {"ctx": "news", "text": "The tiger has been saved from the brink of {extinction}."},
-      {"ctx": "form", "pos": "adjective", "text": "The dodo became {extinct} in the 17th century."}
+      {"ctx": "pair", "text": "The dodo was driven to {extinction} in the 17th century."}
      ]},
     {"id": 382, "word": "overlook", "sound": "oh-ver-LUUK", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to have a view over", "plain": "have a view of", "family": ["overlooked", "overlooking"],
@@ -361,7 +361,7 @@
       {"ctx": "S3", "text": "We had a lot of {standardised} tests at my secondary school."},
       {"ctx": "reading", "text": "{Standardised} testing allows schools to be compared."},
       {"ctx": "news", "text": "Some universities are dropping {standardised} tests."},
-      {"ctx": "form", "pos": "verb", "text": "Many countries have {standardised} their school curriculum."}
+      {"ctx": "pair", "text": "Many countries rely on {standardised} tests in schools."}
      ]},
     {"id": 384, "word": "for the most part", "sound": "fer-thuh-mohst-PAHT", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
      "meaning": "mostly; generally", "plain": "mainly", "family": [],
@@ -375,7 +375,7 @@
       {"ctx": "chat", "text": "It's quiet here {for the most part}."}
      ]},
     {"id": 385, "word": "data breach", "sound": "DAY-tuh-breech", "pos": "noun", "level": "C1", "topic": "technology", "register": "neutral",
-     "meaning": "a leak of private information", "plain": "when private data is stolen or leaked", "family": [],
+     "meaning": "a leak of private information", "plain": "a leak of private records", "family": [],
      "pairs": ["a major data breach", "suffer a data breach"],
      "examples": [
       {"ctx": "W1", "text": "The number of reported {data breaches} doubled from 2018 to 2022."},
@@ -393,7 +393,7 @@
       {"ctx": "W2", "text": "Teaching {hygiene} in schools can stop the spread of disease."},
       {"ctx": "S3", "text": "Since the pandemic, people here care more about {hygiene}."},
       {"ctx": "news", "text": "The restaurant was closed for poor food {hygiene}."},
-      {"ctx": "form", "pos": "adjective", "text": "Street food can be perfectly {hygienic} if prepared well."},
+      {"ctx": "reading", "text": "Street food is safe if cooks follow good {hygiene}."},
       {"ctx": "pair", "text": "Good personal {hygiene} reduces the spread of colds."}
      ]},
     {"id": 387, "word": "make way for", "sound": "mayk-WAY-fer", "pos": "phrasal verb", "level": "C1", "topic": "data", "register": "neutral",
@@ -416,7 +416,7 @@
       {"ctx": "S3", "text": "The {regeneration} of the riverside has made my city lovely."},
       {"ctx": "reading", "text": "{Regeneration} can push poorer residents out of an area."},
       {"ctx": "news", "text": "The council approved a £200m {regeneration} project."},
-      {"ctx": "form", "pos": "verb", "text": "Arts funding helped {regenerate} the old mill town."}
+      {"ctx": "pair", "text": "Arts funding drove the {regeneration} of the old mill town."}
      ]},
     {"id": 389, "word": "a matter of", "sound": "uh-MAT-er-uhv", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
      "meaning": "something that depends on", "plain": "it depends on; it's about", "family": ["matter of"],
@@ -437,7 +437,7 @@
       {"ctx": "S3", "text": "I'm bad at {delegating}; I like to do everything myself."},
       {"ctx": "reading", "text": "Leaders who {delegate} build stronger teams."},
       {"ctx": "news", "text": "The CEO {delegated} daily decisions to her deputy."},
-      {"ctx": "form", "pos": "noun", "text": "Effective {delegation} reduces stress for managers."},
+      {"ctx": "W1", "text": "Managers who {delegate} tasks report 30% less stress."},
       {"ctx": "pair", "text": "You must learn to {delegate} responsibility."}
      ]},
     {"id": 391, "word": "cybercrime", "sound": "SAI-ber-kraim", "pos": "noun", "level": "C1", "topic": "crime", "register": "neutral",
@@ -449,7 +449,7 @@
       {"ctx": "S3", "text": "My aunt lost money to {cybercrime} last year."},
       {"ctx": "reading", "text": "{Cybercrime} crosses borders, making it hard to prosecute."},
       {"ctx": "news", "text": "A new police unit will focus on {cybercrime}."},
-      {"ctx": "form", "pos": "noun", "text": "The {cybercriminals} demanded payment in cryptocurrency."}
+      {"ctx": "pair", "text": "Victims of {cybercrime} are often asked to pay in cryptocurrency."}
      ]},
     {"id": 392, "word": "reclaim", "sound": "ri-KLAYM", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to make land usable again", "plain": "turn sea or waste land into usable land", "family": ["reclaimed", "reclamation"],
@@ -459,7 +459,7 @@
       {"ctx": "W2", "text": "{Reclaiming} land from the sea can harm marine life."},
       {"ctx": "S3", "text": "Much of the city centre here is built on {reclaimed} land."},
       {"ctx": "news", "text": "The country plans to {reclaim} more land for housing."},
-      {"ctx": "form", "pos": "noun", "text": "Land {reclamation} has expanded the island by 25%."},
+      {"ctx": "reading", "text": "Land {reclaimed} from the sea has expanded the island by 25%."},
       {"ctx": "pair", "text": "The Dutch have {reclaimed} land from the sea for centuries."}
      ]},
     {"id": 393, "word": "expatriate", "sound": "eks-PAT-ree-uht", "pos": "noun", "level": "C1", "topic": "globalisation", "register": "formal",
@@ -471,7 +471,7 @@
       {"ctx": "S3", "text": "There's a big {expatriate} community in my city."},
       {"ctx": "reading", "text": "Many {expatriates} struggle with loneliness at first."},
       {"ctx": "news", "text": "Rising rents are pushing {expatriates} out of the city."},
-      {"ctx": "form", "pos": "noun", "text": "My uncle has lived as an {expat} in Spain for years."}
+      {"ctx": "pair", "text": "My uncle has lived in Spain as an {expatriate} for years."}
      ]},
     {"id": 394, "word": "go as far as to say", "sound": "goh-az-FAHR-uhz-tuh-say", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
      "meaning": "to say something strong", "plain": "even say that", "family": ["went as far as to say"],
@@ -503,18 +503,18 @@
       {"ctx": "W2", "text": "Governments should {impose} higher taxes on junk food."},
       {"ctx": "S3", "text": "My city {imposed} a ban on cars in the old town."},
       {"ctx": "news", "text": "The EU has {imposed} sanctions on three companies."},
-      {"ctx": "form", "pos": "noun", "text": "Many saw the new tax as an unfair {imposition}."},
+      {"ctx": "reading", "text": "Many felt the new tax was unfairly {imposed}."},
       {"ctx": "pair", "text": "The council plans to {impose} restrictions on short-term lets."}
      ]},
     {"id": 397, "word": "pedestrianise", "sound": "puh-DES-tree-uh-naiz", "pos": "verb", "level": "C1", "topic": "data", "register": "neutral",
      "meaning": "to close a street to cars", "plain": "make a street for walkers only", "family": ["pedestrianised", "pedestrian"],
-     "pairs": ["pedestrianise the centre", "a pedestrianised street"],
+     "pairs": ["pedestrianise the centre", "plans to pedestrianise"],
      "examples": [
       {"ctx": "W1", "text": "By 2020, the main street had been {pedestrianised}."},
       {"ctx": "W2", "text": "Cities should {pedestrianise} more streets to cut pollution."},
       {"ctx": "S3", "text": "The old town in my city is fully {pedestrianised} now."},
       {"ctx": "news", "text": "The council will {pedestrianise} the high street next year."},
-      {"ctx": "form", "pos": "noun", "text": "Wider pavements make cities safer for {pedestrians}."},
+      {"ctx": "reading", "text": "Cities that {pedestrianise} their centres become safer."},
       {"ctx": "pair", "text": "Shops on {pedestrianised} streets often do better."}
      ]},
     {"id": 398, "word": "groundbreaking", "sound": "GROWND-bray-king", "pos": "adjective", "level": "C1", "topic": "science", "register": "neutral",
@@ -529,7 +529,7 @@
       {"ctx": "pair", "text": "The lab is known for {groundbreaking} research on batteries."}
      ]},
     {"id": 399, "word": "to some extent", "sound": "tuh-suhm-ik-STENT", "pos": "expression", "level": "C1", "topic": "speaking", "register": "spoken",
-     "meaning": "partly", "plain": "partly; in some ways", "family": [],
+     "meaning": "partly", "plain": "partly; up to a point", "family": [],
      "pairs": ["to some extent, yes", "agree to some extent"],
      "examples": [
       {"ctx": "S1", "text": "{To some extent}, my job defines who I am."},
@@ -548,7 +548,7 @@
       {"ctx": "S3", "text": "I feel a lot of {nostalgia} when I visit my old school."},
       {"ctx": "reading", "text": "{Nostalgia} can improve mood and reduce loneliness."},
       {"ctx": "news", "text": "A wave of {nostalgia} has made 90s fashion popular again."},
-      {"ctx": "form", "pos": "adjective", "text": "Old songs always make me feel {nostalgic}."}
+      {"ctx": "pair", "text": "Old songs always fill me with a sense of {nostalgia}."}
      ]}
   ]
 }

@@ -13,7 +13,7 @@ LEVELS = {"C1", "C2"}
 REGISTERS = {"formal", "neutral", "spoken"}
 TOPICS = {"data", "general", "environment", "education", "technology", "health", "cities",
           "work", "crime", "globalisation", "media", "government", "science", "culture", "speaking"}
-CTX = {"W1", "W2", "S3", "reading", "news", "form", "pair"}
+CTX = {"W1", "W2", "S3", "reading", "news", "pair"}
 SPOKEN_CTX = {"S1", "S2", "S3", "chat"}   # Speaking expressions: Speaking parts 1-3 and everyday talk
 MAX_FILE = 400 * 1024   # bytes; the widget reads at most 512 KB per file
 
@@ -24,6 +24,66 @@ MAX_SENTENCE = 72     # 2 lines at 13 pt, plus the quote marks the widget adds
 MAX_TAGS = 260        # estimated width in points of the syllable tags at 15 pt
 
 MARK = re.compile(r"\{([^{}]+)\}")
+
+# irregular verb forms; a headword that ends in one of these bases (overtake, undergo) gets them too
+IRREGULAR = {
+    "take": ["took", "taken"], "go": ["went", "gone"], "stand": ["stood"], "make": ["made"],
+    "get": ["got", "gotten"], "ring": ["rang", "rung"], "come": ["came"], "give": ["gave", "given"],
+    "rise": ["rose", "risen"], "fall": ["fell", "fallen"], "grow": ["grew", "grown"],
+    "draw": ["drew", "drawn"], "drive": ["drove", "driven"], "break": ["broke", "broken"],
+    "bring": ["brought"], "think": ["thought"], "seek": ["sought"], "hold": ["held"], "keep": ["kept"],
+    "lead": ["led"], "leave": ["left"], "run": ["ran"], "see": ["saw", "seen"], "write": ["wrote", "written"],
+    "shrink": ["shrank", "shrunk"], "strike": ["struck"], "teach": ["taught"], "tell": ["told"],
+    "spend": ["spent"], "buy": ["bought"], "pay": ["paid"], "say": ["said"], "find": ["found"],
+    "can't": ["couldn't"], "won't": ["wouldn't"], "is": ["are", "was", "were", "'s"],
+}
+SLOTS = {"my", "your", "his", "her", "its", "our", "their", "i", "you", "he", "she", "it", "we", "they",
+         "that", "this", "i'm", "you're", "he's", "she's", "we're", "they're", "i'd", "someone", "something"}
+
+
+def forms(word):
+    """The word and its inflections: plurals, verb forms, comparatives."""
+    w = word.lower()
+    out = {w, w + "s", w + "es", w + "d", w + "ed", w + "ing", w + "er", w + "est", w + "'s", w + "s'"}
+    if w.endswith("e"):
+        out |= {w[:-1] + "ing", w[:-1] + "er", w[:-1] + "est"}
+    if w.endswith("y") and len(w) > 2 and w[-2] not in "aeiou":
+        out |= {w[:-1] + "ies", w[:-1] + "ied", w[:-1] + "ier", w[:-1] + "iest"}
+    if len(w) > 2 and w[-1] not in "aeiouwxy" and w[-2] in "aeiou":
+        out |= {w + w[-1] + "ed", w + w[-1] + "ing", w + w[-1] + "er"}
+    if w.endswith("is"):
+        out.add(w[:-2] + "es")   # hypothesis -> hypotheses
+    if w.endswith("on") or w.endswith("um"):
+        out.add(w[:-2] + "a")    # phenomenon -> phenomena, curriculum -> curricula
+    for base, extra in IRREGULAR.items():
+        if w.endswith(base):
+            out |= {w[:len(w) - len(base)] + x for x in extra}
+    return out
+
+
+def words_of(text):
+    """Lower-case words, split on spaces and hyphens, with outer punctuation removed."""
+    text = text.lower().replace("’", "'")
+    return [t.strip(".,;:!?\"()") for t in re.split(r"[\s\-]+", text) if t.strip(".,;:!?\"()")]
+
+
+def is_form(token, head):
+    """The marked text is the headword itself, inflected, word for word."""
+    t, h = words_of(token), words_of(head)
+    return len(t) == len(h) and all(a == b or a in forms(b) for a, b in zip(t, h))
+
+
+def holds(text, head, spare):
+    """The headword's words appear in order in text, inflected; pronouns may change; at most spare extra words."""
+    t, h = words_of(text), words_of(head)
+    i = 0
+    for b in h:
+        while i < len(t) and not (t[i] == b or t[i] in forms(b) or (b in SLOTS and t[i] in SLOTS)):
+            i += 1
+        if i == len(t):
+            return False
+        i += 1
+    return len(t) - len(h) <= spare
 
 
 def tag_width(sound):
@@ -101,6 +161,11 @@ def check(paths):
                 err(f"meaning is {len(w['meaning'])} characters (max {MAX_MEANING})")
             if len(w.get("plain", "")) > MAX_PLAIN:
                 err(f"plain is {len(w['plain'])} characters (max {MAX_PLAIN})")
+            # the paraphrase prompt is the question on the card: it must not give the word away
+            plain_words = words_of(w.get("plain", ""))
+            for part in words_of(name if isinstance(name, str) else ""):
+                if len(part) >= 4 and part not in SLOTS and any(p.startswith(part[:5]) for p in plain_words):
+                    err(f"plain '{w['plain']}' gives away '{part}'")
 
             # sound: hyphen-split syllables, exactly one stressed syllable in capitals
             sound = w.get("sound", "")
@@ -125,6 +190,9 @@ def check(paths):
             for p in pairs:
                 if len(p) > MAX_PAIR:
                     err(f"pair '{p}' is {len(p)} characters (max {MAX_PAIR})")
+                # pairing cards show these as the answer: each uses the headword itself, not a relative
+                if not holds(p, name, spare=6):
+                    err(f"pair '{p}' does not use '{name}' itself")
 
             # examples
             ex = w.get("examples")
@@ -140,22 +208,21 @@ def check(paths):
                 err(f"examples need 6 different contexts from {sorted(CTX)}, got {ctxs}")
             if w.get("topic") == "data" and "W1" not in ctxs:
                 warn("data word has no W1 (Task 1) sentence")
-            stems = {name.lower()[:4]} | {f.lower()[:4] for f in family}
             for e in ex:
                 text = e.get("text", "")
-                # a sentence whose marked word is another part of speech carries its own pos,
-                # which the gap-fill hint shows; word-form sentences always need one
-                if "pos" in e and e["pos"] not in POS:
-                    err(f"sentence pos '{e['pos']}' must be one of {sorted(POS)}: {text}")
-                if e.get("ctx") == "form" and "pos" not in e:
-                    err(f"form sentence needs its own pos: {text}")
+                # every sentence uses the headword itself, in its own part of speech: no relatives
+                # ("precedent" for "unprecedented"), no other part of speech ("consecutively")
+                if "pos" in e:
+                    err(f"sentence has its own pos '{e['pos']}'; use the word as its own part of speech ({w.get('pos')}): {text}")
                 marks = MARK.findall(text)
                 if len(marks) != 1:
                     err(f"sentence needs exactly one {{target}}: {text}")
                     continue
-                token = marks[0].lower()
-                if not any(token.startswith(s) for s in stems):
-                    err(f"marked word '{marks[0]}' does not match the word or its family: {text}")
+                token = marks[0]
+                # spoken expressions may change a pronoun or take an object inside ("take it for granted")
+                ok = holds(token, name, spare=3) if spoken else is_form(token, name)
+                if not ok:
+                    err(f"marked '{token}' is not a form of '{name}': {text}")
                 plain = MARK.sub(r"\1", text)
                 if len(plain) > MAX_SENTENCE:
                     err(f"sentence is {len(plain)} characters (max {MAX_SENTENCE}): {plain}")
